@@ -1,5 +1,5 @@
 // Turns parsed source data into a week file. Pure: no network, no file system.
-import { TEAMS, consensusAwayProb, gameId, impliedFromAmerican, noVig, suggestParlays, EDGE_BAND } from "../js/core.js";
+import { TEAMS, consensusAwayProb, gameId, impliedFromAmerican, noVig, refreshSuggestions, EDGE_BAND } from "../js/core.js";
 import { kalshiFor, oddsFor } from "./sources.mjs";
 import { mlAdj } from "./learn.mjs";
 
@@ -100,15 +100,13 @@ export function buildWeek({ season, week, games, last = {}, odds = [], kalshi = 
       return g;
     });
 
-  const started = (legs) => legs.some(([id]) => out.find((g) => g.id === id)?.status !== "upcoming");
-  const keepParlays = existing?.parlays?.length && existing.parlays.some((p) => started(p.legs));
   return {
     season,
     week,
     updated: fmtUpdated(now),
     refreshed: fmtUpdated(now),
     games: out,
-    parlays: keepParlays ? existing.parlays : suggestParlays(out, (p) => mlAdj(learning, p)),
+    parlays: refreshSuggestions(existing?.parlays || [], out, { now: now.getTime(), adj: (p) => mlAdj(learning, p) }),
     tickets: existing?.tickets || [],
     ...(existing?.props?.length ? { props: existing.props } : {}),
   };

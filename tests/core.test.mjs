@@ -148,3 +148,29 @@ test("void legs drop out of a parlay; all void returns the stake", () => {
   assert.deepEqual([r.net, r.open, r.won], [4, 0, 1]);
   assert.equal(parlayProgress([v, ["a", "BUF"]], find).n, 1);
 });
+
+import { refreshSuggestions } from "../js/core.js";
+
+test("busted suggested parlays get a 'take 2' from games not yet started", () => {
+  const T = (h) => `2026-11-22T${String(h).padStart(2, "0")}:00:00.000Z`;
+  const games = [
+    { id: "e1", away: "A1", home: "H1", pick: "H1", prob: 90, status: "final", score: [24, 10], start: T(18) },   // pick lost
+    { id: "e2", away: "A2", home: "H2", pick: "H2", prob: 88, status: "final", score: [3, 30], start: T(18) },
+    { id: "e3", away: "A3", home: "H3", pick: "H3", prob: 86, status: "live", score: [7, 7], start: T(18) },
+    ...[80, 78, 76, 70, 66, 60].map((p, i) => ({ id: `l${i}`, away: `LA${i}`, home: `LH${i}`, pick: `LH${i}`, prob: p, status: "upcoming", start: T(21) })),
+  ];
+  const now = Date.parse("2026-11-22T20:00:00Z");
+  const busted = { name: "Safe three", tag: "Safest", legs: [["e1", "H1"], ["e2", "H2"], ["e3", "H3"]] };
+  const live = { name: "Five favorites", tag: "Medium", legs: [["e2", "H2"], ["e3", "H3"], ["l0", "LH0"], ["l1", "LH1"], ["l2", "LH2"]] };
+  const out = refreshSuggestions([busted, live], games, { now });
+  const safe = out.filter((p) => p.name === "Safe three");
+  assert.equal(safe.length, 2);
+  assert.equal(safe[0], busted);                      // kept for the record
+  assert.equal(safe[1].round, 2);
+  assert.ok(safe[1].legs.every(([id]) => id.startsWith("l")));   // only games not started
+  assert.deepEqual(out.filter((p) => p.name === "Five favorites"), [live]);   // in play: untouched
+  assert.equal(out.filter((p) => p.name === "Underdog swing").length, 1);     // built fresh
+  // A take 2 that busts gets a take 3 (if games remain); none when nothing is left.
+  const later = refreshSuggestions(out, games.map((g) => ({ ...g, status: "final", score: g.id.startsWith("l") ? [20, 3] : g.score })), { now: Date.parse("2026-11-23T08:00:00Z") });
+  assert.equal(later.filter((p) => p.name === "Safe three").length, 2);       // no games left to build from
+});

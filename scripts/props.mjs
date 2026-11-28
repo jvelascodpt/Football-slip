@@ -173,15 +173,29 @@ export function buildProps(week, candidates, now = new Date(), learning = null) 
   });
   const weekend = open.filter((g) => pooled(g) && byGame.has(g.id));
   const pool = weekend.flatMap((g) => byGame.get(g.id));
-  MIX.filter((m) => !keptKeys.has(m.key)).forEach((m) => { const p = pickMixParlay(m, weekend, pool, learning); if (p) fresh.push(p); });
+  // Weekend mixes: one per tier. When the latest one for a tier has busted, build "take 2" (3, ...)
+  // from weekend games that haven't started; while it's in play or won, leave the tier alone.
+  const busted = (p) => p.legs.some((l) => l.result === "miss");
+  MIX.forEach((m) => {
+    const mine = kept.filter((p) => p.auto && String(p.key).split("~")[0] === m.key).sort((a, b) => (a.round || 1) - (b.round || 1));
+    const latest = mine[mine.length - 1];
+    if (latest && !busted(latest)) return;
+    const p = pickMixParlay(m, weekend, pool, learning);
+    if (!p) return;
+    if (latest) {
+      const round = (latest.round || 1) + 1;
+      Object.assign(p, { key: `${m.key}~${round}`, round, tag: `${p.tag} · take ${round}`, note: `${p.note} Take ${round}: take ${round - 1} busted.` });
+    }
+    fresh.push(p);
+  });
 
   // Weekend mixes sort together (at the weekend's first kickoff) so they stay in tier order.
   const weekendStart = Math.min(...week.games.filter(pooled).map((g) => Date.parse(g.start)));
   const first = (p) => (String(p.key).startsWith("mix-") ? weekendStart : Math.min(...games(p).map((id) => Date.parse(gameById.get(id)?.start || 0))));
-  const order = (p) => MIX.findIndex((m) => m.key === p.key);
+  const order = (p) => MIX.findIndex((m) => m.key === String(p.key).split("~")[0]) * 100 + (p.round || 1);
   // Parlays still to play first (soonest first), then finished ones; hand-entered parlays stay on top.
   const manual = kept.filter((p) => !p.auto), auto = [...kept.filter((p) => p.auto), ...fresh];
-  auto.sort((x, y) => (anyStarted(x) - anyStarted(y)) || first(x) - first(y) || order(x) - order(y));
+  auto.sort((x, y) => (busted(x) - busted(y)) || (anyStarted(x) - anyStarted(y)) || first(x) - first(y) || order(x) - order(y));
   return [...manual, ...auto];
 }
 

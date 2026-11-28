@@ -80,10 +80,11 @@ test("buildWeek refresh keeps picks for started games and keeps placed bets", ()
   assert.equal(ne2.pick, ne.pick);
   assert.equal(ne2.status, "live");
   assert.equal(refreshed.tickets.length, 1);
-  // A suggested parlay containing a started game would be kept, not replaced.
-  earlier.parlays = [{ name: "p", legs: [["w10-ne-det", "DET"]] }];
+  // A suggested parlay whose game has started (and hasn't busted) is kept, not replaced.
+  const kept = { name: "Safe three", legs: [["w10-ne-det", "DET"]] };
+  earlier.parlays = [kept];
   const r2 = buildWeek({ season: 2026, week: 10, games: w10, existing: earlier, now: new Date("2026-11-15T16:00:00Z") });
-  assert.deepEqual(r2.parlays, earlier.parlays);
+  assert.deepEqual(r2.parlays.filter((p) => p.name === "Safe three"), [kept]);
 });
 
 test("applyScores fills in finals", () => {

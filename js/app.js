@@ -1,7 +1,7 @@
 import {
   TEAMS, TIERS, tierOf, winner, probFor, legState, parlayState, parlayProb, parlayProgress, verdict,
   pickRecord, betsNet, EDGE_BAND, cleanBets, locked, legGame, legTeam, isProp, impliedFromAmerican,
-  decimalFromAmerican, gameId, applyLiveScoreboard, normName, parseBox, propLine, statFor,
+  decimalFromAmerican, gameId, applyLiveScoreboard, normName, parseBox, propLine, statFor, refreshSuggestions,
 } from "./core.js";
 import { COLORS, espnAb, logoUrl, teamStyle } from "./teams.js";
 
@@ -288,11 +288,19 @@ function calc() {
 // The bet you logged from a suggested parlay, if any (same teams in the same games).
 const legKey = (legs) => legs.map((l) => `${legGame(l)}|${legTeam(l)}`).sort().join(",");
 const loggedTeamBet = (pl) => myBets.find((b) => sameWeek(b, wk) && legKey(b.legs) === legKey(pl.legs)) || null;
+// Suggested parlays as shown: the moment one busts (live scores), its next take is built here from
+// games not yet started, without waiting for the data update. Busted ones sink to the bottom.
+function shownParlays() {
+  if (!wk || wk.preview) return wk?.parlays || [];
+  const list = refreshSuggestions(wk.parlays || [], wk.games, { now: Date.now() });
+  const bust = (p) => (parlayState(p.legs, game) === "miss" ? 1 : 0);
+  return list.map((p, i) => [p, i]).sort((a, b) => bust(a[0]) - bust(b[0]) || a[1] - b[1]).map(([p]) => p);
+}
 function parlayCard(pl, i) {
   const p = parlayProb(pl.legs, game), s = parlayState(pl.legs, game);
   const canLoad = pl.legs.every((l) => game(l[0])?.status === "upcoming");
-  return `<article class="card">
-    <div class="meta"><b style="color:var(--ink);font-size:15px">${esc(pl.name)}</b>${pl.tag ? `<span class="pill">${esc(pl.tag)}</span>` : ""}<span class="pill ${s === "pending" ? "" : s} sp">${stateLabel[s]}</span></div>
+  return `<article class="card${s === "miss" ? " busted" : ""}">
+    <div class="meta"><b style="color:var(--ink);font-size:15px">${esc(pl.name)}</b>${pl.tag ? `<span class="pill">${esc(pl.tag)}</span>` : ""}${pl.round > 1 ? `<span class="pill new">Take ${pl.round}</span>` : ""}<span class="pill ${s === "pending" ? "" : s} sp">${stateLabel[s]}</span></div>
     ${legsList(pl.legs, {})}${progressBar(pl.legs)}
     <div class="big"><b>${pct(p)}</b><span>estimated chance before kickoff<br>Fair payout on $10 is ${money(10 / p)}.</span></div>
     ${pl.note ? `<p class="note">${esc(pl.note)}</p>` : ""}
@@ -431,7 +439,7 @@ function viewParlays() {
     ${bets.length ? group("In play", live) + group("Won", won) + group("Busted", busted) + group("Void, stake back", voided) + group("Not started", waiting)
       : `<div class="card"><p class="empty">No bets for week ${wk.week} yet. Log one below from the suggested parlays or the Props tab, or tap + Log a bet. This list starts fresh each Tuesday with the new week.</p></div>`}</section>
   <section class="sec"><div class="sechead"><h2>Suggested for week ${wk.week}</h2></div>
-    ${(wk.parlays || []).map(parlayCard).join("") || `<p class="empty">No suggestions yet.</p>`}</section>`;
+    ${shownParlays().map(parlayCard).join("") || `<p class="empty">No suggestions yet.</p>`}</section>`;
 }
 
 /* ---------- props ---------- */
@@ -450,7 +458,7 @@ function propCard(p, i) {
   const prob = legs.reduce((a, l) => a * propChance(l), 1);
   const pay = kalshi ? 10 / prob : legs.reduce((a, l) => a * decimalFromAmerican(l.odds), 1) * 10;
   const open = legs.every((l) => { const g = game(l.game); return g && !locked(g); });
-  return `<article class="card${i ? "" : " feat"}${s === "hit" ? " won" : ""}">
+  return `<article class="card${i || s === "miss" ? "" : " feat"}${s === "hit" ? " won" : ""}${s === "miss" ? " busted" : ""}">
     <div class="meta"><b style="color:var(--ink);font-size:15px">${esc(p.name)}</b>${p.tag ? `<span class="pill${i ? "" : " lock"}">${esc(p.tag)}</span>` : ""}<span class="pill ${s === "pending" ? "" : s} sp">${stateLabel[s]}</span></div>
     <ul class="legs">${legs.map((l) => {
       const g = game(l.game), st = legState(game)(l);
@@ -741,7 +749,7 @@ document.addEventListener("click", (e) => {
   const rm = e.target.closest("[data-rm]"); if (rm) { slip.splice(+rm.dataset.rm, 1); render(); return; }
   const lpl = e.target.closest("[data-logparlay]");
   if (lpl) {
-    const pl = wk.parlays[+lpl.dataset.logparlay];
+    const pl = shownParlays()[+lpl.dataset.logparlay];
     draft = { name: pl.name, book: "Kalshi", cost: "", payout: "", msg: "Enter what you paid and what it pays, then save.",
       legs: pl.legs.map(([id, t]) => ({ kind: "team", pick: `${id}|${t}`, player: "", bet: "" })) };
     render(); setTimeout(() => document.querySelector(".betform")?.scrollIntoView({ block: "start" }), 50);

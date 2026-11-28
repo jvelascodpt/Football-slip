@@ -275,4 +275,29 @@ export function cleanBets(list) {
   });
 }
 
+// Suggested moneyline parlays through the week. Each type (Safe three, Five favorites, Underdog
+// swing) keeps every version; the latest is re-priced until its first game kicks off, kept once it
+// has started, and when it busts a new version ("take 2", ...) is built from games not yet started.
+export const PARLAY_TIERS = ["Safe three", "Five favorites", "Underdog swing"];
+export function refreshSuggestions(existing = [], games, { now = Date.now(), adj = () => 0 } = {}) {
+  const find = (id) => games.find((g) => g.id === id);
+  const open = games.map((g) => (g.status === "upcoming" && locked(g, now) ? { ...g, status: "locked" } : g));
+  const fresh = suggestParlays(open, adj);
+  const started = (p) => p.legs.some(([id]) => { const g = find(id); return !g || locked(g, now); });
+  const out = [];
+  PARLAY_TIERS.forEach((name) => {
+    const mine = existing.filter((p) => p.name === name).sort((a, b) => (a.round || 1) - (b.round || 1));
+    const latest = mine[mine.length - 1];
+    out.push(...mine.filter((p) => p !== latest || started(p)));
+    const busted = latest && started(latest) && parlayState(latest.legs, find) === "miss";
+    if (latest && started(latest) && !busted) return;   // in play or won: keep it as is
+    const f = fresh.find((p) => p.name === name);
+    if (!f) return;   // not enough games left
+    const round = busted ? (latest.round || 1) + 1 : latest?.round || 1;
+    out.push(round > 1 ? { ...f, round, note: `${f.note} Take ${round}: take ${round - 1} busted.` } : f);
+  });
+  existing.filter((p) => !PARLAY_TIERS.includes(p.name)).forEach((p) => out.push(p));
+  return out;
+}
+
 export const gameId =(week, away, home) => `w${week}-${away}-${home}`.toLowerCase();

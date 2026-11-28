@@ -22,9 +22,9 @@ import path from "node:path";
 import { espnUrl, fetchKalshi, getJSON, oddsApiUrl, parseEspn, parseKalshi, parseOddsApi, resultsByTeam } from "./sources.mjs";
 import { applyScores, buildWeek, fmtUpdated } from "./build.mjs";
 import { addReports } from "./report.mjs";
-import { buildProps, fetchPropMarkets, gradeProps, trackMarkets } from "./props.mjs";
-import { buildLearning } from "./learn.mjs";
-import { parlayState } from "../js/core.js";
+import { buildProps, fetchPropMarkets, gradeProps, trackMarkets, MIX, pooled } from "./props.mjs";
+import { buildLearning, mlAdj } from "./learn.mjs";
+import { parlayState, refreshSuggestions } from "../js/core.js";
 
 // Recompute what Claude has learned from every settled week; saves data/learning.json and returns it.
 async function updateLearning() {
@@ -85,6 +85,16 @@ async function updateScoresFor(season, week, games) {
   const n = applyScores(w, games || (await fetchWeek(season, week)));
   const graded = await gradeProps(w);
   if (graded) console.log(`week ${week}: graded ${graded} prop leg${graded === 1 ? "" : "s"}`);
+  // A suggested parlay busted? Build the next take from games not yet started. Moneyline parlays
+  // need no new prices; weekend prop parlays need Kalshi's, so fetch those only when one busted.
+  const learning = await readJSON(path.join(DATA, "learning.json"));
+  const nParlays = (w.parlays || []).length;
+  w.parlays = refreshSuggestions(w.parlays || [], w.games, { now: Date.now(), adj: (p) => mlAdj(learning, p) });
+  if (w.parlays.length > nParlays) console.log(`week ${week}: ${w.parlays.length - nParlays} new suggested parlay(s) after a bust`);
+  const latestMix = (key) => (w.props || []).filter((p) => p.auto && String(p.key).split("~")[0] === key).sort((a, b) => (a.round || 1) - (b.round || 1)).at(-1);
+  const propBust = MIX.some((m) => latestMix(m.key)?.legs.some((l) => l.result === "miss"));
+  const weekendLeft = w.games.some((g) => pooled(g) && g.status === "upcoming" && Date.parse(g.start) > Date.now());
+  if (propBust && weekendLeft) await updateProps(w, learning);
   if (JSON.stringify(w) !== before) {   // scores, results, live prices or final player stats changed
     w.refreshed = fmtUpdated(new Date());
     await writeJSON(p, w);

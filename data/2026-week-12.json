@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 12,
   "updated": "Sat Nov 28, 1:18 PM PT",
-  "refreshed": "Sat Nov 28, 1:18 PM PT",
+  "refreshed": "Sat Nov 28, 1:40 PM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -5789,6 +5789,26 @@
       "note": "The three biggest favorites still to play."
     },
     {
+      "name": "Safe three",
+      "tag": "Safest",
+      "legs": [
+        [
+          "w12-ten-jac",
+          "JAC"
+        ],
+        [
+          "w12-no-cin",
+          "CIN"
+        ],
+        [
+          "w12-was-ari",
+          "WAS"
+        ]
+      ],
+      "note": "The three biggest favorites still to play. Take 2: take 1 busted.",
+      "round": 2
+    },
+    {
       "name": "Five favorites",
       "tag": "Medium",
       "legs": [
@@ -5816,6 +5836,34 @@
       "note": "Safe three plus the Texans and Vikings."
     },
     {
+      "name": "Five favorites",
+      "tag": "Medium",
+      "legs": [
+        [
+          "w12-ten-jac",
+          "JAC"
+        ],
+        [
+          "w12-no-cin",
+          "CIN"
+        ],
+        [
+          "w12-was-ari",
+          "WAS"
+        ],
+        [
+          "w12-atl-min",
+          "MIN"
+        ],
+        [
+          "w12-bal-hou",
+          "HOU"
+        ]
+      ],
+      "note": "Safe three plus the Vikings and Texans. Take 2: take 1 busted.",
+      "round": 2
+    },
+    {
       "name": "Underdog swing",
       "tag": "Long shot",
       "legs": [
@@ -5829,6 +5877,22 @@
         ]
       ],
       "note": "The two likeliest underdogs: Chargers 49%, Lions 48%. Small stake only."
+    },
+    {
+      "name": "Underdog swing",
+      "tag": "Long shot",
+      "legs": [
+        [
+          "w12-sea-sf",
+          "SF"
+        ],
+        [
+          "w12-ne-lac",
+          "LAC"
+        ]
+      ],
+      "note": "The two likeliest underdogs: 49ers 48%, Chargers 42%. Small stake only. Take 2: take 1 busted.",
+      "round": 2
     }
   ],
   "tickets": [],

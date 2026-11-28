@@ -157,3 +157,22 @@ test("safety net: 12+ hours after the game, ungraded legs are graded from the bo
   await gradeProps(week, async () => [{ ticker: "A", result: "no" }], new Date("2026-11-23T13:00:00Z"), async () => box);   // Kalshi later disagrees: official wins
   assert.deepEqual([week.props[0].legs[0].result, week.props[0].legs[0].source], ["miss", undefined]);
 });
+
+test("a busted weekend prop parlay gets a take 2 from games not yet started", () => {
+  const T = (h) => `2026-11-22T${String(h).padStart(2, "0")}:00:00.000Z`;
+  const early = { id: "w11-mia-buf", away: "MIA", home: "BUF", start: T(18), kick: "Sun 10:00 AM", status: "final", report: { teams: {} } };
+  const lates = ["ARI-KC", "TB-DET", "NO-CHI"].map((m) => { const [a, h] = m.split("-"); return { id: `w11-${a.toLowerCase()}-${h.toLowerCase()}`, away: a, home: h, start: T(21), kick: "Sun 1:05 PM", status: "upcoming", report: { teams: {} } }; });
+  const bust = { auto: true, key: "mix-safe", games: [early.id, lates[0].id, lates[1].id], name: "Sunday safe bet", tag: "Safe",
+    legs: [{ game: early.id, ticker: "X", result: "miss", prob: 80 }, { game: lates[0].id, ticker: "Y", result: null, prob: 80 }, { game: lates[1].id, ticker: "Z", result: null, prob: 80 }] };
+  const mk = (g, i, ask) => ({ ticker: `KXNFLRECYDS-26NOV22${kal(g)}-${g.home}P${i}-20`, event_ticker: "", series: "KXNFLRECYDS", date: "2026-11-22", teams: kal(g), seg: `${g.home}P${i}`, player: `${g.home} P${i}`, line: 20, stat: "receiving yards", bid: ask - 2, ask });
+  const kal = (g) => g.away + g.home;
+  const cands = lates.flatMap((g) => [mk(g, 1, 80), mk(g, 2, 70), mk(g, 3, 40)]);
+  const props = buildProps({ games: [early, ...lates], props: [bust] }, cands, new Date(T(20)));
+  const safe = props.filter((p) => String(p.key).startsWith("mix-safe"));
+  assert.equal(safe.length, 2);
+  const take2 = safe.find((p) => p.round === 2);
+  assert.equal(take2.key, "mix-safe~2");
+  assert.match(take2.tag, /take 2/);
+  assert.ok(take2.legs.every((l) => l.game !== early.id));
+  assert.equal(props.at(-1), bust);   // busted ones sink to the bottom
+});
