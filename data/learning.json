@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T01:55:59.727Z",
+  "updated": "2026-11-28T21:19:01.110Z",
   "weeks": [
     10,
     11,
@@ -72,12 +72,12 @@
     "Safe three": {
       "w": 2,
       "l": 1,
-      "expected": 1.83
+      "expected": 1.82
     },
     "Five favorites": {
       "w": 2,
       "l": 1,
-      "expected": 1.05
+      "expected": 1.04
     },
     "Underdog swing": {
       "w": 0,
