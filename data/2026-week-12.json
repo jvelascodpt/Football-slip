@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 12,
   "updated": "Sun Nov 29, 1:27 PM PT",
-  "refreshed": "Sun Nov 29, 1:27 PM PT",
+  "refreshed": "Sun Nov 29, 2:12 PM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -4363,10 +4363,10 @@
       "kick": "Sun 1:05 PM",
       "status": "live",
       "score": [
-        0,
-        0
+        14,
+        7
       ],
-      "live": "1st qtr 8:14"
+      "live": "2nd qtr 8:14"
     },
     {
       "id": "w12-was-ari",
@@ -4729,10 +4729,10 @@
       "kick": "Sun 1:25 PM",
       "status": "live",
       "score": [
-        0,
+        7,
         0
       ],
-      "live": "1st qtr 14:50"
+      "live": "2nd qtr 8:12"
     },
     {
       "id": "w12-sea-sf",
@@ -5095,10 +5095,10 @@
       "kick": "Sun 1:25 PM",
       "status": "live",
       "score": [
-        0,
-        0
+        7,
+        3
       ],
-      "live": "1st qtr 14:22"
+      "live": "2nd qtr 11:47"
     },
     {
       "id": "w12-lv-cle",
@@ -5962,9 +5962,9 @@
           "game": "w12-car-tb",
           "team": "CAR",
           "player": "Chuba Hubbard",
-          "bet": "40+ rushing yards",
-          "prob": 81,
-          "ticker": "KXNFLRSHYDS-26NOV30CARTB-CARCHUBBARD30-40",
+          "bet": "2+ receptions",
+          "prob": 79,
+          "ticker": "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2",
           "result": null,
           "why": "Team leader in rushing: 188 CAR, 831 YDS, 9 TD."
         }
@@ -6099,7 +6099,7 @@
           "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-10",
           "result": null,
           "why": "Team leader in receiving: 32 REC, 438 YDS, 4 TD.",
-          "live": 77
+          "live": 74
         }
       ]
     },
@@ -6121,9 +6121,8 @@
           "bet": "15+ receiving yards",
           "prob": 40,
           "ticker": "KXNFLRECYDS-26NOV29NYJMIA-MIAOGORDON0-15",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 138 CAR, 608 YDS, 4 TD.",
-          "live": 100,
           "actual": 48
         },
         {
@@ -6135,7 +6134,7 @@
           "ticker": "KXNFLRECYDS-26NOV29SEASF-SEAJSMITHNJIGBA11-110",
           "result": null,
           "why": "Team leader in receiving: 79 REC, 1,207 YDS, 10 TD.",
-          "live": 39
+          "live": 26
         }
       ]
     },
@@ -6290,7 +6289,7 @@
           "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-15",
           "result": null,
           "why": "Team leader in receiving: 32 REC, 438 YDS, 4 TD.",
-          "live": 63
+          "live": 67
         },
         {
           "game": "w12-no-cin",
@@ -6312,7 +6311,7 @@
           "ticker": "KXNFLRECYDS-26NOV29SEASF-SFGKITTLE85-30",
           "result": null,
           "why": "Team leader in receiving: 47 REC, 591 YDS, 7 TD.",
-          "live": 66
+          "live": 56
         },
         {
           "game": "w12-atl-min",
@@ -6420,7 +6419,7 @@
       "prob": 80,
       "result": null,
       "live": 78,
-      "liveAt": "2026-11-29T21:27:34.858Z"
+      "liveAt": "2026-11-29T22:12:21.897Z"
     },
     "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-10": {
       "game": "w12-ne-lac",
@@ -6428,16 +6427,15 @@
       "bet": "10+ receiving yards",
       "prob": 79,
       "result": null,
-      "live": 77,
-      "liveAt": "2026-11-29T21:27:34.858Z"
+      "live": 74,
+      "liveAt": "2026-11-29T22:12:21.897Z"
     },
     "KXNFLRECYDS-26NOV29NYJMIA-MIAOGORDON0-15": {
       "game": "w12-nyj-mia",
       "player": "Ollie Gordon II",
       "bet": "15+ receiving yards",
       "prob": 40,
-      "result": null,
-      "live": 100,
+      "result": "hit",
       "liveAt": "2026-11-29T21:27:34.858Z",
       "actual": 48,
       "played": true
@@ -6448,8 +6446,8 @@
       "bet": "110+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 39,
-      "liveAt": "2026-11-29T21:27:34.858Z"
+      "live": 26,
+      "liveAt": "2026-11-29T22:12:21.897Z"
     },
     "KXNFLPASSYDS-26NOV25GBLAR-LARMSTAFFORD9-175": {
       "game": "w12-gb-la",
@@ -6538,8 +6536,8 @@
       "bet": "15+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 63,
-      "liveAt": "2026-11-29T21:27:34.858Z"
+      "live": 67,
+      "liveAt": "2026-11-29T22:12:21.897Z"
     },
     "KXNFLRECYDS-26NOV29NOCIN-CINJCHASE1-70": {
       "game": "w12-no-cin",
@@ -6556,8 +6554,8 @@
       "bet": "30+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 66,
-      "liveAt": "2026-11-29T21:27:34.858Z"
+      "live": 56,
+      "liveAt": "2026-11-29T22:12:21.897Z"
     },
     "KXNFLRECYDS-26NOV29ATLMIN-ATLDLONDON5-50": {
       "game": "w12-atl-min",
@@ -6567,6 +6565,13 @@
       "result": "hit",
       "actual": 108,
       "played": true
+    },
+    "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
+      "game": "w12-car-tb",
+      "player": "Chuba Hubbard",
+      "bet": "2+ receptions",
+      "prob": 79,
+      "result": null
     }
   }
 }
