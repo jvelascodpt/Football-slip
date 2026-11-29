@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:32:03.189Z",
+  "updated": "2026-11-29T21:27:36.011Z",
   "weeks": [
     10,
     11,
@@ -17,25 +17,25 @@
       "adj": 0
     },
     "60-71": {
-      "n": 12,
-      "hits": 6,
-      "expected": 7.84,
-      "gap": -15.3,
-      "adj": -3
+      "n": 14,
+      "hits": 8,
+      "expected": 9.23,
+      "gap": -8.8,
+      "adj": -1.9
     },
     "85+": {
-      "n": 4,
-      "hits": 4,
-      "expected": 3.51,
-      "gap": 12.3,
+      "n": 5,
+      "hits": 5,
+      "expected": 4.37,
+      "gap": 12.6,
       "adj": 0
     },
     "72-84": {
-      "n": 8,
-      "hits": 6,
-      "expected": 6.27,
-      "gap": -3.4,
-      "adj": -0.5
+      "n": 11,
+      "hits": 9,
+      "expected": 8.54,
+      "gap": 4.2,
+      "adj": 0.8
     }
   },
   "props": {
@@ -61,11 +61,11 @@
       "adj": -2.2
     },
     "receiving yards": {
-      "n": 11,
-      "hits": 11,
-      "expected": 8.6,
-      "gap": 21.8,
-      "adj": 3.9
+      "n": 14,
+      "hits": 13,
+      "expected": 10.81,
+      "gap": 15.6,
+      "adj": 3.4
     }
   },
   "parlays": {
@@ -96,8 +96,8 @@
     },
     "Weekend medium bet": {
       "w": 1,
-      "l": 0,
-      "expected": 0.24
+      "l": 1,
+      "expected": 0.48
     },
     "Weekend high payout": {
       "w": 1,
