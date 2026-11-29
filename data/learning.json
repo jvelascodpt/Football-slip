@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:40:03.828Z",
+  "updated": "2026-11-29T00:32:03.189Z",
   "weeks": [
     10,
     11,
@@ -109,15 +109,15 @@
       "l": 1,
       "expected": 0.5
     },
-    "Wed night safe bet": {
-      "w": 0,
-      "l": 1,
-      "expected": 0.52
-    },
     "Fri night safe bet": {
       "w": 1,
       "l": 0,
       "expected": 0.51
+    },
+    "Wed night safe bet": {
+      "w": 0,
+      "l": 1,
+      "expected": 0.52
     }
   }
 }
