@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Sun Nov 29, 1:27 PM PT",
-  "refreshed": "Sun Nov 29, 2:12 PM PT",
+  "updated": "Sun Nov 29, 2:49 PM PT",
+  "refreshed": "Sun Nov 29, 2:49 PM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -1844,722 +1844,6 @@
       ]
     },
     {
-      "id": "w12-nyj-mia",
-      "espnId": "401873089",
-      "away": "NYJ",
-      "home": "MIA",
-      "record": [
-        "3-8",
-        "1-9"
-      ],
-      "info": {
-        "venue": "Hard Rock Stadium",
-        "city": "Miami Gardens",
-        "weather": "79° Cloudy",
-        "spread": "NYJ -5.5",
-        "total": 39.5,
-        "mlAway": "-258",
-        "mlHome": "+212"
-      },
-      "report": {
-        "updated": "2026-11-29T00:31:56.266Z",
-        "fpi": [
-          69.3,
-          30.5
-        ],
-        "edges": [
-          "Jets offense (24th in scoring) vs Dolphins defense (20th in points allowed): even matchup.",
-          "Dolphins offense (32nd in scoring) vs Jets defense (22nd in points allowed): edge to the defense."
-        ],
-        "teams": {
-          "NYJ": {
-            "rank": {
-              "ppg": [
-                20.1,
-                24
-              ],
-              "ypg": [
-                341.8,
-                18
-              ],
-              "pass": [
-                207.7,
-                21
-              ],
-              "rush": [
-                111,
-                19
-              ],
-              "oppg": [
-                25.3,
-                22
-              ],
-              "oypg": [
-                340.6,
-                12
-              ],
-              "opass": [
-                188.3,
-                4
-              ],
-              "orush": [
-                137.4,
-                30
-              ],
-              "to": [
-                3,
-                9
-              ]
-            },
-            "key": [],
-            "injuries": [
-              {
-                "name": "David Onyemata",
-                "pos": "DT",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
-                "name": "Omar Cooper Jr.",
-                "pos": "WR",
-                "status": "Out",
-                "detail": "Ankle"
-              },
-              {
-                "name": "Max Mitchell",
-                "pos": "OT",
-                "status": "Injured Reserve",
-                "detail": "Concussion"
-              },
-              {
-                "name": "Kiko Mauigoa",
-                "pos": "LB",
-                "status": "Injured Reserve",
-                "detail": "Quadriceps"
-              },
-              {
-                "name": "Harrison Phillips",
-                "pos": "DT",
-                "status": "Questionable",
-                "detail": "Ankle"
-              }
-            ],
-            "leaders": [
-              {
-                "cat": "Passing",
-                "name": "Geno Smith",
-                "value": "213/313, 2,402 YDS, 15 TD, 3 INT"
-              },
-              {
-                "cat": "Rushing",
-                "name": "Braelon Allen",
-                "value": "144 CAR, 713 YDS, 3 TD"
-              },
-              {
-                "cat": "Receiving",
-                "name": "Garrett Wilson",
-                "value": "53 REC, 672 YDS, 3 TD"
-              },
-              {
-                "cat": "Sacks",
-                "name": "David Bailey",
-                "value": "9.5"
-              },
-              {
-                "cat": "Tackles",
-                "name": "Jamien Sherwood",
-                "value": "96"
-              }
-            ],
-            "form": [
-              {
-                "r": "L",
-                "s": "28-25",
-                "opp": "MIA",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "38-33",
-                "opp": "LV",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "35-12",
-                "opp": "KC",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "31-12",
-                "opp": "BUF",
-                "home": true
-              },
-              {
-                "r": "W",
-                "s": "27-24",
-                "opp": "LAC",
-                "home": false
-              }
-            ],
-            "news": [
-              {
-                "h": "Can the Jets defense step up?",
-                "d": "Rich Cimini explains how the Jets defense can be successful this weekend.",
-                "url": "https://www.espn.com/video/clip/_/id/50616981/can-jets-defense-step-up",
-                "video": true,
-                "at": "2026-11-28T01:37:59Z"
-              },
-              {
-                "h": "Jets still feeling effects of loss to Dolphins",
-                "d": "Rich Cimini reports on how Aaron Glenn and the Jets are using the loss to the Dolphins as motivation.",
-                "url": "https://www.espn.com/video/clip/_/id/50599300/jets-feeling-effects-loss-dolphins",
-                "video": true,
-                "at": "2026-11-26T15:19:18Z"
-              },
-              {
-                "h": "Dolphins playing host to Jets, as the NFL's youngest team remains mindful of rookie wall",
-                "d": "— The Miami Dolphins have a visible opponent this week. They're playing host to the rival New York Jets on Sunday.",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873089",
-                "video": false,
-                "at": "2026-11-25T23:48:34Z"
-              }
-            ]
-          },
-          "MIA": {
-            "rank": {
-              "ppg": [
-                15.7,
-                32
-              ],
-              "ypg": [
-                290.4,
-                30
-              ],
-              "pass": [
-                161.9,
-                31
-              ],
-              "rush": [
-                111.7,
-                17
-              ],
-              "oppg": [
-                25,
-                20
-              ],
-              "oypg": [
-                340,
-                11
-              ],
-              "opass": [
-                212.9,
-                9
-              ],
-              "orush": [
-                116.1,
-                17
-              ],
-              "to": [
-                -1,
-                17
-              ]
-            },
-            "key": [
-              {
-                "name": "Malik Willis",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Abdomen",
-                "why": "Quarterback"
-              }
-            ],
-            "injuries": [
-              {
-                "name": "Bradley Pinion",
-                "pos": "P",
-                "status": "Out",
-                "detail": "Groin"
-              },
-              {
-                "name": "Jared Wayne",
-                "pos": "WR",
-                "status": "Out",
-                "detail": "Quadriceps"
-              },
-              {
-                "name": "JuJu Brents",
-                "pos": "CB",
-                "status": "Out",
-                "detail": "Neck"
-              },
-              {
-                "name": "Malik Willis",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Abdomen"
-              },
-              {
-                "name": "Ronnie Harrison Jr.",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Hamstring"
-              }
-            ],
-            "leaders": [
-              {
-                "cat": "Passing",
-                "name": "Malik Willis",
-                "value": "121/208, 1,396 YDS, 6 TD, 6 INT"
-              },
-              {
-                "cat": "Rushing",
-                "name": "Ollie Gordon II",
-                "value": "138 CAR, 608 YDS, 4 TD"
-              },
-              {
-                "cat": "Receiving",
-                "name": "Malik Washington",
-                "value": "39 REC, 430 YDS, 1 TD"
-              },
-              {
-                "cat": "Sacks",
-                "name": "Chop Robinson",
-                "value": "5"
-              },
-              {
-                "cat": "Tackles",
-                "name": "Jacob Rodriguez",
-                "value": "93"
-              }
-            ],
-            "form": [
-              {
-                "r": "W",
-                "s": "28-25",
-                "opp": "NYJ",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "24-19",
-                "opp": "NE",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "19-9",
-                "opp": "DET",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "24-22",
-                "opp": "IND",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "26-9",
-                "opp": "BUF",
-                "home": false
-              }
-            ],
-            "news": [
-              {
-                "h": "Dolphins aim to slow down Jets DE David Bailey",
-                "d": "Marcel Louis-Jacques reports on what the Dolphins need to do in order to sweep the season series against the Jets.",
-                "url": "https://www.espn.com/video/clip/_/id/50613755/dolphins-aim-slow-jets-de-david-bailey",
-                "video": true,
-                "at": "2026-11-27T20:34:34Z"
-              },
-              {
-                "h": "Dolphins playing host to Jets, as the NFL's youngest team remains mindful of rookie wall",
-                "d": "— The Miami Dolphins have a visible opponent this week. They're playing host to the rival New York Jets on Sunday.",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873089",
-                "video": false,
-                "at": "2026-11-25T23:48:34Z"
-              }
-            ]
-          }
-        }
-      },
-      "pick": "NYJ",
-      "prob": 69,
-      "source": "DraftKings",
-      "kalshi": [
-        69,
-        32
-      ],
-      "note": "Jets 3-8, Dolphins 1-9. Last week: Jets beat the Chargers 27-24; Dolphins lost to the Bills 26-9. Kalshi has the Jets at 69%.",
-      "start": "2026-11-29T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "final",
-      "score": [
-        23,
-        12
-      ]
-    },
-    {
-      "id": "w12-bal-hou",
-      "espnId": "401873085",
-      "away": "BAL",
-      "home": "HOU",
-      "record": [
-        "4-7",
-        "4-6"
-      ],
-      "info": {
-        "venue": "Reliant Stadium",
-        "city": "Houston",
-        "weather": "Indoors",
-        "spread": "HOU -6.5",
-        "total": 47.5,
-        "mlAway": "+265",
-        "mlHome": "-330"
-      },
-      "report": {
-        "updated": "2026-11-29T00:31:56.266Z",
-        "fpi": [
-          16.4,
-          83.4
-        ],
-        "edges": [
-          "Ravens offense (17th in scoring) vs Texans defense (15th in points allowed): even matchup.",
-          "Texans offense (8th in scoring) vs Ravens defense (26th in points allowed): edge to the offense."
-        ],
-        "teams": {
-          "BAL": {
-            "rank": {
-              "ppg": [
-                22,
-                17
-              ],
-              "ypg": [
-                351.9,
-                13
-              ],
-              "pass": [
-                208.3,
-                20
-              ],
-              "rush": [
-                128.5,
-                9
-              ],
-              "oppg": [
-                26.7,
-                26
-              ],
-              "oypg": [
-                342.4,
-                13
-              ],
-              "opass": [
-                220.5,
-                13
-              ],
-              "orush": [
-                109.6,
-                14
-              ],
-              "to": [
-                -7,
-                28
-              ]
-            },
-            "key": [
-              {
-                "name": "Lamar Jackson",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Surgery",
-                "why": "Quarterback"
-              }
-            ],
-            "injuries": [
-              {
-                "name": "Olaivavega Ioane",
-                "pos": "G",
-                "status": "Out",
-                "detail": "Hand"
-              },
-              {
-                "name": "Nnamdi Madubuike",
-                "pos": "DT",
-                "status": "Out",
-                "detail": "Hamstring"
-              },
-              {
-                "name": "Jaylinn Hawkins",
-                "pos": "S",
-                "status": "Out",
-                "detail": "Knee"
-              },
-              {
-                "name": "Lamar Jackson",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
-                "name": "Adisa Isaac",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Hamstring"
-              }
-            ],
-            "leaders": [
-              {
-                "cat": "Passing",
-                "name": "Lamar Jackson",
-                "value": "68/97, 967 YDS, 6 TD, 1 INT"
-              },
-              {
-                "cat": "Rushing",
-                "name": "Derrick Henry",
-                "value": "198 CAR, 793 YDS, 11 TD"
-              },
-              {
-                "cat": "Receiving",
-                "name": "Zay Flowers",
-                "value": "57 REC, 785 YDS, 3 TD"
-              },
-              {
-                "cat": "Sacks",
-                "name": "Mike Green",
-                "value": "7.5"
-              },
-              {
-                "cat": "Tackles",
-                "name": "Roquan Smith",
-                "value": "91"
-              }
-            ],
-            "form": [
-              {
-                "r": "L",
-                "s": "35-13",
-                "opp": "CIN",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "36-10",
-                "opp": "BUF",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "33-10",
-                "opp": "JAC",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "23-20",
-                "opp": "LAC",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "35-33",
-                "opp": "CAR",
-                "home": false
-              }
-            ],
-            "news": [
-              {
-                "h": "Vega Ioane has been ruled out for Sunday's game",
-                "d": "Jamison Hensley gives the latest on Vega Ioane's injury status with the Ravens.",
-                "url": "https://www.espn.com/video/clip/_/id/50616417/vega-ioane-ruled-sunday-game",
-                "video": true,
-                "at": "2026-11-28T00:18:34Z"
-              },
-              {
-                "h": "Ravens' Marlon Humphrey to return to lineup; role uncertain",
-                "d": "Ravens cornerback Marlon Humphrey will play Sunday against the Texans, a week after he was benched for making disparaging comments about the city of Baltimore.",
-                "url": "https://www.espn.com/nfl/story/_/id/50614218/ravens-marlon-humphrey-return-lineup-role-uncertain",
-                "video": false,
-                "at": "2026-11-27T21:33:18Z"
-              },
-              {
-                "h": "Ryans says Texans are focused on winning each week as Ravens limp in on 6-game skid without Jackson",
-                "d": "— Despite their struggles this season, the Houston Texans still have a good shot to reach the playoffs if they finish strong.",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873085",
-                "video": false,
-                "at": "2026-11-25T23:34:32Z"
-              }
-            ]
-          },
-          "HOU": {
-            "rank": {
-              "ppg": [
-                25.9,
-                8
-              ],
-              "ypg": [
-                361.5,
-                12
-              ],
-              "pass": [
-                254.4,
-                6
-              ],
-              "rush": [
-                95.2,
-                25
-              ],
-              "oppg": [
-                22.2,
-                15
-              ],
-              "oypg": [
-                347.3,
-                16
-              ],
-              "opass": [
-                229.4,
-                25
-              ],
-              "orush": [
-                96.1,
-                8
-              ],
-              "to": [
-                4,
-                8
-              ]
-            },
-            "key": [],
-            "injuries": [
-              {
-                "name": "Keylan Rutledge",
-                "pos": "G",
-                "status": "Out",
-                "detail": "Stinger"
-              },
-              {
-                "name": "Danielle Hunter",
-                "pos": "DE",
-                "status": "Out",
-                "detail": "Strain"
-              },
-              {
-                "name": "Brevin Jordan",
-                "pos": "TE",
-                "status": "Out",
-                "detail": "Finger"
-              },
-              {
-                "name": "Kayshon Boutte",
-                "pos": "WR",
-                "status": "Out",
-                "detail": "Hip"
-              },
-              {
-                "name": "Jake Hummel",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Abdomen"
-              }
-            ],
-            "leaders": [
-              {
-                "cat": "Passing",
-                "name": "C.J. Stroud",
-                "value": "222/347, 2,656 YDS, 22 TD, 4 INT"
-              },
-              {
-                "cat": "Rushing",
-                "name": "Woody Marks",
-                "value": "107 CAR, 391 YDS, 2 TD"
-              },
-              {
-                "cat": "Receiving",
-                "name": "Nico Collins",
-                "value": "40 REC, 536 YDS, 6 TD"
-              },
-              {
-                "cat": "Sacks",
-                "name": "Will Anderson Jr.",
-                "value": "11.5"
-              },
-              {
-                "cat": "Tackles",
-                "name": "Azeez Al-Shaair",
-                "value": "68"
-              }
-            ],
-            "form": [
-              {
-                "r": "W",
-                "s": "34-31",
-                "opp": "JAC",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "27-21 OT",
-                "opp": "NYG",
-                "home": true
-              },
-              {
-                "r": "W",
-                "s": "44-22",
-                "opp": "LAC",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "27-24",
-                "opp": "CLE",
-                "home": false
-              },
-              {
-                "r": "W",
-                "s": "26-3",
-                "opp": "IND",
-                "home": true
-              }
-            ],
-            "news": [
-              {
-                "h": "Ryans says Texans are focused on winning each week as Ravens limp in on 6-game skid without Jackson",
-                "d": "— Despite their struggles this season, the Houston Texans still have a good shot to reach the playoffs if they finish strong.",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873085",
-                "video": false,
-                "at": "2026-11-25T23:34:32Z"
-              },
-              {
-                "h": "Struggling Ravens noncommittal on whether Humphrey will play Sunday vs. Texans",
-                "d": "A day after he was a healthy scratch in a 35-33 loss at the Panthers following a derogatory comment he made about the city of Baltimore, the Ravens were noncommittal on whether cornerback Marlon Humphrey would play Sunday against the Texans.",
-                "url": "https://www.espn.com/nfl/story/_/id/50577306/ravens-noncommittal-whether-cb-humphrey-play-sunday",
-                "video": false,
-                "at": "2026-11-23T23:38:39Z"
-              }
-            ]
-          }
-        }
-      },
-      "pick": "HOU",
-      "prob": 74,
-      "source": "DraftKings",
-      "kalshi": [
-        27,
-        74
-      ],
-      "note": "Ravens 4-7, Texans 4-6. Last week: Ravens lost to the Panthers 35-33; Texans beat the Colts 26-3. Kalshi has the Texans at 74%.",
-      "start": "2026-11-29T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "final",
-      "score": [
-        23,
-        26
-      ]
-    },
-    {
       "id": "w12-no-cin",
       "espnId": "401873087",
       "away": "NO",
@@ -3271,6 +2555,364 @@
       "score": [
         34,
         30
+      ]
+    },
+    {
+      "id": "w12-nyj-mia",
+      "espnId": "401873089",
+      "away": "NYJ",
+      "home": "MIA",
+      "record": [
+        "3-8",
+        "1-9"
+      ],
+      "info": {
+        "venue": "Hard Rock Stadium",
+        "city": "Miami Gardens",
+        "weather": "79° Cloudy",
+        "spread": "NYJ -5.5",
+        "total": 39.5,
+        "mlAway": "-258",
+        "mlHome": "+212"
+      },
+      "report": {
+        "updated": "2026-11-29T00:31:56.266Z",
+        "fpi": [
+          69.3,
+          30.5
+        ],
+        "edges": [
+          "Jets offense (24th in scoring) vs Dolphins defense (20th in points allowed): even matchup.",
+          "Dolphins offense (32nd in scoring) vs Jets defense (22nd in points allowed): edge to the defense."
+        ],
+        "teams": {
+          "NYJ": {
+            "rank": {
+              "ppg": [
+                20.1,
+                24
+              ],
+              "ypg": [
+                341.8,
+                18
+              ],
+              "pass": [
+                207.7,
+                21
+              ],
+              "rush": [
+                111,
+                19
+              ],
+              "oppg": [
+                25.3,
+                22
+              ],
+              "oypg": [
+                340.6,
+                12
+              ],
+              "opass": [
+                188.3,
+                4
+              ],
+              "orush": [
+                137.4,
+                30
+              ],
+              "to": [
+                3,
+                9
+              ]
+            },
+            "key": [],
+            "injuries": [
+              {
+                "name": "David Onyemata",
+                "pos": "DT",
+                "status": "Injured Reserve",
+                "detail": "Surgery"
+              },
+              {
+                "name": "Omar Cooper Jr.",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Ankle"
+              },
+              {
+                "name": "Max Mitchell",
+                "pos": "OT",
+                "status": "Injured Reserve",
+                "detail": "Concussion"
+              },
+              {
+                "name": "Kiko Mauigoa",
+                "pos": "LB",
+                "status": "Injured Reserve",
+                "detail": "Quadriceps"
+              },
+              {
+                "name": "Harrison Phillips",
+                "pos": "DT",
+                "status": "Questionable",
+                "detail": "Ankle"
+              }
+            ],
+            "leaders": [
+              {
+                "cat": "Passing",
+                "name": "Geno Smith",
+                "value": "213/313, 2,402 YDS, 15 TD, 3 INT"
+              },
+              {
+                "cat": "Rushing",
+                "name": "Braelon Allen",
+                "value": "144 CAR, 713 YDS, 3 TD"
+              },
+              {
+                "cat": "Receiving",
+                "name": "Garrett Wilson",
+                "value": "53 REC, 672 YDS, 3 TD"
+              },
+              {
+                "cat": "Sacks",
+                "name": "David Bailey",
+                "value": "9.5"
+              },
+              {
+                "cat": "Tackles",
+                "name": "Jamien Sherwood",
+                "value": "96"
+              }
+            ],
+            "form": [
+              {
+                "r": "L",
+                "s": "28-25",
+                "opp": "MIA",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "38-33",
+                "opp": "LV",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "35-12",
+                "opp": "KC",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "31-12",
+                "opp": "BUF",
+                "home": true
+              },
+              {
+                "r": "W",
+                "s": "27-24",
+                "opp": "LAC",
+                "home": false
+              }
+            ],
+            "news": [
+              {
+                "h": "Can the Jets defense step up?",
+                "d": "Rich Cimini explains how the Jets defense can be successful this weekend.",
+                "url": "https://www.espn.com/video/clip/_/id/50616981/can-jets-defense-step-up",
+                "video": true,
+                "at": "2026-11-28T01:37:59Z"
+              },
+              {
+                "h": "Jets still feeling effects of loss to Dolphins",
+                "d": "Rich Cimini reports on how Aaron Glenn and the Jets are using the loss to the Dolphins as motivation.",
+                "url": "https://www.espn.com/video/clip/_/id/50599300/jets-feeling-effects-loss-dolphins",
+                "video": true,
+                "at": "2026-11-26T15:19:18Z"
+              },
+              {
+                "h": "Dolphins playing host to Jets, as the NFL's youngest team remains mindful of rookie wall",
+                "d": "— The Miami Dolphins have a visible opponent this week. They're playing host to the rival New York Jets on Sunday.",
+                "url": "http://www.espn.com/nfl/preview?gameId=401873089",
+                "video": false,
+                "at": "2026-11-25T23:48:34Z"
+              }
+            ]
+          },
+          "MIA": {
+            "rank": {
+              "ppg": [
+                15.7,
+                32
+              ],
+              "ypg": [
+                290.4,
+                30
+              ],
+              "pass": [
+                161.9,
+                31
+              ],
+              "rush": [
+                111.7,
+                17
+              ],
+              "oppg": [
+                25,
+                20
+              ],
+              "oypg": [
+                340,
+                11
+              ],
+              "opass": [
+                212.9,
+                9
+              ],
+              "orush": [
+                116.1,
+                17
+              ],
+              "to": [
+                -1,
+                17
+              ]
+            },
+            "key": [
+              {
+                "name": "Malik Willis",
+                "pos": "QB",
+                "status": "Injured Reserve",
+                "detail": "Abdomen",
+                "why": "Quarterback"
+              }
+            ],
+            "injuries": [
+              {
+                "name": "Bradley Pinion",
+                "pos": "P",
+                "status": "Out",
+                "detail": "Groin"
+              },
+              {
+                "name": "Jared Wayne",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Quadriceps"
+              },
+              {
+                "name": "JuJu Brents",
+                "pos": "CB",
+                "status": "Out",
+                "detail": "Neck"
+              },
+              {
+                "name": "Malik Willis",
+                "pos": "QB",
+                "status": "Injured Reserve",
+                "detail": "Abdomen"
+              },
+              {
+                "name": "Ronnie Harrison Jr.",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Hamstring"
+              }
+            ],
+            "leaders": [
+              {
+                "cat": "Passing",
+                "name": "Malik Willis",
+                "value": "121/208, 1,396 YDS, 6 TD, 6 INT"
+              },
+              {
+                "cat": "Rushing",
+                "name": "Ollie Gordon II",
+                "value": "138 CAR, 608 YDS, 4 TD"
+              },
+              {
+                "cat": "Receiving",
+                "name": "Malik Washington",
+                "value": "39 REC, 430 YDS, 1 TD"
+              },
+              {
+                "cat": "Sacks",
+                "name": "Chop Robinson",
+                "value": "5"
+              },
+              {
+                "cat": "Tackles",
+                "name": "Jacob Rodriguez",
+                "value": "93"
+              }
+            ],
+            "form": [
+              {
+                "r": "W",
+                "s": "28-25",
+                "opp": "NYJ",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "24-19",
+                "opp": "NE",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "19-9",
+                "opp": "DET",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "24-22",
+                "opp": "IND",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "26-9",
+                "opp": "BUF",
+                "home": false
+              }
+            ],
+            "news": [
+              {
+                "h": "Dolphins aim to slow down Jets DE David Bailey",
+                "d": "Marcel Louis-Jacques reports on what the Dolphins need to do in order to sweep the season series against the Jets.",
+                "url": "https://www.espn.com/video/clip/_/id/50613755/dolphins-aim-slow-jets-de-david-bailey",
+                "video": true,
+                "at": "2026-11-27T20:34:34Z"
+              },
+              {
+                "h": "Dolphins playing host to Jets, as the NFL's youngest team remains mindful of rookie wall",
+                "d": "— The Miami Dolphins have a visible opponent this week. They're playing host to the rival New York Jets on Sunday.",
+                "url": "http://www.espn.com/nfl/preview?gameId=401873089",
+                "video": false,
+                "at": "2026-11-25T23:48:34Z"
+              }
+            ]
+          }
+        }
+      },
+      "pick": "NYJ",
+      "prob": 69,
+      "source": "DraftKings",
+      "kalshi": [
+        69,
+        32
+      ],
+      "note": "Jets 3-8, Dolphins 1-9. Last week: Jets beat the Chargers 27-24; Dolphins lost to the Bills 26-9. Kalshi has the Jets at 69%.",
+      "start": "2026-11-29T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        23,
+        12
       ]
     },
     {
@@ -4011,6 +3653,364 @@
       ]
     },
     {
+      "id": "w12-bal-hou",
+      "espnId": "401873085",
+      "away": "BAL",
+      "home": "HOU",
+      "record": [
+        "4-7",
+        "4-6"
+      ],
+      "info": {
+        "venue": "Reliant Stadium",
+        "city": "Houston",
+        "weather": "Indoors",
+        "spread": "HOU -6.5",
+        "total": 47.5,
+        "mlAway": "+265",
+        "mlHome": "-330"
+      },
+      "report": {
+        "updated": "2026-11-29T00:31:56.266Z",
+        "fpi": [
+          16.4,
+          83.4
+        ],
+        "edges": [
+          "Ravens offense (17th in scoring) vs Texans defense (15th in points allowed): even matchup.",
+          "Texans offense (8th in scoring) vs Ravens defense (26th in points allowed): edge to the offense."
+        ],
+        "teams": {
+          "BAL": {
+            "rank": {
+              "ppg": [
+                22,
+                17
+              ],
+              "ypg": [
+                351.9,
+                13
+              ],
+              "pass": [
+                208.3,
+                20
+              ],
+              "rush": [
+                128.5,
+                9
+              ],
+              "oppg": [
+                26.7,
+                26
+              ],
+              "oypg": [
+                342.4,
+                13
+              ],
+              "opass": [
+                220.5,
+                13
+              ],
+              "orush": [
+                109.6,
+                14
+              ],
+              "to": [
+                -7,
+                28
+              ]
+            },
+            "key": [
+              {
+                "name": "Lamar Jackson",
+                "pos": "QB",
+                "status": "Injured Reserve",
+                "detail": "Surgery",
+                "why": "Quarterback"
+              }
+            ],
+            "injuries": [
+              {
+                "name": "Olaivavega Ioane",
+                "pos": "G",
+                "status": "Out",
+                "detail": "Hand"
+              },
+              {
+                "name": "Nnamdi Madubuike",
+                "pos": "DT",
+                "status": "Out",
+                "detail": "Hamstring"
+              },
+              {
+                "name": "Jaylinn Hawkins",
+                "pos": "S",
+                "status": "Out",
+                "detail": "Knee"
+              },
+              {
+                "name": "Lamar Jackson",
+                "pos": "QB",
+                "status": "Injured Reserve",
+                "detail": "Surgery"
+              },
+              {
+                "name": "Adisa Isaac",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Hamstring"
+              }
+            ],
+            "leaders": [
+              {
+                "cat": "Passing",
+                "name": "Lamar Jackson",
+                "value": "68/97, 967 YDS, 6 TD, 1 INT"
+              },
+              {
+                "cat": "Rushing",
+                "name": "Derrick Henry",
+                "value": "198 CAR, 793 YDS, 11 TD"
+              },
+              {
+                "cat": "Receiving",
+                "name": "Zay Flowers",
+                "value": "57 REC, 785 YDS, 3 TD"
+              },
+              {
+                "cat": "Sacks",
+                "name": "Mike Green",
+                "value": "7.5"
+              },
+              {
+                "cat": "Tackles",
+                "name": "Roquan Smith",
+                "value": "91"
+              }
+            ],
+            "form": [
+              {
+                "r": "L",
+                "s": "35-13",
+                "opp": "CIN",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "36-10",
+                "opp": "BUF",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "33-10",
+                "opp": "JAC",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "23-20",
+                "opp": "LAC",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "35-33",
+                "opp": "CAR",
+                "home": false
+              }
+            ],
+            "news": [
+              {
+                "h": "Vega Ioane has been ruled out for Sunday's game",
+                "d": "Jamison Hensley gives the latest on Vega Ioane's injury status with the Ravens.",
+                "url": "https://www.espn.com/video/clip/_/id/50616417/vega-ioane-ruled-sunday-game",
+                "video": true,
+                "at": "2026-11-28T00:18:34Z"
+              },
+              {
+                "h": "Ravens' Marlon Humphrey to return to lineup; role uncertain",
+                "d": "Ravens cornerback Marlon Humphrey will play Sunday against the Texans, a week after he was benched for making disparaging comments about the city of Baltimore.",
+                "url": "https://www.espn.com/nfl/story/_/id/50614218/ravens-marlon-humphrey-return-lineup-role-uncertain",
+                "video": false,
+                "at": "2026-11-27T21:33:18Z"
+              },
+              {
+                "h": "Ryans says Texans are focused on winning each week as Ravens limp in on 6-game skid without Jackson",
+                "d": "— Despite their struggles this season, the Houston Texans still have a good shot to reach the playoffs if they finish strong.",
+                "url": "http://www.espn.com/nfl/preview?gameId=401873085",
+                "video": false,
+                "at": "2026-11-25T23:34:32Z"
+              }
+            ]
+          },
+          "HOU": {
+            "rank": {
+              "ppg": [
+                25.9,
+                8
+              ],
+              "ypg": [
+                361.5,
+                12
+              ],
+              "pass": [
+                254.4,
+                6
+              ],
+              "rush": [
+                95.2,
+                25
+              ],
+              "oppg": [
+                22.2,
+                15
+              ],
+              "oypg": [
+                347.3,
+                16
+              ],
+              "opass": [
+                229.4,
+                25
+              ],
+              "orush": [
+                96.1,
+                8
+              ],
+              "to": [
+                4,
+                8
+              ]
+            },
+            "key": [],
+            "injuries": [
+              {
+                "name": "Keylan Rutledge",
+                "pos": "G",
+                "status": "Out",
+                "detail": "Stinger"
+              },
+              {
+                "name": "Danielle Hunter",
+                "pos": "DE",
+                "status": "Out",
+                "detail": "Strain"
+              },
+              {
+                "name": "Brevin Jordan",
+                "pos": "TE",
+                "status": "Out",
+                "detail": "Finger"
+              },
+              {
+                "name": "Kayshon Boutte",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Hip"
+              },
+              {
+                "name": "Jake Hummel",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Abdomen"
+              }
+            ],
+            "leaders": [
+              {
+                "cat": "Passing",
+                "name": "C.J. Stroud",
+                "value": "222/347, 2,656 YDS, 22 TD, 4 INT"
+              },
+              {
+                "cat": "Rushing",
+                "name": "Woody Marks",
+                "value": "107 CAR, 391 YDS, 2 TD"
+              },
+              {
+                "cat": "Receiving",
+                "name": "Nico Collins",
+                "value": "40 REC, 536 YDS, 6 TD"
+              },
+              {
+                "cat": "Sacks",
+                "name": "Will Anderson Jr.",
+                "value": "11.5"
+              },
+              {
+                "cat": "Tackles",
+                "name": "Azeez Al-Shaair",
+                "value": "68"
+              }
+            ],
+            "form": [
+              {
+                "r": "W",
+                "s": "34-31",
+                "opp": "JAC",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "27-21 OT",
+                "opp": "NYG",
+                "home": true
+              },
+              {
+                "r": "W",
+                "s": "44-22",
+                "opp": "LAC",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "27-24",
+                "opp": "CLE",
+                "home": false
+              },
+              {
+                "r": "W",
+                "s": "26-3",
+                "opp": "IND",
+                "home": true
+              }
+            ],
+            "news": [
+              {
+                "h": "Ryans says Texans are focused on winning each week as Ravens limp in on 6-game skid without Jackson",
+                "d": "— Despite their struggles this season, the Houston Texans still have a good shot to reach the playoffs if they finish strong.",
+                "url": "http://www.espn.com/nfl/preview?gameId=401873085",
+                "video": false,
+                "at": "2026-11-25T23:34:32Z"
+              },
+              {
+                "h": "Struggling Ravens noncommittal on whether Humphrey will play Sunday vs. Texans",
+                "d": "A day after he was a healthy scratch in a 35-33 loss at the Panthers following a derogatory comment he made about the city of Baltimore, the Ravens were noncommittal on whether cornerback Marlon Humphrey would play Sunday against the Texans.",
+                "url": "https://www.espn.com/nfl/story/_/id/50577306/ravens-noncommittal-whether-cb-humphrey-play-sunday",
+                "video": false,
+                "at": "2026-11-23T23:38:39Z"
+              }
+            ]
+          }
+        }
+      },
+      "pick": "HOU",
+      "prob": 74,
+      "source": "DraftKings",
+      "kalshi": [
+        27,
+        74
+      ],
+      "note": "Ravens 4-7, Texans 4-6. Last week: Ravens lost to the Panthers 35-33; Texans beat the Colts 26-3. Kalshi has the Texans at 74%.",
+      "start": "2026-11-29T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        23,
+        26
+      ]
+    },
+    {
       "id": "w12-ne-lac",
       "espnId": "401873093",
       "away": "NE",
@@ -4363,10 +4363,10 @@
       "kick": "Sun 1:05 PM",
       "status": "live",
       "score": [
-        14,
+        21,
         7
       ],
-      "live": "2nd qtr 8:14"
+      "live": "Halftime"
     },
     {
       "id": "w12-was-ari",
@@ -4730,9 +4730,9 @@
       "status": "live",
       "score": [
         7,
-        0
+        7
       ],
-      "live": "2nd qtr 8:12"
+      "live": "Halftime"
     },
     {
       "id": "w12-sea-sf",
@@ -5095,10 +5095,10 @@
       "kick": "Sun 1:25 PM",
       "status": "live",
       "score": [
-        7,
+        14,
         3
       ],
-      "live": "2nd qtr 11:47"
+      "live": "2nd qtr 0:21"
     },
     {
       "id": "w12-lv-cle",
@@ -5118,11 +5118,11 @@
         "weather": "50° Rain",
         "spread": "CLE -6",
         "total": 37.5,
-        "mlAway": "+206",
-        "mlHome": "-250"
+        "mlAway": "+215",
+        "mlHome": "-261"
       },
       "report": {
-        "updated": "2026-11-29T21:27:28.690Z",
+        "updated": "2026-11-29T22:49:43.311Z",
         "fpi": [
           32.8,
           66.9
@@ -5483,7 +5483,7 @@
         "mlHome": "-170"
       },
       "report": {
-        "updated": "2026-11-29T21:27:28.690Z",
+        "updated": "2026-11-29T22:49:43.311Z",
         "fpi": [
           32.3,
           67.4
@@ -6088,7 +6088,7 @@
           "ticker": "KXNFLRECYDS-26NOV29WASARI-WASAWILLIAMS14-20",
           "result": null,
           "why": "Team leader in receiving: 37 REC, 448 YDS, 2 TD.",
-          "live": 78
+          "live": 100
         },
         {
           "game": "w12-ne-lac",
@@ -6099,7 +6099,7 @@
           "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-10",
           "result": null,
           "why": "Team leader in receiving: 32 REC, 438 YDS, 4 TD.",
-          "live": 74
+          "live": 60
         }
       ]
     },
@@ -6134,7 +6134,7 @@
           "ticker": "KXNFLRECYDS-26NOV29SEASF-SEAJSMITHNJIGBA11-110",
           "result": null,
           "why": "Team leader in receiving: 79 REC, 1,207 YDS, 10 TD.",
-          "live": 26
+          "live": 100
         }
       ]
     },
@@ -6289,7 +6289,7 @@
           "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-15",
           "result": null,
           "why": "Team leader in receiving: 32 REC, 438 YDS, 4 TD.",
-          "live": 67
+          "live": 47
         },
         {
           "game": "w12-no-cin",
@@ -6311,7 +6311,7 @@
           "ticker": "KXNFLRECYDS-26NOV29SEASF-SFGKITTLE85-30",
           "result": null,
           "why": "Team leader in receiving: 47 REC, 591 YDS, 7 TD.",
-          "live": 56
+          "live": 42
         },
         {
           "game": "w12-atl-min",
@@ -6342,11 +6342,11 @@
       "prob": 83,
       "result": null
     },
-    "KXNFLRSHYDS-26NOV30CARTB-CARCHUBBARD30-40": {
+    "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
       "game": "w12-car-tb",
       "player": "Chuba Hubbard",
-      "bet": "40+ rushing yards",
-      "prob": 81,
+      "bet": "2+ receptions",
+      "prob": 79,
       "result": null
     },
     "KXNFLPASSYDS-26NOV26CHIDET-CHICWILLIAMS18-200": {
@@ -6418,8 +6418,8 @@
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 78,
-      "liveAt": "2026-11-29T22:12:21.897Z"
+      "live": 100,
+      "liveAt": "2026-11-29T22:49:48.751Z"
     },
     "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-10": {
       "game": "w12-ne-lac",
@@ -6427,8 +6427,8 @@
       "bet": "10+ receiving yards",
       "prob": 79,
       "result": null,
-      "live": 74,
-      "liveAt": "2026-11-29T22:12:21.897Z"
+      "live": 60,
+      "liveAt": "2026-11-29T22:49:48.751Z"
     },
     "KXNFLRECYDS-26NOV29NYJMIA-MIAOGORDON0-15": {
       "game": "w12-nyj-mia",
@@ -6436,7 +6436,6 @@
       "bet": "15+ receiving yards",
       "prob": 40,
       "result": "hit",
-      "liveAt": "2026-11-29T21:27:34.858Z",
       "actual": 48,
       "played": true
     },
@@ -6446,8 +6445,8 @@
       "bet": "110+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 26,
-      "liveAt": "2026-11-29T22:12:21.897Z"
+      "live": 100,
+      "liveAt": "2026-11-29T22:49:48.751Z"
     },
     "KXNFLPASSYDS-26NOV25GBLAR-LARMSTAFFORD9-175": {
       "game": "w12-gb-la",
@@ -6536,8 +6535,8 @@
       "bet": "15+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 67,
-      "liveAt": "2026-11-29T22:12:21.897Z"
+      "live": 47,
+      "liveAt": "2026-11-29T22:49:48.751Z"
     },
     "KXNFLRECYDS-26NOV29NOCIN-CINJCHASE1-70": {
       "game": "w12-no-cin",
@@ -6554,8 +6553,8 @@
       "bet": "30+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 56,
-      "liveAt": "2026-11-29T22:12:21.897Z"
+      "live": 42,
+      "liveAt": "2026-11-29T22:49:48.751Z"
     },
     "KXNFLRECYDS-26NOV29ATLMIN-ATLDLONDON5-50": {
       "game": "w12-atl-min",
@@ -6565,13 +6564,6 @@
       "result": "hit",
       "actual": 108,
       "played": true
-    },
-    "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
-      "game": "w12-car-tb",
-      "player": "Chuba Hubbard",
-      "bet": "2+ receptions",
-      "prob": 79,
-      "result": null
     }
   }
 }
