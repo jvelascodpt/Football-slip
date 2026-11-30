@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Sun Nov 29, 2:49 PM PT",
-  "refreshed": "Sun Nov 29, 2:49 PM PT",
+  "updated": "Sun Nov 29, 5:17 PM PT",
+  "refreshed": "Sun Nov 29, 5:17 PM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -4361,12 +4361,11 @@
       "note": "Patriots 5-5, Chargers 1-9. Last week: Chargers lost to the Jets 27-24. Kalshi has the Patriots at 60%.",
       "start": "2026-11-29T21:05:00.000Z",
       "kick": "Sun 1:05 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        21,
-        7
-      ],
-      "live": "Halftime"
+        35,
+        10
+      ]
     },
     {
       "id": "w12-was-ari",
@@ -4727,12 +4726,11 @@
       "note": "Commanders 4-5-1, Cardinals 3-8. Last week: Commanders beat the Bengals 22-20; Cardinals lost to the Chiefs 34-7. Kalshi has the Commanders at 75%.",
       "start": "2026-11-29T21:25:00.000Z",
       "kick": "Sun 1:25 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        7,
-        7
-      ],
-      "live": "Halftime"
+        27,
+        17
+      ]
     },
     {
       "id": "w12-sea-sf",
@@ -5093,12 +5091,11 @@
       "note": "Seahawks 6-4, 49ers 9-1. Last week: 49ers beat the Vikings 35-10. Close to a coin flip. Kalshi has the Seahawks at 53%.",
       "start": "2026-11-29T21:25:00.000Z",
       "kick": "Sun 1:25 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        14,
-        3
-      ],
-      "live": "2nd qtr 0:21"
+        17,
+        20
+      ]
     },
     {
       "id": "w12-lv-cle",
@@ -5116,13 +5113,13 @@
         "venue": "Huntington Bank Field",
         "city": "Cleveland",
         "weather": "50° Rain",
-        "spread": "CLE -6",
+        "spread": "CLE -6.5",
         "total": 37.5,
-        "mlAway": "+215",
-        "mlHome": "-261"
+        "mlAway": "+223",
+        "mlHome": "-271"
       },
       "report": {
-        "updated": "2026-11-29T22:49:43.311Z",
+        "updated": "2026-11-30T01:17:33.638Z",
         "fpi": [
           32.8,
           66.9
@@ -5171,45 +5168,37 @@
                 9
               ]
             },
-            "key": [
-              {
-                "name": "Brock Bowers",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Ankle",
-                "why": "Team leader in receiving"
-              }
-            ],
+            "key": [],
             "injuries": [
               {
-                "name": "Darrell Luter Jr.",
-                "pos": "CB",
-                "status": "Out",
-                "detail": "Knee"
-              },
-              {
-                "name": "Jackson Powers-Johnson",
-                "pos": "G",
-                "status": "Injured Reserve",
-                "detail": "Achilles"
-              },
-              {
-                "name": "Tim Keenan III",
+                "name": "JJ Pegues",
                 "pos": "DT",
-                "status": "Injured Reserve",
-                "detail": "Knee"
+                "status": "Out",
+                "detail": "Elbow"
               },
               {
-                "name": "Brock Bowers",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Ankle"
+                "name": "Dont'e Thornton Jr.",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Coach's Decision"
               },
               {
-                "name": "Patrick Johnson",
-                "pos": "DE",
-                "status": "Questionable",
+                "name": "Tonka Hemingway",
+                "pos": "DT",
+                "status": "Out",
                 "detail": "Stinger"
+              },
+              {
+                "name": "Dalton Johnson",
+                "pos": "S",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Adam Butler",
+                "pos": "DT",
+                "status": "Out",
+                "detail": "Concussion"
               }
             ],
             "leaders": [
@@ -5334,37 +5323,52 @@
                 16
               ]
             },
-            "key": [],
+            "key": [
+              {
+                "name": "Dillon Gabriel",
+                "pos": "QB",
+                "status": "Out",
+                "detail": "Coach's Decision",
+                "why": "Quarterback"
+              },
+              {
+                "name": "Taylen Green",
+                "pos": "QB",
+                "status": "Out",
+                "detail": "Coach's Decision",
+                "why": "Quarterback"
+              }
+            ],
             "injuries": [
               {
-                "name": "Derek Barnett",
-                "pos": "DE",
+                "name": "Dillon Gabriel",
+                "pos": "QB",
                 "status": "Out",
-                "detail": "Hamstring"
-              },
-              {
-                "name": "Michael Burton",
-                "pos": "FB",
-                "status": "Injured Reserve",
-                "detail": "Calf"
-              },
-              {
-                "name": "Kalia Davis",
-                "pos": "DT",
-                "status": "Injured Reserve",
-                "detail": "Quadriceps"
+                "detail": "Coach's Decision"
               },
               {
                 "name": "Denzel Boston",
                 "pos": "WR",
-                "status": "Questionable",
+                "status": "Out",
                 "detail": "Quadriceps"
               },
               {
-                "name": "Austin Barber",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Knee"
+                "name": "Noah Igbinoghene",
+                "pos": "CB",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Jamree Kromah",
+                "pos": "DE",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Taylen Green",
+                "pos": "QB",
+                "status": "Out",
+                "detail": "Coach's Decision"
               }
             ],
             "leaders": [
@@ -5453,13 +5457,13 @@
         }
       },
       "pick": "CLE",
-      "prob": 69,
+      "prob": 70,
       "source": "DraftKings",
       "kalshi": [
-        31,
-        70
+        28,
+        73
       ],
-      "note": "Raiders 4-7, Browns 6-4. Last week: Raiders lost to the Broncos 38-24. Kalshi has the Browns at 70%."
+      "note": "Raiders 4-7, Browns 6-4. Last week: Raiders lost to the Broncos 38-24. Kalshi has the Browns at 73%."
     },
     {
       "id": "w12-car-tb",
@@ -5479,11 +5483,11 @@
         "weather": "67° Cloudy",
         "spread": "TB -3",
         "total": 43.5,
-        "mlAway": "+143",
-        "mlHome": "-170"
+        "mlAway": "+147",
+        "mlHome": "-175"
       },
       "report": {
-        "updated": "2026-11-29T22:49:43.311Z",
+        "updated": "2026-11-30T01:17:33.638Z",
         "fpi": [
           32.3,
           67.4
@@ -5626,6 +5630,13 @@
             ],
             "news": [
               {
+                "h": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
+                "d": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
+                "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver",
+                "video": false,
+                "at": "2026-11-30T00:42:38Z"
+              },
+              {
                 "h": "Panthers look to rebound against the Buccaneers",
                 "d": "Mike Kaye breaks down how the Panthers can bounce back from their Week 7 loss to the Buccaneers.",
                 "url": "https://www.espn.com/video/clip/_/id/50624502/panthers-look-rebound-buccaneers",
@@ -5638,13 +5649,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
                 "video": false,
                 "at": "2026-11-28T20:32:56Z"
-              },
-              {
-                "h": "Playoff hero Patrick Jeffers is now in the ESPN fantasy football Hall of Fame",
-                "d": "For five weeks at the end of 1999, Patrick Jeffers was was a fantasy football league winner, highlighted by a 33-point effort in Week 16.",
-                "url": "https://www.espn.com/fantasy/football/story/_/id/50607115/fantasy-football-hall-fame-patrick-jeffers",
-                "video": false,
-                "at": "2026-11-27T15:00:08Z"
               }
             ]
           },
@@ -5792,13 +5796,13 @@
         }
       },
       "pick": "TB",
-      "prob": 60,
+      "prob": 61,
       "source": "DraftKings",
       "kalshi": [
-        40,
-        61
+        39,
+        62
       ],
-      "note": "Panthers 5-5, Buccaneers 3-7. Last week: Panthers beat the Ravens 35-33; Buccaneers lost to the Lions 31-21. Kalshi has the Buccaneers at 61%."
+      "note": "Panthers 5-5, Buccaneers 3-7. Last week: Panthers beat the Ravens 35-33; Buccaneers lost to the Lions 31-21. Kalshi has the Buccaneers at 62%."
     }
   ],
   "parlays": [
@@ -5926,6 +5930,22 @@
       ],
       "note": "The two likeliest underdogs: 49ers 47%, Chargers 41%. Small stake only. Take 2: take 1 busted.",
       "round": 2
+    },
+    {
+      "name": "Underdog swing",
+      "tag": "Long shot",
+      "legs": [
+        [
+          "w12-car-tb",
+          "CAR"
+        ],
+        [
+          "w12-lv-cle",
+          "LV"
+        ]
+      ],
+      "note": "The two likeliest underdogs: Panthers 39%, Raiders 30%. Small stake only. Take 3: take 2 busted.",
+      "round": 3
     }
   ],
   "tickets": [],
@@ -6086,9 +6106,9 @@
           "bet": "20+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26NOV29WASARI-WASAWILLIAMS14-20",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 37 REC, 448 YDS, 2 TD.",
-          "live": 100
+          "actual": 32
         },
         {
           "game": "w12-ne-lac",
@@ -6097,9 +6117,9 @@
           "bet": "10+ receiving yards",
           "prob": 79,
           "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-10",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 32 REC, 438 YDS, 4 TD.",
-          "live": 60
+          "actual": 18
         }
       ]
     },
@@ -6132,9 +6152,9 @@
           "bet": "110+ receiving yards",
           "prob": 40,
           "ticker": "KXNFLRECYDS-26NOV29SEASF-SEAJSMITHNJIGBA11-110",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 79 REC, 1,207 YDS, 10 TD.",
-          "live": 100
+          "actual": 138
         }
       ]
     },
@@ -6287,9 +6307,9 @@
           "bet": "15+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-15",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 32 REC, 438 YDS, 4 TD.",
-          "live": 47
+          "actual": 18
         },
         {
           "game": "w12-no-cin",
@@ -6309,9 +6329,9 @@
           "bet": "30+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26NOV29SEASF-SFGKITTLE85-30",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 47 REC, 591 YDS, 7 TD.",
-          "live": 42
+          "actual": 55
         },
         {
           "game": "w12-atl-min",
@@ -6417,18 +6437,18 @@
       "player": "Antonio Williams",
       "bet": "20+ receiving yards",
       "prob": 80,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-11-29T22:49:48.751Z"
+      "result": "hit",
+      "actual": 32,
+      "played": true
     },
     "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-10": {
       "game": "w12-ne-lac",
       "player": "DeMario Douglas",
       "bet": "10+ receiving yards",
       "prob": 79,
-      "result": null,
-      "live": 60,
-      "liveAt": "2026-11-29T22:49:48.751Z"
+      "result": "hit",
+      "actual": 18,
+      "played": true
     },
     "KXNFLRECYDS-26NOV29NYJMIA-MIAOGORDON0-15": {
       "game": "w12-nyj-mia",
@@ -6444,9 +6464,9 @@
       "player": "Jaxon Smith-Njigba",
       "bet": "110+ receiving yards",
       "prob": 40,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-11-29T22:49:48.751Z"
+      "result": "hit",
+      "actual": 138,
+      "played": true
     },
     "KXNFLPASSYDS-26NOV25GBLAR-LARMSTAFFORD9-175": {
       "game": "w12-gb-la",
@@ -6534,9 +6554,9 @@
       "player": "DeMario Douglas",
       "bet": "15+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 47,
-      "liveAt": "2026-11-29T22:49:48.751Z"
+      "result": "hit",
+      "actual": 18,
+      "played": true
     },
     "KXNFLRECYDS-26NOV29NOCIN-CINJCHASE1-70": {
       "game": "w12-no-cin",
@@ -6552,9 +6572,9 @@
       "player": "George Kittle",
       "bet": "30+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 42,
-      "liveAt": "2026-11-29T22:49:48.751Z"
+      "result": "hit",
+      "actual": 55,
+      "played": true
     },
     "KXNFLRECYDS-26NOV29ATLMIN-ATLDLONDON5-50": {
       "game": "w12-atl-min",
