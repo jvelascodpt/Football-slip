@@ -301,7 +301,7 @@ function parlayCard(pl, i) {
   const canLoad = pl.legs.every((l) => game(l[0])?.status === "upcoming");
   return `<article class="card${s === "miss" ? " busted" : ""}">
     <div class="meta"><b style="color:var(--ink);font-size:15px">${esc(pl.name)}</b>${pl.tag ? `<span class="pill">${esc(pl.tag)}</span>` : ""}${pl.round > 1 ? `<span class="pill new">Take ${pl.round}</span>` : ""}<span class="pill ${s === "pending" ? "" : s} sp">${stateLabel[s]}</span></div>
-    ${legsList(pl.legs, {})}${progressBar(pl.legs)}
+    ${legsList(pl.legs, {})}${progressBar(pl.legs)}${s === "hit" ? `<p class="hitnote">✓ It hit${loggedTeamBet(pl) ? " · see your bet above" : ""}</p>` : ""}
     <div class="big"><b>${pct(p)}</b><span>estimated chance before kickoff<br>Fair payout on $10 is ${money(10 / p)}.</span></div>
     ${pl.note ? `<p class="note">${esc(pl.note)}</p>` : ""}
     ${loggedTeamBet(pl) ? `<p class="logged">✓ Logged as your bet</p>` : canLoad ? `<div class="btnrow"><button class="btn ghost" data-logparlay="${i}">Log this as my bet</button></div>` : ""}</article>`;
@@ -458,14 +458,14 @@ function propCard(p, i) {
   const prob = legs.reduce((a, l) => a * propChance(l), 1);
   const pay = kalshi ? 10 / prob : legs.reduce((a, l) => a * decimalFromAmerican(l.odds), 1) * 10;
   const open = legs.every((l) => { const g = game(l.game); return g && !locked(g); });
-  return `<article class="card${i || s === "miss" ? "" : " feat"}${s === "hit" ? " won" : ""}${s === "miss" ? " busted" : ""}">
+  return `<article class="card${i || s === "miss" ? "" : " feat"}${s === "miss" ? " busted" : ""}">
     <div class="meta"><b style="color:var(--ink);font-size:15px">${esc(p.name)}</b>${p.tag ? `<span class="pill${i ? "" : " lock"}">${esc(p.tag)}</span>` : ""}<span class="pill ${s === "pending" ? "" : s} sp">${stateLabel[s]}</span></div>
     <ul class="legs">${legs.map((l) => {
       const g = game(l.game), st = legState(game)(l);
       return `<li><span class="dot ${st}" title="${stateLabel[st]}"></span>${badge(l.team)}<span><b>${esc(l.player)}</b> ${esc(l.bet)}</span><span class="p">${propLabel(l, st) || (l.prob != null ? l.prob + "%" : fmtOdds(l.odds))}</span>
         ${l.why || g ? `<p class="why">${g ? `${esc(nick(g.away))} at ${esc(nick(g.home))}, ${esc(g.kick)} PT. ` : ""}${esc(l.why || "")}</p>` : ""}</li>`;
     }).join("")}</ul>
-    ${progressBar(legs)}${s === "hit" ? winBlock(`p${wk.week}-${i}`, 10, pay, `It hit · $10 at fair odds pays ${money(pay)}`) : ""}
+    ${progressBar(legs)}${s === "hit" ? `<p class="hitnote">✓ It hit${loggedBet(p) ? " · see your bet on the Parlays tab" : ""}</p>` : ""}
     <div class="big"><b>${pct(prob)}</b><span>chance all ${legs.length} hit, from ${kalshi ? "Kalshi prices" : "book prices"}<br>${kalshi ? `Fair payout on $10 is ${money(pay)}` : `Pays about ${money(pay)} on $10 as a regular parlay`}</span></div>
     ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
     ${loggedBet(p) ? `<p class="logged">✓ Logged as your bet${betLocked(legs) ? " · <a href=\"#tracker\">see it in Tracker</a>" : " · <a href=\"#parlays\">see it in Parlays</a>"}</p>`
