@@ -206,11 +206,17 @@ function viewPicks() {
       : status ? `<span class="pill ${g.status === "live" ? "live" : ""} sp">${lk && g.status !== "final" ? "🔒 " : ""}${status}</span>`
       : !mineT ? `<span class="pill need sp">Make your pick</span>` : `<span class="pill sp">Locks at kickoff</span>`;
     const bar = g.prob != null ? `<div class="bar${g.pick === g.home ? " r" : ""}"><i style="width:${g.prob}%;background:${(COLORS[espnAb(g.pick)] || ["var(--accent)"])[0]}"></i></div>` : "";
-    return `<article class="card">
+    return `<article class="card" id="g-${g.id}">
       <div class="meta"><span>${esc(g.kick)} PT</span>${t ? `<span class="pill ${t[0]}">${t[1]}</span>` : ""}${k.value ? `<span class="pill value">Kalshi value: ${esc(nick(k.value))}</span>` : ""}${right}</div>
       <div class="teams">${btn(g.away, 0)}${btn(g.home, 1)}</div>${bar}${k.html}${gameInfo(g)}
       ${g.note ? `<p class="note">${esc(g.note)}</p>` : ""}${reportBlock(g)}${newsBlock(g)}</article>`;
   }).join("");
+  // Side rail: away logo over home logo, kick day underneath (gold for Thu/Sat/Mon). Orange dot = pick still to make.
+  const jl = (t) => `<span class="jl"><img src="${logoUrl(t)}" alt="" onerror="this.replaceWith(document.createTextNode('${esc(espnAb(t))}'))"></span>`;
+  const rail = wk.games.length ? `<div class="jump" role="navigation" aria-label="Jump to a matchup">${wk.games.map((g) => {
+    const day = String(g.kick || "").slice(0, 3), need = !wk.preview && !locked(g) && !myPicks[g.id];
+    return `<button type="button" data-jump="${g.id}" class="${need ? "need" : ""}" title="${esc(g.away)} at ${esc(g.home)} · ${esc(g.kick)} PT" aria-label="${esc(nick(g.away))} at ${esc(nick(g.home))}, ${esc(g.kick)}">${jl(g.away)}${jl(g.home)}<span class="jd${day && day !== "Sun" ? " prime" : ""}">${esc(day)}</span></button>`;
+  }).join("")}</div>` : "";
   if (wk.preview) {
     const opens = picksOpen(wk), byes = 32 - 2 * wk.games.length;
     return `<section class="sec">
@@ -220,7 +226,7 @@ function viewPicks() {
       <div class="tile"><b>${esc(opens)}</b><span>Picks open</span></div>
     </div>
     <div class="sechead"><h2>Week ${wk.week} preview</h2><small>Look-ahead only · picks open ${esc(opens)}</small></div>
-    ${rows}</section>`;
+    ${rows}</section>${rail}`;
   }
   return `<section class="sec">
     <div class="summary">
@@ -229,7 +235,7 @@ function viewPicks() {
       <div class="tile"><b>${toMake}</b><span>Picks left to make</span></div>
     </div>
     <div class="sechead"><h2>Week ${wk.week} picks</h2><small>Tap who you think wins · locks at kickoff</small></div>
-    ${rows || `<p class="empty">No games in this week's file.</p>`}</section>`;
+    ${rows || `<p class="empty">No games in this week's file.</p>`}</section>${rail}`;
 }
 
 /* ---------- parlays ---------- */
@@ -667,6 +673,7 @@ function render() {
   // "picks Tue 5:00 AM" is when the picks were set; "updated" is the latest injuries/news/props/scores run.
   const short = (s) => String(s || "").replace(/^(\w{3}) \w{3} \d+, /, "$1 ");
   $("#updated").textContent = `${wk.season} season · picks set ${short(wk.updated)}${wk.refreshed && wk.refreshed !== wk.updated ? ` · updated ${short(wk.refreshed)}` : ""}`;
+  document.querySelector(".wrap").classList.toggle("rail", v === "picks" && wk.games.length > 0);
   $("#view").innerHTML = v === "picks" ? viewPicks() : v === "parlays" ? viewParlays() : v === "props" ? viewProps() : viewTracker();
   document.querySelectorAll("[data-win]").forEach((el) => { if (!celebrated.has(el.dataset.win)) celebrated.set(el.dataset.win, Date.now()); });
   calc();
@@ -719,6 +726,15 @@ $("#theme").addEventListener("click", () => { theme = THEMES[(THEMES.indexOf(the
 window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
 $("#refresh").addEventListener("click", (e) => { const b = e.currentTarget; b.classList.add("busy"); b.disabled = true; setTimeout(() => location.reload(), 150); });
 document.addEventListener("click", (e) => {
+  const j = e.target.closest("[data-jump]");
+  if (j) {
+    const el = document.getElementById("g-" + j.dataset.jump);
+    if (el) {
+      el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1500);
+    }
+    return;
+  }
   const t = e.target.closest("[data-g]");
   if (t && !t.disabled) { setPick(game(t.dataset.g), t.dataset.t); return; }
   const lp = e.target.closest("[data-logprop]");
