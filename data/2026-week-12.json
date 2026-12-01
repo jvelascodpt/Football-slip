@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Mon Nov 30, 8:12 PM PT",
-  "refreshed": "Mon Nov 30, 10:28 PM PT",
+  "updated": "Tue Dec 1, 12:56 AM PT",
+  "refreshed": "Tue Dec 1, 12:56 AM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -6359,35 +6359,6 @@
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26NOV30CARTB-CARTMCMILLAN4-30": {
-      "game": "w12-car-tb",
-      "player": "Tetairoa McMillan",
-      "bet": "30+ receiving yards",
-      "prob": 80,
-      "result": "hit",
-      "liveAt": "2026-12-01T04:12:44.305Z",
-      "actual": 77,
-      "played": true
-    },
-    "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15": {
-      "game": "w12-car-tb",
-      "player": "Emeka Egbuka",
-      "bet": "15+ receiving yards",
-      "prob": 83,
-      "result": "hit",
-      "liveAt": "2026-12-01T04:12:44.305Z",
-      "actual": 74,
-      "played": true
-    },
-    "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
-      "game": "w12-car-tb",
-      "player": "Chuba Hubbard",
-      "bet": "2+ receptions",
-      "prob": 79,
-      "result": "hit",
-      "actual": 4,
-      "played": true
-    },
     "KXNFLPASSYDS-26NOV26CHIDET-CHICWILLIAMS18-200": {
       "game": "w12-chi-det",
       "player": "Caleb Williams",
@@ -6485,6 +6456,33 @@
       "prob": 40,
       "result": "hit",
       "actual": 138,
+      "played": true
+    },
+    "KXNFLRECYDS-26NOV30CARTB-CARTMCMILLAN4-30": {
+      "game": "w12-car-tb",
+      "player": "Tetairoa McMillan",
+      "bet": "30+ receiving yards",
+      "prob": 80,
+      "result": "hit",
+      "actual": 77,
+      "played": true
+    },
+    "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15": {
+      "game": "w12-car-tb",
+      "player": "Emeka Egbuka",
+      "bet": "15+ receiving yards",
+      "prob": 83,
+      "result": "hit",
+      "actual": 74,
+      "played": true
+    },
+    "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
+      "game": "w12-car-tb",
+      "player": "Chuba Hubbard",
+      "bet": "2+ receptions",
+      "prob": 79,
+      "result": "hit",
+      "actual": 4,
       "played": true
     },
     "KXNFLPASSYDS-26NOV25GBLAR-LARMSTAFFORD9-175": {
