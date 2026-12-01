@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Sun Nov 29, 5:17 PM PT",
-  "refreshed": "Mon Nov 30, 12:45 AM PT",
+  "updated": "Mon Nov 30, 8:12 PM PT",
+  "refreshed": "Mon Nov 30, 8:12 PM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -5102,9 +5102,6 @@
       "espnId": "401873086",
       "away": "LV",
       "home": "CLE",
-      "start": "2026-11-30T01:20:00.000Z",
-      "kick": "Sun 5:20 PM",
-      "status": "final",
       "record": [
         "4-7",
         "6-4"
@@ -5464,6 +5461,9 @@
         73
       ],
       "note": "Raiders 4-7, Browns 6-4. Last week: Raiders lost to the Broncos 38-24. Kalshi has the Browns at 73%.",
+      "start": "2026-11-30T01:20:00.000Z",
+      "kick": "Sun 5:20 PM",
+      "status": "final",
       "score": [
         16,
         13
@@ -5474,9 +5474,6 @@
       "espnId": "401873094",
       "away": "CAR",
       "home": "TB",
-      "start": "2026-12-01T01:15:00.000Z",
-      "kick": "Mon 5:15 PM",
-      "status": "upcoming",
       "record": [
         "5-5",
         "3-7"
@@ -5806,7 +5803,15 @@
         39,
         62
       ],
-      "note": "Panthers 5-5, Buccaneers 3-7. Last week: Panthers beat the Ravens 35-33; Buccaneers lost to the Lions 31-21. Kalshi has the Buccaneers at 62%."
+      "note": "Panthers 5-5, Buccaneers 3-7. Last week: Panthers beat the Ravens 35-33; Buccaneers lost to the Lions 31-21. Kalshi has the Buccaneers at 62%.",
+      "start": "2026-12-01T01:15:00.000Z",
+      "kick": "Mon 5:15 PM",
+      "status": "live",
+      "score": [
+        38,
+        20
+      ],
+      "live": "4th qtr 1:14"
     }
   ],
   "parlays": [
@@ -5954,46 +5959,6 @@
   ],
   "tickets": [],
   "props": [
-    {
-      "auto": true,
-      "key": "w12-car-tb",
-      "game": "w12-car-tb",
-      "name": "Panthers at Buccaneers",
-      "tag": "Mon · Safe",
-      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
-      "legs": [
-        {
-          "game": "w12-car-tb",
-          "team": "CAR",
-          "player": "Tetairoa McMillan",
-          "bet": "30+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26NOV30CARTB-CARTMCMILLAN4-30",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 731 YDS, 4 TD."
-        },
-        {
-          "game": "w12-car-tb",
-          "team": "TB",
-          "player": "Emeka Egbuka",
-          "bet": "15+ receiving yards",
-          "prob": 83,
-          "ticker": "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15",
-          "result": null,
-          "why": "Team leader in receiving: 33 REC, 296 YDS, 2 TD."
-        },
-        {
-          "game": "w12-car-tb",
-          "team": "CAR",
-          "player": "Chuba Hubbard",
-          "bet": "2+ receptions",
-          "prob": 79,
-          "ticker": "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2",
-          "result": null,
-          "why": "Team leader in rushing: 188 CAR, 831 YDS, 9 TD."
-        }
-      ]
-    },
     {
       "auto": true,
       "key": "w12-chi-det",
@@ -6159,6 +6124,48 @@
           "result": "hit",
           "why": "Team leader in receiving: 79 REC, 1,207 YDS, 10 TD.",
           "actual": 138
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "w12-car-tb",
+      "game": "w12-car-tb",
+      "name": "Panthers at Buccaneers",
+      "tag": "Mon · Safe",
+      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
+      "legs": [
+        {
+          "game": "w12-car-tb",
+          "team": "CAR",
+          "player": "Tetairoa McMillan",
+          "bet": "30+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26NOV30CARTB-CARTMCMILLAN4-30",
+          "result": null,
+          "why": "Team leader in receiving: 55 REC, 731 YDS, 4 TD.",
+          "live": 100
+        },
+        {
+          "game": "w12-car-tb",
+          "team": "TB",
+          "player": "Emeka Egbuka",
+          "bet": "15+ receiving yards",
+          "prob": 83,
+          "ticker": "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15",
+          "result": null,
+          "why": "Team leader in receiving: 33 REC, 296 YDS, 2 TD.",
+          "live": 100
+        },
+        {
+          "game": "w12-car-tb",
+          "team": "CAR",
+          "player": "Chuba Hubbard",
+          "bet": "2+ receptions",
+          "prob": 79,
+          "ticker": "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2",
+          "result": "hit",
+          "why": "Team leader in rushing: 188 CAR, 831 YDS, 9 TD."
         }
       ]
     },
@@ -6357,21 +6364,25 @@
       "player": "Tetairoa McMillan",
       "bet": "30+ receiving yards",
       "prob": 80,
-      "result": null
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-01T04:12:44.305Z"
     },
     "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15": {
       "game": "w12-car-tb",
       "player": "Emeka Egbuka",
       "bet": "15+ receiving yards",
       "prob": 83,
-      "result": null
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-01T04:12:44.305Z"
     },
     "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
       "game": "w12-car-tb",
       "player": "Chuba Hubbard",
       "bet": "2+ receptions",
       "prob": 79,
-      "result": null
+      "result": "hit"
     },
     "KXNFLPASSYDS-26NOV26CHIDET-CHICWILLIAMS18-200": {
       "game": "w12-chi-det",
