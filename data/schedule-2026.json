@@ -1,110 +1,7 @@
 {
   "season": 2026,
-  "from": 13,
+  "from": 14,
   "weeks": [
-    {
-      "week": 13,
-      "games": [
-        {
-          "away": "KC",
-          "home": "LA",
-          "start": "2026-12-04T01:15:00.000Z",
-          "venue": "SoFi Stadium",
-          "city": "Inglewood"
-        },
-        {
-          "away": "DET",
-          "home": "ATL",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "Mercedes-Benz Stadium",
-          "city": "Atlanta"
-        },
-        {
-          "away": "JAC",
-          "home": "CHI",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "Soldier Field",
-          "city": "Chicago"
-        },
-        {
-          "away": "CIN",
-          "home": "CLE",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "Huntington Bank Field",
-          "city": "Cleveland"
-        },
-        {
-          "away": "WAS",
-          "home": "TEN",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "Nissan Stadium",
-          "city": "Nashville"
-        },
-        {
-          "away": "GB",
-          "home": "NO",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "Caesars Superdome",
-          "city": "New Orleans"
-        },
-        {
-          "away": "SF",
-          "home": "NYG",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "MetLife Stadium",
-          "city": "East Rutherford"
-        },
-        {
-          "away": "LAC",
-          "home": "TB",
-          "start": "2026-12-06T18:00:00.000Z",
-          "venue": "Raymond James Stadium",
-          "city": "Tampa"
-        },
-        {
-          "away": "MIA",
-          "home": "DEN",
-          "start": "2026-12-06T21:05:00.000Z",
-          "venue": "Empower Field at Mile High",
-          "city": "Denver"
-        },
-        {
-          "away": "PHI",
-          "home": "ARI",
-          "start": "2026-12-06T21:05:00.000Z",
-          "venue": "State Farm Stadium",
-          "city": "Glendale"
-        },
-        {
-          "away": "CAR",
-          "home": "MIN",
-          "start": "2026-12-06T21:25:00.000Z",
-          "venue": "U.S. Bank Stadium",
-          "city": "Minneapolis"
-        },
-        {
-          "away": "BUF",
-          "home": "NE",
-          "start": "2026-12-06T21:25:00.000Z",
-          "venue": "Gillette Stadium",
-          "city": "Foxborough"
-        },
-        {
-          "away": "HOU",
-          "home": "PIT",
-          "start": "2026-12-07T01:20:00.000Z",
-          "venue": "Acrisure Stadium",
-          "city": "Pittsburgh"
-        },
-        {
-          "away": "DAL",
-          "home": "SEA",
-          "start": "2026-12-08T01:15:00.000Z",
-          "venue": "Lumen Field",
-          "city": "Seattle"
-        }
-      ]
-    },
     {
       "week": 14,
       "games": [
@@ -114,6 +11,13 @@
           "start": "2026-12-11T01:15:00.000Z",
           "venue": "Gillette Stadium",
           "city": "Foxborough"
+        },
+        {
+          "away": "KC",
+          "home": "CIN",
+          "start": "2026-12-13T18:00:00.000Z",
+          "venue": "Paycor Stadium",
+          "city": "Cincinnati"
         },
         {
           "away": "ATL",
@@ -177,13 +81,6 @@
           "start": "2026-12-13T21:05:00.000Z",
           "venue": "Allegiant Stadium",
           "city": "Las Vegas"
-        },
-        {
-          "away": "KC",
-          "home": "CIN",
-          "start": "2026-12-13T21:25:00.000Z",
-          "venue": "Paycor Stadium",
-          "city": "Cincinnati"
         },
         {
           "away": "LA",
