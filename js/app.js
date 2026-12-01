@@ -608,7 +608,12 @@ async function refreshLiveChances() {
     ...allBets().filter((b) => betActive(b.legs.map(withKalshiResult))).flatMap((b) => b.legs.map(legGame)),
     ...(wk?.props || []).flatMap((p) => p.legs.map((l) => l.game)),
   ]);
-  const games = [...ids].map(game).filter((g) => g && g.espnId && (g.status === "live" || (g.status === "final" && lastPeriod[g.id] && lastPeriod[g.id] !== "F")));
+  // Finished games are fetched once if a prop leg on them still has no saved result: the data run
+  // that grades them may be late (GitHub skips runs), so grade from ESPN's final box score meanwhile.
+  const ungraded = (g) => [...(wk?.props || []).flatMap((p) => p.legs.map((l) => ({ ...l, kind: "prop" }))), ...allBets().flatMap((b) => b.legs)]
+    .some((l) => isProp(l) && l.game === g.id && !withKalshiResult(l).result);
+  const games = [...ids].map(game).filter((g) => g && g.espnId && (g.status === "live"
+    || (g.status === "final" && lastPeriod[g.id] !== "F" && (lastPeriod[g.id] || (!liveStats[g.id] && ungraded(g))))));
   if (!games.length) return false;
   const quarterChanged = games.filter((g) => lastPeriod[g.id] !== (g.status === "final" ? "F" : g.period));
   // Box score every update (about once a minute while live), so props flip to Hit right away.
@@ -617,6 +622,13 @@ async function refreshLiveChances() {
     try {
       const sum = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=${g.espnId}`);
       liveStats[g.id] = parseBox(sum);
+      // The saved file can lag (stuck at "4th qtr 1:14"): take ESPN's final status and score.
+      const c = sum.header?.competitions?.[0];
+      if (c?.status?.type?.completed && g.status !== "final") {
+        const sc = (side) => Number(c.competitors.find((x) => x.homeAway === side)?.score);
+        Object.assign(g, { status: "final", live: undefined, score: [sc("away"), sc("home")] });
+        lastPeriod[g.id] = "F";
+      }
       const wp = sum.winprobability, last = wp && wp[wp.length - 1];
       if (g.status === "live" && last && last.homeWinPercentage != null) liveWP[g.id] = { home: last.homeWinPercentage, away: 1 - last.homeWinPercentage, label: periodLabel(g) };
     } catch (e) { /* keep what we have */ }

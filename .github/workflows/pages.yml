@@ -23,10 +23,21 @@ on:
     - cron: "30 15 * * 2"        # Tue 7:30 AM PT: backup
     - cron: "0 19 * * 2"         # Tue 11:00 AM PT: backup
     - cron: "47 14-23/2 * * 2"   # Tue every 2 h: more backups (any run also builds an overdue week)
-    - cron: "23 2-6 * * 5"       # Thu night game
+    # Game nights: hourly until 2 AM PT, plus a :53 backup each hour after the game should end,
+    # plus 6 AM PT the next morning, so a skipped run doesn't leave a final game showing "live".
+    - cron: "23 1-10 * * 5"      # Thu night game
+    - cron: "53 4-10 * * 5"      # Thu night backups
+    - cron: "7 14 * * 5"         # Fri 6 AM PT
+    - cron: "23 17-23 * * 6"     # Saturday games (late season)
+    - cron: "23 0-10 * * 0"      # Saturday night games
+    - cron: "7 14 * * 0"         # Sun 6 AM PT
     - cron: "23 15-23 * * 0"     # Sunday games
-    - cron: "23 0-6 * * 1"       # Sunday night game
-    - cron: "23 2-6 * * 2"       # Monday night game
+    - cron: "53 20-23 * * 0"     # Sunday afternoon backups
+    - cron: "23 0-10 * * 1"      # Sunday night game
+    - cron: "53 3-10 * * 1"      # Sunday night backups
+    - cron: "7 14 * * 1"         # Mon 6 AM PT
+    - cron: "23 1-10 * * 2"      # Monday night game
+    - cron: "53 4-10 * * 2"      # Monday night backups
     - cron: "43 13 * * *"        # daily 5:43 AM PT: scores, then re-price picks + injuries, ranks, news, props
     - cron: "13 19 * * *"        # daily 11:13 AM PT: second re-price + refresh
     - cron: "37 16 * * 0"        # Sun 8:37 AM PT: last re-price + injury check before the early games
