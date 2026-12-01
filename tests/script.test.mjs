@@ -142,3 +142,18 @@ test("live scoreboard updates game cards without touching picks", () => {
   assert.equal(liveText("Halftime"), "Halftime");
   assert.equal(liveText("0:03 - 2nd"), "2nd qtr 0:03");
 });
+
+import { buildDue, nextBuildAt } from "../scripts/build.mjs";
+
+test("next week is due from Tuesday 5 AM PT after the last game, once every game is final", () => {
+  const wk = { week: 12, games: [{ start: "2026-11-26T21:30Z", status: "final" }, { start: "2026-12-01T01:15Z", status: "final" }] };
+  assert.equal(nextBuildAt(wk).toISOString(), "2026-12-01T13:00:00.000Z");
+  assert.equal(buildDue(wk, new Date("2026-12-01T12:59Z")), false);
+  assert.equal(buildDue(wk, new Date("2026-12-01T19:34Z")), true);
+  assert.equal(buildDue(wk, new Date("2026-12-03T02:00Z")), true);
+  wk.games[1].status = "live";
+  assert.equal(buildDue(wk, new Date("2026-12-01T19:34Z")), false);
+  // A Monday game that ends after midnight UTC still waits for Tuesday 5 AM PT.
+  const late = { week: 5, games: [{ start: "2026-10-06T00:15Z", status: "final" }] };
+  assert.equal(nextBuildAt(late).toISOString(), "2026-10-06T13:00:00.000Z");
+});

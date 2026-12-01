@@ -22,6 +22,7 @@ on:
     - cron: "0 13 * * 2"         # Tue 5:00 AM PT: build next week's picks, finalize last week
     - cron: "30 15 * * 2"        # Tue 7:30 AM PT: backup
     - cron: "0 19 * * 2"         # Tue 11:00 AM PT: backup
+    - cron: "47 14-23/2 * * 2"   # Tue every 2 h: more backups (any run also builds an overdue week)
     - cron: "23 2-6 * * 5"       # Thu night game
     - cron: "23 15-23 * * 0"     # Sunday games
     - cron: "23 0-6 * * 1"       # Sunday night game
@@ -61,10 +62,17 @@ jobs:
           WEEK: ${{ inputs.week }}
         run: |
           case "$SCHEDULE" in
-            "0 13 * * 2"|"30 15 * * 2"|"0 19 * * 2") COMMAND=new ;;
+            "0 13 * * 2"|"30 15 * * 2"|"0 19 * * 2"|"47 14-23/2 * * 2") COMMAND=new ;;
             "37 16 * * 0") COMMAND=refresh ;;
-            "43 13 * * *"|"13 19 * * *") node scripts/update.mjs scores; COMMAND=refresh ;;
+            "43 13 * * *"|"13 19 * * *") COMMAND=refresh ;;   # scores run just below
           esac
+          # Any scheduled run builds next week if it's overdue (GitHub often drops the Tuesday runs).
+          if [ -n "$SCHEDULE" ] && [ "$COMMAND" != "new" ]; then
+            node scripts/update.mjs scores
+            if node scripts/update.mjs auto | tee auto.log; grep -q '^AUTO-BUILT' auto.log; then rm auto.log; exit 0; fi
+            rm -f auto.log
+            [ -z "$COMMAND" ] && exit 0   # game-day runs: scores were all they needed
+          fi
           COMMAND=${COMMAND:-scores}
           if [ "$COMMAND" = "new" ] && [ -n "$WEEK" ]; then
             node scripts/update.mjs new --week "$WEEK"

@@ -11,6 +11,9 @@
 //   node scripts/update.mjs refresh
 //       Same as `new` for the newest week already in data/ (re-prices games not yet started).
 //
+//   node scripts/update.mjs auto
+//       Build the next week only if it's due (Tuesday 5 AM PT or later, last week all final).
+//
 //   node scripts/update.mjs scores
 //       Update live/final scores for the newest week and the week before it.
 //
@@ -20,7 +23,7 @@ import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { espnUrl, fetchKalshi, getJSON, oddsApiUrl, parseEspn, parseKalshi, parseOddsApi, resultsByTeam } from "./sources.mjs";
-import { applyScores, buildWeek, fmtUpdated } from "./build.mjs";
+import { applyScores, buildDue, buildWeek, fmtUpdated } from "./build.mjs";
 import { addReports } from "./report.mjs";
 import { buildProps, fetchPropMarkets, gradeProps, trackMarkets, MIX, pooled } from "./props.mjs";
 import { buildLearning, mlAdj } from "./learn.mjs";
@@ -202,9 +205,19 @@ async function cmdReport() {
   console.log(`week ${newest.week}: matchup reports for ${n} games`);
 }
 
-const run = { new: cmdNew, refresh: cmdRefresh, scores: cmdScores, report: cmdReport }[a.cmd];
+// Build the next week if it's due (see buildDue). Scheduled runs call this first so a Tuesday
+// run GitHub skipped is made up by the next run it does deliver.
+async function cmdAuto() {
+  const newest = (await loadIndex()).weeks.at(-1);
+  const cur = newest && (await readJSON(path.join(DATA, newest.file)));
+  if (!buildDue(cur)) { console.log(`Week ${newest?.week ?? "?"}: next week not due yet.`); return; }
+  await cmdNew({});
+  console.log(`AUTO-BUILT week ${newest.week + 1}`);
+}
+
+const run = { auto: cmdAuto, new: cmdNew, refresh: cmdRefresh, scores: cmdScores, report: cmdReport }[a.cmd];
 if (!run) {
-  console.log("Usage: node scripts/update.mjs new [--week N] [--season YYYY] | refresh | scores | report");
+  console.log("Usage: node scripts/update.mjs auto | new [--week N] [--season YYYY] | refresh | scores | report");
   process.exit(1);
 }
 run(a).catch((e) => { console.error(e.message); process.exit(1); });

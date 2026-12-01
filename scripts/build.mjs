@@ -126,3 +126,20 @@ export function applyScores(weekObj, games) {
   });
   return changed;
 }
+
+// When the next week should be built: the first Tuesday 5 AM PT (13:00 UTC) after the newest
+// week's last kickoff, and only once that week has no games left to play. Every scheduled run
+// checks this, so a skipped Tuesday run is made up by whichever run GitHub delivers next.
+export function nextBuildAt(week) {
+  const starts = (week?.games || []).map((g) => Date.parse(g.start)).filter(Number.isFinite);
+  if (!starts.length) return null;
+  const last = Math.max(...starts), t = new Date(last);
+  t.setUTCHours(13, 0, 0, 0);
+  while (t.getUTCDay() !== 2 || t <= last) t.setUTCDate(t.getUTCDate() + 1);
+  return t;
+}
+export function buildDue(week, now = new Date()) {
+  if (!week || week.games.some((g) => g.status === "upcoming" || g.status === "live")) return false;
+  const at = nextBuildAt(week);
+  return !!at && now >= at && week.week < 18;
+}
