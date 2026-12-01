@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 12,
   "updated": "Mon Nov 30, 8:12 PM PT",
-  "refreshed": "Mon Nov 30, 8:12 PM PT",
+  "refreshed": "Mon Nov 30, 10:28 PM PT",
   "games": [
     {
       "id": "w12-gb-la",
@@ -5806,12 +5806,11 @@
       "note": "Panthers 5-5, Buccaneers 3-7. Last week: Panthers beat the Ravens 35-33; Buccaneers lost to the Lions 31-21. Kalshi has the Buccaneers at 62%.",
       "start": "2026-12-01T01:15:00.000Z",
       "kick": "Mon 5:15 PM",
-      "status": "live",
+      "status": "final",
       "score": [
         38,
         20
-      ],
-      "live": "4th qtr 1:14"
+      ]
     }
   ],
   "parlays": [
@@ -6142,9 +6141,9 @@
           "bet": "30+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26NOV30CARTB-CARTMCMILLAN4-30",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 55 REC, 731 YDS, 4 TD.",
-          "live": 100
+          "actual": 77
         },
         {
           "game": "w12-car-tb",
@@ -6153,9 +6152,9 @@
           "bet": "15+ receiving yards",
           "prob": 83,
           "ticker": "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 33 REC, 296 YDS, 2 TD.",
-          "live": 100
+          "actual": 74
         },
         {
           "game": "w12-car-tb",
@@ -6165,7 +6164,8 @@
           "prob": 79,
           "ticker": "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2",
           "result": "hit",
-          "why": "Team leader in rushing: 188 CAR, 831 YDS, 9 TD."
+          "why": "Team leader in rushing: 188 CAR, 831 YDS, 9 TD.",
+          "actual": 4
         }
       ]
     },
@@ -6364,25 +6364,29 @@
       "player": "Tetairoa McMillan",
       "bet": "30+ receiving yards",
       "prob": 80,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-01T04:12:44.305Z"
+      "result": "hit",
+      "liveAt": "2026-12-01T04:12:44.305Z",
+      "actual": 77,
+      "played": true
     },
     "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-15": {
       "game": "w12-car-tb",
       "player": "Emeka Egbuka",
       "bet": "15+ receiving yards",
       "prob": 83,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-01T04:12:44.305Z"
+      "result": "hit",
+      "liveAt": "2026-12-01T04:12:44.305Z",
+      "actual": 74,
+      "played": true
     },
     "KXNFLREC-26NOV30CARTB-CARCHUBBARD30-2": {
       "game": "w12-car-tb",
       "player": "Chuba Hubbard",
       "bet": "2+ receptions",
       "prob": 79,
-      "result": "hit"
+      "result": "hit",
+      "actual": 4,
+      "played": true
     },
     "KXNFLPASSYDS-26NOV26CHIDET-CHICWILLIAMS18-200": {
       "game": "w12-chi-det",
