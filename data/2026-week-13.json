@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 13,
-  "updated": "Wed Dec 2, 3:58 AM PT",
-  "refreshed": "Wed Dec 2, 3:58 AM PT",
+  "updated": "Wed Dec 2, 7:35 AM PT",
+  "refreshed": "Wed Dec 2, 7:35 AM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -22,11 +22,11 @@
         "weather": "66° Intermittent clouds",
         "spread": "KC -2.5",
         "total": 42.5,
-        "mlAway": "-130",
-        "mlHome": "+110"
+        "mlAway": "-131",
+        "mlHome": "+111"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           45.9,
           53.7
@@ -336,10 +336,10 @@
       },
       "pick": "KC",
       "prob": 54,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         56,
-        45
+        46
       ],
       "note": "Chiefs 8-3, Rams 7-4. Last week: Chiefs lost to the Bills 13-10; Rams beat the Packers 26-13. Close to a coin flip. Kalshi has the Chiefs at 56%."
     },
@@ -365,7 +365,7 @@
         "mlHome": "+210"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           80.2,
           19.6
@@ -516,25 +516,25 @@
             ],
             "news": [
               {
+                "h": "Bobby Wagner brings veteran presence to Lions defense",
+                "d": "Bobby Wagner brings veteran presence to Lions defense",
+                "url": "https://www.espn.com/video/clip/_/id/50664062/bobby-wagner-brings-veteran-presence-lions-defense",
+                "video": true,
+                "at": "2026-12-02T14:12:51Z"
+              },
+              {
+                "h": "Sources: 6-time All-Pro LB Bobby Wagner signing with banged-up Lions",
+                "d": "Six-time first-team All-Pro linebacker Bobby Wagner, who most recently played for the Commanders, is signing with the Lions, sources told NFL Network's Ian Rapoport.",
+                "url": "https://www.espn.com/nfl/story/_/id/50663787/sources-6-all-pro-lb-bobby-wagner-signing-lions",
+                "video": false,
+                "at": "2026-12-02T14:13:07Z"
+              },
+              {
                 "h": "Barry Sanders praises star RBs Jahmyr Gibbs and Bijan Robinson",
                 "d": "Lions legend RB Barry Sanders praises the rivalry between Jahmyr Gibbs and Bijan Robinson.",
                 "url": "https://www.espn.com/video/clip/_/id/50656359/barry-sanders-praises-star-rbs-jahmyr-gibbs-bijan-robinson",
                 "video": true,
                 "at": "2026-12-01T19:55:39Z"
-              },
-              {
-                "h": "Barry Sanders a fan of Jahmyr Gibbs, Bijan Robinson",
-                "d": "Barry Sanders a fan of Jahmyr Gibbs, Bijan Robinson",
-                "url": "https://www.espn.com/video/clip/_/id/50656031/barry-sanders-fan-jahmyr-gibbs-bijan-robinson",
-                "video": true,
-                "at": "2026-12-01T19:24:56Z"
-              },
-              {
-                "h": "Singled out in NFL officiating video, Bears' Simmons draws false-start ire from Lions",
-                "d": "Bears DT Jeffery Simmons was the subject of controversy during Chicago's win at Detroit on Thanksgiving Day.",
-                "url": "https://www.espn.com/nfl/story/_/id/50618212/singled-nfl-officiating-video-bears-simmons-draws-false-start-ire-lions",
-                "video": false,
-                "at": "2026-11-28T13:06:43Z"
               }
             ]
           },
@@ -675,7 +675,7 @@
                 "d": "Barry Sanders a fan of Jahmyr Gibbs, Bijan Robinson",
                 "url": "https://www.espn.com/video/clip/_/id/50656031/barry-sanders-fan-jahmyr-gibbs-bijan-robinson",
                 "video": true,
-                "at": "2026-12-01T19:24:56Z"
+                "at": "2026-12-02T13:52:27Z"
               },
               {
                 "h": "Daniel Jones signs with Atlanta Falcons",
@@ -697,7 +697,7 @@
       },
       "pick": "DET",
       "prob": 69,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         70,
         31
@@ -719,14 +719,14 @@
       "info": {
         "venue": "Soldier Field",
         "city": "Chicago",
-        "weather": "49° Rain",
+        "weather": "50° Rain",
         "spread": "CHI -3.5",
         "total": 45.5,
-        "mlAway": "+155",
+        "mlAway": "+154",
         "mlHome": "-184"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           52.8,
           46.8
@@ -1065,9 +1065,9 @@
       },
       "pick": "CHI",
       "prob": 62,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
-        38,
+        37,
         64
       ],
       "note": "Jaguars 8-3, Bears 9-2. Last week: Jaguars beat the Titans 37-20; Bears beat the Lions 39-35. Kalshi has the Bears at 64%."
@@ -1090,11 +1090,11 @@
         "weather": "53° Cloudy",
         "spread": "CIN -6.5",
         "total": 42.5,
-        "mlAway": "-307",
-        "mlHome": "+249"
+        "mlAway": "-296",
+        "mlHome": "+241"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           86.9,
           13
@@ -1434,7 +1434,7 @@
       },
       "pick": "CIN",
       "prob": 72,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         75,
         26
@@ -1458,12 +1458,12 @@
         "city": "Nashville",
         "weather": "64° Thunderstorms",
         "spread": "WSH -4.5",
-        "total": 45.5,
+        "total": 44.5,
         "mlAway": "-222",
-        "mlHome": "+184"
+        "mlHome": "+185"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           63.2,
           36.5
@@ -1787,7 +1787,7 @@
       },
       "pick": "WAS",
       "prob": 66,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         69,
         32
@@ -1816,7 +1816,7 @@
         "mlHome": "+247"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           74,
           25.8
@@ -2156,7 +2156,7 @@
       },
       "pick": "GB",
       "prob": 72,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         75,
         26
@@ -2185,7 +2185,7 @@
         "mlHome": "+235"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           74.3,
           25.5
@@ -2397,13 +2397,21 @@
                 17
               ]
             },
-            "key": [],
+            "key": [
+              {
+                "name": "Jameis Winston",
+                "pos": "QB",
+                "status": "Questionable",
+                "detail": "Hamstring",
+                "why": "Quarterback"
+              }
+            ],
             "injuries": [
               {
-                "name": "Tyrone Tracy Jr.",
-                "pos": "RB",
-                "status": "Injured Reserve",
-                "detail": "Strain"
+                "name": "Jameis Winston",
+                "pos": "QB",
+                "status": "Questionable",
+                "detail": "Hamstring"
               },
               {
                 "name": "Dru Phillips",
@@ -2517,7 +2525,7 @@
       },
       "pick": "SF",
       "prob": 71,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         73,
         29
@@ -2546,7 +2554,7 @@
         "mlHome": "-365"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           24.5,
           75.3
@@ -2844,6 +2852,13 @@
             ],
             "news": [
               {
+                "h": "Warren Sapp arrested, accused of shoving officer after records request",
+                "d": "Former NFL star Warren Sapp was arrested Tuesday in Florida for alleged battery on a law enforcement officer, resisting an officer with violence and trespass in an occupied structure or conveyance.",
+                "url": "https://www.espn.com/nfl/story/_/id/50658525/warren-sapp-arrested-accused-shoving-officer-records-request",
+                "video": false,
+                "at": "2026-12-02T14:32:35Z"
+              },
+              {
                 "h": "Fantasy football buzz: How Shough injury affects Olave, Tyson and others",
                 "d": "How to value the Saints' top options with Spencer Rattler under center.",
                 "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
@@ -2856,13 +2871,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes",
                 "video": false,
                 "at": "2026-12-01T18:34:48Z"
-              },
-              {
-                "h": "Stephen A.: Todd Bowles is going to lose his job with Buccaneers",
-                "d": "Stephen A.: Todd Bowles is going to lose his job with Buccaneers",
-                "url": "https://www.espn.com/video/clip/_/id/50654351/todd-bowles-going-lose-job-buccaneers",
-                "video": true,
-                "at": "2026-12-01T15:40:02Z"
               }
             ]
           }
@@ -2870,7 +2878,7 @@
       },
       "pick": "TB",
       "prob": 75,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         25,
         76
@@ -2895,11 +2903,11 @@
         "weather": "33° Cloudy",
         "spread": "DEN -16.5",
         "total": 36.5,
-        "mlAway": "+1160",
-        "mlHome": "-2500"
+        "mlAway": "+870",
+        "mlHome": "-1520"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           6.8,
           93.2
@@ -3222,8 +3230,8 @@
         }
       },
       "pick": "DEN",
-      "prob": 92,
-      "source": "DraftKings",
+      "prob": 90,
+      "source": "Draft Kings",
       "kalshi": [
         9,
         92
@@ -3252,7 +3260,7 @@
         "mlHome": "+171"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           63.1,
           36.6
@@ -3570,10 +3578,10 @@
       },
       "pick": "PHI",
       "prob": 65,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         67,
-        33
+        34
       ],
       "note": "Eagles 4-7, Cardinals 3-9. Last week: Eagles beat the Cowboys 39-38; Cardinals lost to the Commanders 27-17. Kalshi has the Eagles at 67%."
     },
@@ -3599,7 +3607,7 @@
         "mlHome": "-269"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           32.3,
           67.4
@@ -3931,7 +3939,7 @@
       },
       "pick": "MIN",
       "prob": 70,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         29,
         72
@@ -3956,11 +3964,11 @@
         "weather": "42° Mostly cloudy",
         "spread": "BUF -9.5",
         "total": 42.5,
-        "mlAway": "-486",
-        "mlHome": "+375"
+        "mlAway": "-573",
+        "mlHome": "+428"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           82.3,
           17.5
@@ -4291,8 +4299,8 @@
         }
       },
       "pick": "BUF",
-      "prob": 80,
-      "source": "DraftKings",
+      "prob": 82,
+      "source": "Draft Kings",
       "kalshi": [
         82,
         19
@@ -4321,7 +4329,7 @@
         "mlHome": "+116"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           46.9,
           52.8
@@ -4627,11 +4635,11 @@
             ],
             "news": [
               {
-                "h": "How the Aaron Rodgers-Mike McCarthy reunion imploded again",
+                "h": "'Back to a dark place': How the Aaron Rodgers-Mike McCarthy reunion imploded again",
                 "d": "Amid an unprecedented week between quarterback and coach, more than a dozen sources detailed to ESPN an unstable relationship that spans years and teams.",
                 "url": "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
                 "video": false,
-                "at": "2026-12-02T11:00:01Z"
+                "at": "2026-12-02T12:18:26Z"
               },
               {
                 "h": "Week-by-week tracker of Aaron Rodgers' final season before it took a turn",
@@ -4653,7 +4661,7 @@
       },
       "pick": "HOU",
       "prob": 55,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         56,
         45
@@ -4678,11 +4686,11 @@
         "weather": "44° Mostly cloudy",
         "spread": "SEA -6.5",
         "total": 51.5,
-        "mlAway": "+243",
-        "mlHome": "-299"
+        "mlAway": "+244",
+        "mlHome": "-300"
       },
       "report": {
-        "updated": "2026-12-02T11:58:47.953Z",
+        "updated": "2026-12-02T15:35:19.248Z",
         "fpi": [
           41.6,
           58.1
@@ -5014,12 +5022,12 @@
       },
       "pick": "SEA",
       "prob": 72,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         28,
-        74
+        73
       ],
-      "note": "Cowboys 5-7, Seahawks 6-5. Last week: Cowboys lost to the Eagles 39-38; Seahawks lost to the 49ers 20-17. Kalshi has the Seahawks at 74%."
+      "note": "Cowboys 5-7, Seahawks 6-5. Last week: Cowboys lost to the Eagles 39-38; Seahawks lost to the 49ers 20-17. Kalshi has the Seahawks at 73%."
     }
   ],
   "parlays": [
@@ -5120,7 +5128,7 @@
           "team": "LA",
           "player": "Blake Corum",
           "bet": "50+ rushing yards",
-          "prob": 75,
+          "prob": 74,
           "ticker": "KXNFLRSHYDS-26DEC03KCLAR-LARBCORUM24-50",
           "result": null,
           "why": "Team leader in rushing: 135 CAR, 731 YDS, 6 TD."
@@ -5132,8 +5140,8 @@
       "key": "mix-safe",
       "games": [
         "w13-car-min",
-        "w13-buf-ne",
-        "w13-det-atl"
+        "w13-det-atl",
+        "w13-hou-pit"
       ],
       "name": "Sunday safe bet",
       "tag": "Safe",
@@ -5150,16 +5158,6 @@
           "why": "Team leader in receiving: 55 REC, 627 YDS, 4 TD."
         },
         {
-          "game": "w13-buf-ne",
-          "team": "BUF",
-          "player": "Khalil Shakir",
-          "bet": "15+ receiving yards",
-          "prob": 81,
-          "ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-15",
-          "result": null,
-          "why": "Team leader in receiving: 41 REC, 572 YDS, 1 TD."
-        },
-        {
           "game": "w13-det-atl",
           "team": "DET",
           "player": "Jahmyr Gibbs",
@@ -5168,6 +5166,16 @@
           "ticker": "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15",
           "result": null,
           "why": "Team leader in rushing: 243 CAR, 1,303 YDS, 16 TD."
+        },
+        {
+          "game": "w13-hou-pit",
+          "team": "PIT",
+          "player": "DK Metcalf",
+          "bet": "15+ receiving yards",
+          "prob": 81,
+          "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-15",
+          "result": null,
+          "why": "Team leader in receiving: 39 REC, 470 YDS, 3 TD."
         }
       ]
     },
@@ -5177,8 +5185,8 @@
       "games": [
         "w13-was-ten",
         "w13-buf-ne",
-        "w13-car-min",
-        "w13-hou-pit"
+        "w13-hou-pit",
+        "w13-mia-den"
       ],
       "name": "Sunday medium bet",
       "tag": "Medium",
@@ -5205,16 +5213,6 @@
           "why": "Team leader in rushing: 126 CAR, 512 YDS, 5 TD."
         },
         {
-          "game": "w13-car-min",
-          "team": "MIN",
-          "player": "Justin Jefferson",
-          "bet": "60+ receiving yards",
-          "prob": 71,
-          "ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-60",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 627 YDS, 4 TD."
-        },
-        {
           "game": "w13-hou-pit",
           "team": "PIT",
           "player": "Jaylen Warren",
@@ -5223,6 +5221,16 @@
           "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-10",
           "result": null,
           "why": "Team leader in rushing: 155 CAR, 793 YDS, 2 TD."
+        },
+        {
+          "game": "w13-mia-den",
+          "team": "MIA",
+          "player": "Caleb Douglas",
+          "bet": "25+ receiving yards",
+          "prob": 71,
+          "ticker": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-25",
+          "result": null,
+          "why": "Team leader in receiving: 27 REC, 446 YDS, 2 TD."
         }
       ]
     },
@@ -5230,32 +5238,32 @@
       "auto": true,
       "key": "mix-payout",
       "games": [
-        "w13-det-atl",
-        "w13-car-min"
+        "w13-jac-chi",
+        "w13-mia-den"
       ],
       "name": "Sunday high payout",
       "tag": "High payout",
       "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
       "legs": [
         {
-          "game": "w13-det-atl",
-          "team": "ATL",
-          "player": "Bijan Robinson",
-          "bet": "40+ receiving yards",
-          "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC06DETATL-ATLBROBINSON7-40",
+          "game": "w13-jac-chi",
+          "team": "CHI",
+          "player": "Luther Burden III",
+          "bet": "80+ receiving yards",
+          "prob": 38,
+          "ticker": "KXNFLRECYDS-26DEC06JACCHI-CHILBURDEN10-80",
           "result": null,
-          "why": "Team leader in rushing: 212 CAR, 1,102 YDS, 7 TD."
+          "why": "Team leader in receiving: 54 REC, 698 YDS, 4 TD."
         },
         {
-          "game": "w13-car-min",
-          "team": "CAR",
-          "player": "Tetairoa McMillan",
-          "bet": "70+ receiving yards",
-          "prob": 42,
-          "ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-70",
+          "game": "w13-mia-den",
+          "team": "DEN",
+          "player": "Jonah Coleman",
+          "bet": "40+ receiving yards",
+          "prob": 36,
+          "ticker": "KXNFLRECYDS-26DEC06MIADEN-DENJCOLEMAN20-40",
           "result": null,
-          "why": "Team leader in receiving: 61 REC, 808 YDS, 4 TD."
+          "why": "Team leader in rushing: 86 CAR, 328 YDS, 6 TD."
         }
       ]
     }
@@ -5265,84 +5273,7 @@
       "game": "w13-kc-la",
       "player": "Travis Kelce",
       "bet": "25+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRSHYDS-26DEC03KCLAR-LARBCORUM24-40": {
-      "game": "w13-kc-la",
-      "player": "Blake Corum",
-      "bet": "40+ rushing yards",
-      "prob": 85,
-      "result": null
-    },
-    "KXNFLPASSYDS-26DEC03KCLAR-KCPMAHOMES15-200": {
-      "game": "w13-kc-la",
-      "player": "Patrick Mahomes",
-      "bet": "200+ passing yards",
-      "prob": 77,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15": {
-      "game": "w13-det-atl",
-      "player": "Jahmyr Gibbs",
-      "bet": "15+ receiving yards",
       "prob": 79,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC06JACCHI-CHILBURDEN10-40": {
-      "game": "w13-jac-chi",
-      "player": "Luther Burden III",
-      "bet": "40+ receiving yards",
-      "prob": 75,
-      "result": null
-    },
-    "KXNFLPASSYDS-26DEC06WASTEN-TENCWARD1-150": {
-      "game": "w13-was-ten",
-      "player": "Cam Ward",
-      "bet": "150+ passing yards",
-      "prob": 81,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC06JACCHI-CHIDSWIFT4-10": {
-      "game": "w13-jac-chi",
-      "player": "D'Andre Swift",
-      "bet": "10+ receiving yards",
-      "prob": 67,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-70": {
-      "game": "w13-det-atl",
-      "player": "Drake London",
-      "bet": "70+ receiving yards",
-      "prob": 66,
-      "result": null
-    },
-    "KXNFLTD-26DEC06SFNYG-SFCMCCAFFREY23-1": {
-      "game": "w13-sf-nyg",
-      "player": "Christian McCaffrey",
-      "bet": "1+ touchdowns",
-      "prob": 67,
-      "result": null
-    },
-    "KXNFLTD-26DEC06LACTB-TBBIRVING7-1": {
-      "game": "w13-lac-tb",
-      "player": "Bucky Irving",
-      "bet": "1+ touchdowns",
-      "prob": 65,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-100": {
-      "game": "w13-det-atl",
-      "player": "Drake London",
-      "bet": "100+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC06JACCHI-CHIDSWIFT4-25": {
-      "game": "w13-jac-chi",
-      "player": "D'Andre Swift",
-      "bet": "25+ receiving yards",
-      "prob": 35,
       "result": null
     },
     "KXNFLPASSTDS-26DEC03KCLAR-KCPMAHOMES15-1": {
@@ -5371,6 +5302,13 @@
       "player": "Khalil Shakir",
       "bet": "15+ receiving yards",
       "prob": 81,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15": {
+      "game": "w13-det-atl",
+      "player": "Jahmyr Gibbs",
+      "bet": "15+ receiving yards",
+      "prob": 79,
       "result": null
     },
     "KXNFLRECYDS-26DEC06WASTEN-TENTPOLLARD20-10": {
@@ -5413,6 +5351,34 @@
       "player": "Tetairoa McMillan",
       "bet": "70+ receiving yards",
       "prob": 42,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-15": {
+      "game": "w13-hou-pit",
+      "player": "DK Metcalf",
+      "bet": "15+ receiving yards",
+      "prob": 81,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-25": {
+      "game": "w13-mia-den",
+      "player": "Caleb Douglas",
+      "bet": "25+ receiving yards",
+      "prob": 71,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC06JACCHI-CHILBURDEN10-80": {
+      "game": "w13-jac-chi",
+      "player": "Luther Burden III",
+      "bet": "80+ receiving yards",
+      "prob": 38,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC06MIADEN-DENJCOLEMAN20-40": {
+      "game": "w13-mia-den",
+      "player": "Jonah Coleman",
+      "bet": "40+ receiving yards",
+      "prob": 36,
       "result": null
     }
   }
