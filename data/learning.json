@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:09:53.015Z",
+  "updated": "2026-12-04T13:34:32.350Z",
   "weeks": [
     10,
     11,
@@ -11,11 +11,11 @@
   "maxAdj": 6,
   "ml": {
     "50-59": {
-      "n": 9,
-      "hits": 6,
-      "expected": 5.02,
-      "gap": 10.9,
-      "adj": 1.7
+      "n": 10,
+      "hits": 7,
+      "expected": 5.53,
+      "gap": 14.7,
+      "adj": 2.4
     },
     "60-71": {
       "n": 16,
@@ -48,10 +48,10 @@
       "adj": 0
     },
     "rushing yards": {
-      "n": 6,
-      "hits": 3,
-      "expected": 4.79,
-      "gap": -29.8,
+      "n": 7,
+      "hits": 4,
+      "expected": 5.63,
+      "gap": -23.3,
       "adj": 0
     },
     "passing yards": {
@@ -62,11 +62,18 @@
       "adj": -2.2
     },
     "receiving yards": {
-      "n": 22,
+      "n": 23,
       "hits": 21,
-      "expected": 16.23,
-      "gap": 21.7,
-      "adj": 6
+      "expected": 17.04,
+      "gap": 17.2,
+      "adj": 5.4
+    },
+    "passing touchdowns": {
+      "n": 1,
+      "hits": 0,
+      "expected": 0.82,
+      "gap": -82,
+      "adj": 0
     }
   },
   "parlays": {
@@ -82,13 +89,13 @@
     },
     "Underdog swing": {
       "w": 1,
-      "l": 4,
-      "expected": 0.81
+      "l": 5,
+      "expected": 1.03
     },
     "Thu night safe bet": {
       "w": 1,
-      "l": 3,
-      "expected": 2.02
+      "l": 4,
+      "expected": 2.56
     },
     "Weekend safe bet": {
       "w": 2,

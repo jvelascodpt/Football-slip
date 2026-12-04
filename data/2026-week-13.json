@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "updated": "Thu Dec 3, 12:09 PM PT",
-  "refreshed": "Thu Dec 3, 12:09 PM PT",
+  "refreshed": "Fri Dec 4, 5:34 AM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -11,7 +11,7 @@
       "home": "LA",
       "start": "2026-12-04T01:15:00.000Z",
       "kick": "Thu 5:15 PM",
-      "status": "upcoming",
+      "status": "final",
       "record": [
         "8-3",
         "7-4"
@@ -355,7 +355,11 @@
         52,
         49
       ],
-      "note": "Chiefs 8-3, Rams 7-4. Last week: Chiefs lost to the Bills 13-10; Rams beat the Packers 26-13. Close to a coin flip. Kalshi has the Chiefs at 52%."
+      "note": "Chiefs 8-3, Rams 7-4. Last week: Chiefs lost to the Bills 13-10; Rams beat the Packers 26-13. Close to a coin flip. Kalshi has the Chiefs at 52%.",
+      "score": [
+        17,
+        10
+      ]
     },
     {
       "id": "w13-det-atl",
@@ -5114,6 +5118,22 @@
         ]
       ],
       "note": "The two likeliest underdogs: Rams 49%, Steelers 45%. Small stake only."
+    },
+    {
+      "name": "Underdog swing",
+      "tag": "Long shot",
+      "legs": [
+        [
+          "w13-hou-pit",
+          "PIT"
+        ],
+        [
+          "w13-jac-chi",
+          "JAC"
+        ]
+      ],
+      "note": "The two likeliest underdogs: Steelers 45%, Jaguars 41%. Small stake only. Take 2: take 1 busted.",
+      "round": 2
     }
   ],
   "tickets": [],
@@ -5133,8 +5153,9 @@
           "bet": "25+ receiving yards",
           "prob": 79,
           "ticker": "KXNFLRECYDS-26DEC03KCLAR-KCTKELCE87-25",
-          "result": null,
-          "why": "Team leader in receiving: 45 REC, 657 YDS, 4 TD."
+          "result": "miss",
+          "why": "Team leader in receiving: 45 REC, 657 YDS, 4 TD.",
+          "actual": 14
         },
         {
           "game": "w13-kc-la",
@@ -5143,8 +5164,9 @@
           "bet": "1+ passing touchdowns",
           "prob": 82,
           "ticker": "KXNFLPASSTDS-26DEC03KCLAR-KCPMAHOMES15-1",
-          "result": null,
-          "why": "Team leader in passing: 242/366, 2,883 YDS, 22 TD, 4 INT."
+          "result": "miss",
+          "why": "Team leader in passing: 242/366, 2,883 YDS, 22 TD, 4 INT.",
+          "actual": 0
         },
         {
           "game": "w13-kc-la",
@@ -5153,8 +5175,9 @@
           "bet": "40+ rushing yards",
           "prob": 84,
           "ticker": "KXNFLRSHYDS-26DEC03KCLAR-LARBCORUM24-40",
-          "result": null,
-          "why": "Team leader in rushing: 135 CAR, 731 YDS, 6 TD."
+          "result": "hit",
+          "why": "Team leader in rushing: 135 CAR, 731 YDS, 6 TD.",
+          "actual": 107
         }
       ]
     },
@@ -5337,21 +5360,27 @@
       "player": "Travis Kelce",
       "bet": "25+ receiving yards",
       "prob": 81,
-      "result": null
+      "result": "miss",
+      "actual": 14,
+      "played": true
     },
     "KXNFLPASSTDS-26DEC03KCLAR-KCPMAHOMES15-1": {
       "game": "w13-kc-la",
       "player": "Patrick Mahomes",
       "bet": "1+ passing touchdowns",
       "prob": 82,
-      "result": null
+      "result": "miss",
+      "actual": 0,
+      "played": true
     },
     "KXNFLRSHYDS-26DEC03KCLAR-LARBCORUM24-40": {
       "game": "w13-kc-la",
       "player": "Blake Corum",
       "bet": "40+ rushing yards",
       "prob": 84,
-      "result": null
+      "result": "hit",
+      "actual": 107,
+      "played": true
     },
     "KXNFLRECYDS-26DEC06MIADEN-DENJWADDLE17-20": {
       "game": "w13-mia-den",
