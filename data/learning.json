@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:58:13.828Z",
+  "updated": "2026-12-04T21:38:22.889Z",
   "weeks": [
     10,
     11,
@@ -64,9 +64,9 @@
     "receiving yards": {
       "n": 23,
       "hits": 21,
-      "expected": 17.04,
-      "gap": 17.2,
-      "adj": 5.4
+      "expected": 17.02,
+      "gap": 17.3,
+      "adj": 5.5
     },
     "passing touchdowns": {
       "n": 1,
