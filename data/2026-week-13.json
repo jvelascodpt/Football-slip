@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "updated": "Sun Dec 6, 1:28 PM PT",
-  "refreshed": "Sun Dec 6, 1:28 PM PT",
+  "refreshed": "Sun Dec 6, 1:48 PM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -3248,9 +3248,9 @@
       "status": "live",
       "score": [
         3,
-        3
+        6
       ],
-      "live": "1st qtr 3:33"
+      "live": "2nd qtr 13:31"
     },
     {
       "id": "w13-phi-ari",
@@ -3622,9 +3622,9 @@
       "status": "live",
       "score": [
         7,
-        7
+        14
       ],
-      "live": "1st qtr 4:52"
+      "live": "2nd qtr 15:00"
     },
     {
       "id": "w13-car-min",
@@ -3988,9 +3988,9 @@
       "status": "live",
       "score": [
         0,
-        0
+        3
       ],
-      "live": "1st qtr 13:52"
+      "live": "1st qtr 4:12"
     },
     {
       "id": "w13-buf-ne",
@@ -4353,10 +4353,10 @@
       "kick": "Sun 1:25 PM",
       "status": "live",
       "score": [
-        0,
-        0
+        7,
+        7
       ],
-      "live": "1st qtr 14:01"
+      "live": "1st qtr 6:35"
     },
     {
       "id": "w13-hou-pit",
@@ -5231,7 +5231,7 @@
           "ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30",
           "result": null,
           "why": "Team leader in receiving: 61 REC, 808 YDS, 4 TD.",
-          "live": 80
+          "live": 79
         },
         {
           "game": "w13-det-atl",
@@ -5278,7 +5278,7 @@
           "ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-25",
           "result": null,
           "why": "Team leader in receiving: 41 REC, 572 YDS, 1 TD.",
-          "live": 67
+          "live": 100
         },
         {
           "game": "w13-car-min",
@@ -5289,7 +5289,7 @@
           "ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-40",
           "result": null,
           "why": "Team leader in receiving: 61 REC, 808 YDS, 4 TD.",
-          "live": 69
+          "live": 68
         },
         {
           "game": "w13-cin-cle",
@@ -5298,9 +5298,8 @@
           "bet": "50+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-50",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 70 REC, 924 YDS, 7 TD.",
-          "live": 100,
           "actual": 172
         },
         {
@@ -5312,7 +5311,7 @@
           "ticker": "KXNFLRECYDS-26DEC06MIADEN-DENJWADDLE17-25",
           "result": null,
           "why": "Team leader in receiving: 38 REC, 451 YDS, 2 TD.",
-          "live": 85
+          "live": 89
         }
       ]
     },
@@ -5336,7 +5335,7 @@
           "ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-10",
           "result": null,
           "why": "Team leader in rushing: 241 CAR, 1,177 YDS, 11 TD.",
-          "live": 40
+          "live": 37
         },
         {
           "game": "w13-cin-cle",
@@ -5345,9 +5344,8 @@
           "bet": "80+ receiving yards",
           "prob": 40,
           "ticker": "KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-80",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 70 REC, 924 YDS, 7 TD.",
-          "live": 100,
           "actual": 172
         }
       ]
@@ -5403,8 +5401,8 @@
       "bet": "30+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 80,
-      "liveAt": "2026-12-06T21:29:03.370Z"
+      "live": 79,
+      "liveAt": "2026-12-06T21:48:35.221Z"
     },
     "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15": {
       "game": "w13-det-atl",
@@ -5428,8 +5426,8 @@
       "bet": "25+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 67,
-      "liveAt": "2026-12-06T21:29:03.370Z"
+      "live": 100,
+      "liveAt": "2026-12-06T21:48:35.221Z"
     },
     "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-40": {
       "game": "w13-car-min",
@@ -5437,16 +5435,15 @@
       "bet": "40+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 69,
-      "liveAt": "2026-12-06T21:29:03.370Z"
+      "live": 68,
+      "liveAt": "2026-12-06T21:48:35.221Z"
     },
     "KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-50": {
       "game": "w13-cin-cle",
       "player": "Ja'Marr Chase",
       "bet": "50+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 100,
+      "result": "hit",
       "liveAt": "2026-12-06T21:29:03.370Z",
       "actual": 172,
       "played": true
@@ -5457,8 +5454,8 @@
       "bet": "25+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 85,
-      "liveAt": "2026-12-06T21:29:03.370Z"
+      "live": 89,
+      "liveAt": "2026-12-06T21:48:35.221Z"
     },
     "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-10": {
       "game": "w13-buf-ne",
@@ -5466,16 +5463,15 @@
       "bet": "10+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 40,
-      "liveAt": "2026-12-06T21:29:03.370Z"
+      "live": 37,
+      "liveAt": "2026-12-06T21:48:35.221Z"
     },
     "KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-80": {
       "game": "w13-cin-cle",
       "player": "Ja'Marr Chase",
       "bet": "80+ receiving yards",
       "prob": 40,
-      "result": null,
-      "live": 100,
+      "result": "hit",
       "liveAt": "2026-12-06T21:29:03.370Z",
       "actual": 172,
       "played": true
