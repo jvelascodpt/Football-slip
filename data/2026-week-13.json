@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 13,
-  "updated": "Sun Dec 6, 1:28 PM PT",
-  "refreshed": "Sun Dec 6, 2:24 PM PT",
+  "updated": "Sun Dec 6, 2:52 PM PT",
+  "refreshed": "Sun Dec 6, 2:52 PM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -359,372 +359,6 @@
       "score": [
         17,
         10
-      ]
-    },
-    {
-      "id": "w13-cin-cle",
-      "espnId": "401873097",
-      "away": "CIN",
-      "home": "CLE",
-      "record": [
-        "8-3",
-        "6-5"
-      ],
-      "info": {
-        "venue": "Huntington Bank Field",
-        "city": "Cleveland",
-        "weather": "59° Rain",
-        "spread": "CIN -7",
-        "total": 40.5,
-        "mlAway": "-329",
-        "mlHome": "+266"
-      },
-      "report": {
-        "updated": "2026-12-06T00:56:10.947Z",
-        "fpi": [
-          87.2,
-          12.7
-        ],
-        "edges": [
-          "Bengals offense (6th in scoring) vs Browns defense (11th in points allowed): even matchup.",
-          "Browns offense (29th in scoring) vs Bengals defense (9th in points allowed): edge to the defense."
-        ],
-        "teams": {
-          "CIN": {
-            "rank": {
-              "ppg": [
-                28.8,
-                6
-              ],
-              "ypg": [
-                377.8,
-                9
-              ],
-              "pass": [
-                282.4,
-                1
-              ],
-              "rush": [
-                83.6,
-                30
-              ],
-              "oppg": [
-                20.4,
-                9
-              ],
-              "oypg": [
-                364.8,
-                26
-              ],
-              "opass": [
-                222.7,
-                18
-              ],
-              "orush": [
-                122.9,
-                21
-              ],
-              "to": [
-                3,
-                12
-              ]
-            },
-            "key": [
-              {
-                "name": "Joe Burrow",
-                "pos": "QB",
-                "status": "Questionable",
-                "detail": "Soreness",
-                "why": "Quarterback"
-              }
-            ],
-            "injuries": [
-              {
-                "name": "Demetrius Knight Jr.",
-                "pos": "LB",
-                "status": "Out",
-                "detail": "Knee"
-              },
-              {
-                "name": "Oren Burks",
-                "pos": "LB",
-                "status": "Injured Reserve",
-                "detail": "Groin"
-              },
-              {
-                "name": "Cashius Howell",
-                "pos": "DE",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
-                "name": "Tee Higgins",
-                "pos": "WR",
-                "status": "Questionable",
-                "detail": "Hamstring"
-              },
-              {
-                "name": "Joe Burrow",
-                "pos": "QB",
-                "status": "Questionable",
-                "detail": "Soreness"
-              }
-            ],
-            "leaders": [
-              {
-                "cat": "Passing",
-                "name": "Joe Burrow",
-                "value": "293/399, 3,236 YDS, 30 TD, 6 INT"
-              },
-              {
-                "cat": "Rushing",
-                "name": "Chase Brown",
-                "value": "131 CAR, 474 YDS, 1 TD"
-              },
-              {
-                "cat": "Receiving",
-                "name": "Ja'Marr Chase",
-                "value": "70 REC, 924 YDS, 7 TD"
-              },
-              {
-                "cat": "Sacks",
-                "name": "Boye Mafe",
-                "value": "11.5"
-              },
-              {
-                "cat": "Tackles",
-                "name": "Barrett Carter",
-                "value": "89"
-              }
-            ],
-            "form": [
-              {
-                "r": "W",
-                "s": "43-36 OT",
-                "opp": "TEN",
-                "home": true
-              },
-              {
-                "r": "W",
-                "s": "34-17",
-                "opp": "ATL",
-                "home": true
-              },
-              {
-                "r": "W",
-                "s": "38-18",
-                "opp": "PIT",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "22-20",
-                "opp": "WAS",
-                "home": false
-              },
-              {
-                "r": "W",
-                "s": "19-9",
-                "opp": "NO",
-                "home": true
-              }
-            ],
-            "news": [
-              {
-                "h": "Bengals' Joe Burrow navigates ankle injury like wily vet",
-                "d": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
-                "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
-                "video": false,
-                "at": "2026-12-05T11:00:10Z"
-              },
-              {
-                "h": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-                "d": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
-                "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-                "video": false,
-                "at": "2026-12-04T21:01:49Z"
-              },
-              {
-                "h": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
-                "d": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873097",
-                "video": false,
-                "at": "2026-12-03T21:51:32Z"
-              }
-            ]
-          },
-          "CLE": {
-            "rank": {
-              "ppg": [
-                18.3,
-                29
-              ],
-              "ypg": [
-                339.9,
-                19
-              ],
-              "pass": [
-                220.2,
-                17
-              ],
-              "rush": [
-                95.6,
-                25
-              ],
-              "oppg": [
-                21.5,
-                11
-              ],
-              "oypg": [
-                336.6,
-                11
-              ],
-              "opass": [
-                196.5,
-                6
-              ],
-              "orush": [
-                121.5,
-                19
-              ],
-              "to": [
-                0,
-                17
-              ]
-            },
-            "key": [
-              {
-                "name": "Deshaun Watson",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Surgery",
-                "why": "Quarterback"
-              }
-            ],
-            "injuries": [
-              {
-                "name": "Deshaun Watson",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
-                "name": "Malachi Corley",
-                "pos": "WR",
-                "status": "Out",
-                "detail": "Quadriceps"
-              },
-              {
-                "name": "Derek Barnett",
-                "pos": "DE",
-                "status": "Out",
-                "detail": "Hamstring"
-              },
-              {
-                "name": "Michael Burton",
-                "pos": "FB",
-                "status": "Injured Reserve",
-                "detail": "Calf"
-              },
-              {
-                "name": "Denzel Boston",
-                "pos": "WR",
-                "status": "Questionable",
-                "detail": "Quadriceps"
-              }
-            ],
-            "leaders": [
-              {
-                "cat": "Passing",
-                "name": "Deshaun Watson",
-                "value": "212/326, 2,388 YDS, 8 TD, 4 INT"
-              },
-              {
-                "cat": "Rushing",
-                "name": "Quinshon Judkins",
-                "value": "138 CAR, 465 YDS, 4 TD"
-              },
-              {
-                "cat": "Receiving",
-                "name": "Harold Fannin Jr.",
-                "value": "50 REC, 596 YDS, 4 TD"
-              },
-              {
-                "cat": "Sacks",
-                "name": "Maliek Collins",
-                "value": "5.5"
-              },
-              {
-                "cat": "Tackles",
-                "name": "Carson Schwesinger",
-                "value": "116"
-              }
-            ],
-            "form": [
-              {
-                "r": "W",
-                "s": "27-24",
-                "opp": "TEN",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "27-6",
-                "opp": "PIT",
-                "home": false
-              },
-              {
-                "r": "L",
-                "s": "23-22 OT",
-                "opp": "NO",
-                "home": false
-              },
-              {
-                "r": "W",
-                "s": "27-24",
-                "opp": "HOU",
-                "home": true
-              },
-              {
-                "r": "L",
-                "s": "16-13",
-                "opp": "LV",
-                "home": true
-              }
-            ],
-            "news": [
-              {
-                "h": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
-                "d": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873097",
-                "video": false,
-                "at": "2026-12-03T21:51:32Z"
-              },
-              {
-                "h": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
-                "d": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
-                "url": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1",
-                "video": false,
-                "at": "2026-12-02T17:58:32Z"
-              }
-            ]
-          }
-        }
-      },
-      "pick": "CIN",
-      "prob": 74,
-      "source": "DraftKings",
-      "kalshi": [
-        76,
-        25
-      ],
-      "note": "Bengals 8-3, Browns 6-5. Last week: Bengals beat the Saints 19-9; Browns lost to the Raiders 16-13. Kalshi has the Bengals at 76%.",
-      "start": "2026-12-06T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "final",
-      "score": [
-        10,
-        27
       ]
     },
     {
@@ -1438,6 +1072,372 @@
       "status": "final",
       "score": [
         9,
+        27
+      ]
+    },
+    {
+      "id": "w13-cin-cle",
+      "espnId": "401873097",
+      "away": "CIN",
+      "home": "CLE",
+      "record": [
+        "8-3",
+        "6-5"
+      ],
+      "info": {
+        "venue": "Huntington Bank Field",
+        "city": "Cleveland",
+        "weather": "59° Rain",
+        "spread": "CIN -7",
+        "total": 40.5,
+        "mlAway": "-329",
+        "mlHome": "+266"
+      },
+      "report": {
+        "updated": "2026-12-06T00:56:10.947Z",
+        "fpi": [
+          87.2,
+          12.7
+        ],
+        "edges": [
+          "Bengals offense (6th in scoring) vs Browns defense (11th in points allowed): even matchup.",
+          "Browns offense (29th in scoring) vs Bengals defense (9th in points allowed): edge to the defense."
+        ],
+        "teams": {
+          "CIN": {
+            "rank": {
+              "ppg": [
+                28.8,
+                6
+              ],
+              "ypg": [
+                377.8,
+                9
+              ],
+              "pass": [
+                282.4,
+                1
+              ],
+              "rush": [
+                83.6,
+                30
+              ],
+              "oppg": [
+                20.4,
+                9
+              ],
+              "oypg": [
+                364.8,
+                26
+              ],
+              "opass": [
+                222.7,
+                18
+              ],
+              "orush": [
+                122.9,
+                21
+              ],
+              "to": [
+                3,
+                12
+              ]
+            },
+            "key": [
+              {
+                "name": "Joe Burrow",
+                "pos": "QB",
+                "status": "Questionable",
+                "detail": "Soreness",
+                "why": "Quarterback"
+              }
+            ],
+            "injuries": [
+              {
+                "name": "Demetrius Knight Jr.",
+                "pos": "LB",
+                "status": "Out",
+                "detail": "Knee"
+              },
+              {
+                "name": "Oren Burks",
+                "pos": "LB",
+                "status": "Injured Reserve",
+                "detail": "Groin"
+              },
+              {
+                "name": "Cashius Howell",
+                "pos": "DE",
+                "status": "Injured Reserve",
+                "detail": "Surgery"
+              },
+              {
+                "name": "Tee Higgins",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Hamstring"
+              },
+              {
+                "name": "Joe Burrow",
+                "pos": "QB",
+                "status": "Questionable",
+                "detail": "Soreness"
+              }
+            ],
+            "leaders": [
+              {
+                "cat": "Passing",
+                "name": "Joe Burrow",
+                "value": "293/399, 3,236 YDS, 30 TD, 6 INT"
+              },
+              {
+                "cat": "Rushing",
+                "name": "Chase Brown",
+                "value": "131 CAR, 474 YDS, 1 TD"
+              },
+              {
+                "cat": "Receiving",
+                "name": "Ja'Marr Chase",
+                "value": "70 REC, 924 YDS, 7 TD"
+              },
+              {
+                "cat": "Sacks",
+                "name": "Boye Mafe",
+                "value": "11.5"
+              },
+              {
+                "cat": "Tackles",
+                "name": "Barrett Carter",
+                "value": "89"
+              }
+            ],
+            "form": [
+              {
+                "r": "W",
+                "s": "43-36 OT",
+                "opp": "TEN",
+                "home": true
+              },
+              {
+                "r": "W",
+                "s": "34-17",
+                "opp": "ATL",
+                "home": true
+              },
+              {
+                "r": "W",
+                "s": "38-18",
+                "opp": "PIT",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "22-20",
+                "opp": "WAS",
+                "home": false
+              },
+              {
+                "r": "W",
+                "s": "19-9",
+                "opp": "NO",
+                "home": true
+              }
+            ],
+            "news": [
+              {
+                "h": "Bengals' Joe Burrow navigates ankle injury like wily vet",
+                "d": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
+                "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
+                "video": false,
+                "at": "2026-12-05T11:00:10Z"
+              },
+              {
+                "h": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+                "d": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
+                "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+                "video": false,
+                "at": "2026-12-04T21:01:49Z"
+              },
+              {
+                "h": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
+                "d": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
+                "url": "http://www.espn.com/nfl/preview?gameId=401873097",
+                "video": false,
+                "at": "2026-12-03T21:51:32Z"
+              }
+            ]
+          },
+          "CLE": {
+            "rank": {
+              "ppg": [
+                18.3,
+                29
+              ],
+              "ypg": [
+                339.9,
+                19
+              ],
+              "pass": [
+                220.2,
+                17
+              ],
+              "rush": [
+                95.6,
+                25
+              ],
+              "oppg": [
+                21.5,
+                11
+              ],
+              "oypg": [
+                336.6,
+                11
+              ],
+              "opass": [
+                196.5,
+                6
+              ],
+              "orush": [
+                121.5,
+                19
+              ],
+              "to": [
+                0,
+                17
+              ]
+            },
+            "key": [
+              {
+                "name": "Deshaun Watson",
+                "pos": "QB",
+                "status": "Injured Reserve",
+                "detail": "Surgery",
+                "why": "Quarterback"
+              }
+            ],
+            "injuries": [
+              {
+                "name": "Deshaun Watson",
+                "pos": "QB",
+                "status": "Injured Reserve",
+                "detail": "Surgery"
+              },
+              {
+                "name": "Malachi Corley",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Quadriceps"
+              },
+              {
+                "name": "Derek Barnett",
+                "pos": "DE",
+                "status": "Out",
+                "detail": "Hamstring"
+              },
+              {
+                "name": "Michael Burton",
+                "pos": "FB",
+                "status": "Injured Reserve",
+                "detail": "Calf"
+              },
+              {
+                "name": "Denzel Boston",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Quadriceps"
+              }
+            ],
+            "leaders": [
+              {
+                "cat": "Passing",
+                "name": "Deshaun Watson",
+                "value": "212/326, 2,388 YDS, 8 TD, 4 INT"
+              },
+              {
+                "cat": "Rushing",
+                "name": "Quinshon Judkins",
+                "value": "138 CAR, 465 YDS, 4 TD"
+              },
+              {
+                "cat": "Receiving",
+                "name": "Harold Fannin Jr.",
+                "value": "50 REC, 596 YDS, 4 TD"
+              },
+              {
+                "cat": "Sacks",
+                "name": "Maliek Collins",
+                "value": "5.5"
+              },
+              {
+                "cat": "Tackles",
+                "name": "Carson Schwesinger",
+                "value": "116"
+              }
+            ],
+            "form": [
+              {
+                "r": "W",
+                "s": "27-24",
+                "opp": "TEN",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "27-6",
+                "opp": "PIT",
+                "home": false
+              },
+              {
+                "r": "L",
+                "s": "23-22 OT",
+                "opp": "NO",
+                "home": false
+              },
+              {
+                "r": "W",
+                "s": "27-24",
+                "opp": "HOU",
+                "home": true
+              },
+              {
+                "r": "L",
+                "s": "16-13",
+                "opp": "LV",
+                "home": true
+              }
+            ],
+            "news": [
+              {
+                "h": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
+                "d": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
+                "url": "http://www.espn.com/nfl/preview?gameId=401873097",
+                "video": false,
+                "at": "2026-12-03T21:51:32Z"
+              },
+              {
+                "h": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
+                "d": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
+                "url": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1",
+                "video": false,
+                "at": "2026-12-02T17:58:32Z"
+              }
+            ]
+          }
+        }
+      },
+      "pick": "CIN",
+      "prob": 74,
+      "source": "DraftKings",
+      "kalshi": [
+        76,
+        25
+      ],
+      "note": "Bengals 8-3, Browns 6-5. Last week: Bengals beat the Saints 19-9; Browns lost to the Raiders 16-13. Kalshi has the Bengals at 76%.",
+      "start": "2026-12-06T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        10,
         27
       ]
     },
@@ -3250,7 +3250,7 @@
         3,
         20
       ],
-      "live": "2nd qtr 0:47"
+      "live": "3rd qtr 12:32"
     },
     {
       "id": "w13-phi-ari",
@@ -3622,9 +3622,9 @@
       "status": "live",
       "score": [
         28,
-        14
+        17
       ],
-      "live": "2nd qtr 0:25"
+      "live": "3rd qtr 11:29"
     },
     {
       "id": "w13-car-min",
@@ -3988,9 +3988,9 @@
       "status": "live",
       "score": [
         0,
-        17
+        20
       ],
-      "live": "2nd qtr 7:36"
+      "live": "Halftime"
     },
     {
       "id": "w13-buf-ne",
@@ -4354,9 +4354,9 @@
       "status": "live",
       "score": [
         7,
-        14
+        20
       ],
-      "live": "2nd qtr 9:01"
+      "live": "2nd qtr 0:43"
     },
     {
       "id": "w13-hou-pit",
@@ -4380,7 +4380,7 @@
         "mlHome": "+111"
       },
       "report": {
-        "updated": "2026-12-06T21:28:56.998Z",
+        "updated": "2026-12-06T22:52:51.237Z",
         "fpi": [
           46.6,
           53
@@ -4726,14 +4726,14 @@
       "info": {
         "venue": "Lumen Field",
         "city": "Seattle",
-        "weather": "51° Intermittent clouds",
+        "weather": "50° Intermittent clouds",
         "spread": "SEA -7",
         "total": 51.5,
         "mlAway": "+265",
         "mlHome": "-329"
       },
       "report": {
-        "updated": "2026-12-06T21:28:56.998Z",
+        "updated": "2026-12-06T22:52:51.237Z",
         "fpi": [
           41.5,
           58.2
@@ -5231,7 +5231,7 @@
           "ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30",
           "result": null,
           "why": "Team leader in receiving: 61 REC, 808 YDS, 4 TD.",
-          "live": 74
+          "live": 79
         },
         {
           "game": "w13-det-atl",
@@ -5289,7 +5289,7 @@
           "ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-40",
           "result": null,
           "why": "Team leader in receiving: 61 REC, 808 YDS, 4 TD.",
-          "live": 75
+          "live": 64
         },
         {
           "game": "w13-cin-cle",
@@ -5335,7 +5335,7 @@
           "ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-10",
           "result": null,
           "why": "Team leader in rushing: 241 CAR, 1,177 YDS, 11 TD.",
-          "live": 28
+          "live": 34
         },
         {
           "game": "w13-cin-cle",
@@ -5395,14 +5395,35 @@
     }
   ],
   "markets": {
+    "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50": {
+      "game": "w13-dal-sea",
+      "player": "CeeDee Lamb",
+      "bet": "50+ receiving yards",
+      "prob": 81,
+      "result": null
+    },
+    "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6": {
+      "game": "w13-dal-sea",
+      "player": "Jaxon Smith-Njigba",
+      "bet": "6+ receptions",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200": {
+      "game": "w13-dal-sea",
+      "player": "Dak Prescott",
+      "bet": "200+ passing yards",
+      "prob": 80,
+      "result": null
+    },
     "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30": {
       "game": "w13-car-min",
       "player": "Tetairoa McMillan",
       "bet": "30+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 74,
-      "liveAt": "2026-12-06T22:24:58.410Z"
+      "live": 79,
+      "liveAt": "2026-12-06T22:52:56.151Z"
     },
     "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15": {
       "game": "w13-det-atl",
@@ -5427,7 +5448,7 @@
       "prob": 70,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-06T22:24:58.410Z"
+      "liveAt": "2026-12-06T22:52:56.151Z"
     },
     "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-40": {
       "game": "w13-car-min",
@@ -5435,8 +5456,8 @@
       "bet": "40+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 75,
-      "liveAt": "2026-12-06T22:24:58.410Z"
+      "live": 64,
+      "liveAt": "2026-12-06T22:52:56.151Z"
     },
     "KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-50": {
       "game": "w13-cin-cle",
@@ -5444,7 +5465,6 @@
       "bet": "50+ receiving yards",
       "prob": 70,
       "result": "hit",
-      "liveAt": "2026-12-06T21:29:03.370Z",
       "actual": 172,
       "played": true
     },
@@ -5455,7 +5475,7 @@
       "prob": 70,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-06T22:24:58.410Z"
+      "liveAt": "2026-12-06T22:52:56.151Z"
     },
     "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-10": {
       "game": "w13-buf-ne",
@@ -5463,8 +5483,8 @@
       "bet": "10+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 28,
-      "liveAt": "2026-12-06T22:24:58.410Z"
+      "live": 34,
+      "liveAt": "2026-12-06T22:52:56.151Z"
     },
     "KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-80": {
       "game": "w13-cin-cle",
@@ -5472,30 +5492,8 @@
       "bet": "80+ receiving yards",
       "prob": 40,
       "result": "hit",
-      "liveAt": "2026-12-06T21:29:03.370Z",
       "actual": 172,
       "played": true
-    },
-    "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50": {
-      "game": "w13-dal-sea",
-      "player": "CeeDee Lamb",
-      "bet": "50+ receiving yards",
-      "prob": 81,
-      "result": null
-    },
-    "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6": {
-      "game": "w13-dal-sea",
-      "player": "Jaxon Smith-Njigba",
-      "bet": "6+ receptions",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200": {
-      "game": "w13-dal-sea",
-      "player": "Dak Prescott",
-      "bet": "200+ passing yards",
-      "prob": 79,
-      "result": null
     },
     "KXNFLRECYDS-26DEC03KCLAR-KCTKELCE87-25": {
       "game": "w13-kc-la",
