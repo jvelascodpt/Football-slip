@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:52:56.451Z",
+  "updated": "2026-12-07T01:09:45.334Z",
   "weeks": [
     10,
     11,
@@ -18,25 +18,25 @@
       "adj": 2.4
     },
     "60-71": {
-      "n": 19,
+      "n": 20,
       "hits": 10,
-      "expected": 12.48,
-      "gap": -13.1,
-      "adj": -3.6
+      "expected": 13.11,
+      "gap": -15.5,
+      "adj": -4.4
     },
     "85+": {
-      "n": 5,
-      "hits": 5,
-      "expected": 4.37,
-      "gap": 12.6,
+      "n": 6,
+      "hits": 6,
+      "expected": 5.27,
+      "gap": 12.2,
       "adj": 0
     },
     "72-84": {
-      "n": 16,
-      "hits": 13,
-      "expected": 12.23,
-      "gap": 4.8,
-      "adj": 1.2
+      "n": 18,
+      "hits": 14,
+      "expected": 13.78,
+      "gap": 1.2,
+      "adj": 0.3
     }
   },
   "props": {
@@ -62,10 +62,10 @@
       "adj": -2.2
     },
     "receiving yards": {
-      "n": 26,
-      "hits": 24,
-      "expected": 18.92,
-      "gap": 19.5,
+      "n": 31,
+      "hits": 29,
+      "expected": 22.22,
+      "gap": 21.9,
       "adj": 6
     },
     "passing touchdowns": {
@@ -79,8 +79,8 @@
   "parlays": {
     "Safe three": {
       "w": 3,
-      "l": 1,
-      "expected": 2.34
+      "l": 2,
+      "expected": 2.89
     },
     "Five favorites": {
       "w": 3,
@@ -103,14 +103,14 @@
       "expected": 1.02
     },
     "Weekend medium bet": {
-      "w": 1,
+      "w": 2,
       "l": 1,
-      "expected": 0.48
+      "expected": 0.72
     },
     "Weekend high payout": {
-      "w": 2,
+      "w": 3,
       "l": 0,
-      "expected": 0.32
+      "expected": 0.48
     },
     "Mon night safe bet": {
       "w": 1,
