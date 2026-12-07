@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "updated": "Sun Dec 6, 5:09 PM PT",
-  "refreshed": "Sun Dec 6, 6:07 PM PT",
+  "refreshed": "Sun Dec 6, 8:22 PM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -4361,7 +4361,7 @@
       "home": "PIT",
       "start": "2026-12-07T01:20:00.000Z",
       "kick": "Sun 5:20 PM",
-      "status": "live",
+      "status": "final",
       "record": [
         "5-6",
         "7-4"
@@ -4715,10 +4715,9 @@
       ],
       "note": "Texans 5-6, Steelers 7-4. Last week: Texans beat the Ravens 26-23; Steelers beat the Broncos 27-5. Close to a coin flip. Kalshi has the Texans at 55%.",
       "score": [
-        0,
-        0
-      ],
-      "live": "2nd qtr 11:32"
+        10,
+        13
+      ]
     },
     {
       "id": "w13-dal-sea",
@@ -5260,9 +5259,9 @@
           "bet": "30+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-30",
-          "result": null,
+          "result": "miss",
           "why": "Team leader in receiving: 46 REC, 638 YDS, 6 TD.",
-          "live": 76
+          "actual": 15
         }
       ]
     },
@@ -5449,9 +5448,10 @@
       "player": "Nico Collins",
       "bet": "30+ receiving yards",
       "prob": 80,
-      "result": null,
-      "live": 76,
-      "liveAt": "2026-12-07T02:07:42.605Z"
+      "result": "miss",
+      "liveAt": "2026-12-07T02:07:42.605Z",
+      "actual": 15,
+      "played": true
     },
     "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-25": {
       "game": "w13-buf-ne",

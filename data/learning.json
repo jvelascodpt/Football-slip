@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:07:42.777Z",
+  "updated": "2026-12-07T04:22:34.042Z",
   "weeks": [
     10,
     11,
@@ -11,11 +11,11 @@
   "maxAdj": 6,
   "ml": {
     "50-59": {
-      "n": 10,
+      "n": 11,
       "hits": 7,
-      "expected": 5.53,
-      "gap": 14.7,
-      "adj": 2.4
+      "expected": 6.07,
+      "gap": 8.5,
+      "adj": 1.5
     },
     "60-71": {
       "n": 20,
@@ -62,10 +62,10 @@
       "adj": -2.2
     },
     "receiving yards": {
-      "n": 31,
+      "n": 32,
       "hits": 29,
-      "expected": 22.22,
-      "gap": 21.9,
+      "expected": 23.02,
+      "gap": 18.7,
       "adj": 6
     },
     "passing touchdowns": {
@@ -99,8 +99,8 @@
     },
     "Weekend safe bet": {
       "w": 2,
-      "l": 0,
-      "expected": 1.02
+      "l": 1,
+      "expected": 1.53
     },
     "Weekend medium bet": {
       "w": 2,
