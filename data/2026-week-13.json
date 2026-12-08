@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 13,
-  "updated": "Mon Dec 7, 7:10 PM PT",
-  "refreshed": "Mon Dec 7, 7:29 PM PT",
+  "updated": "Mon Dec 7, 10:25 PM PT",
+  "refreshed": "Mon Dec 7, 10:25 PM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -5078,12 +5078,11 @@
       "note": "Cowboys 5-7, Seahawks 6-5. Last week: Cowboys lost to the Eagles 39-38; Seahawks lost to the 49ers 20-17. Kalshi has the Seahawks at 74%.",
       "start": "2026-12-08T01:15:00.000Z",
       "kick": "Mon 5:15 PM",
-      "status": "live",
+      "status": "final",
       "score": [
         10,
-        30
-      ],
-      "live": "4th qtr 13:25"
+        36
+      ]
     }
   ],
   "parlays": [
@@ -5279,49 +5278,6 @@
     },
     {
       "auto": true,
-      "key": "w13-dal-sea",
-      "game": "w13-dal-sea",
-      "name": "Cowboys at Seahawks",
-      "tag": "Mon · Safe",
-      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
-      "legs": [
-        {
-          "game": "w13-dal-sea",
-          "team": "DAL",
-          "player": "CeeDee Lamb",
-          "bet": "50+ receiving yards",
-          "prob": 81,
-          "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50",
-          "result": null,
-          "why": "Team leader in receiving: 95 REC, 1,242 YDS, 9 TD.",
-          "live": 100
-        },
-        {
-          "game": "w13-dal-sea",
-          "team": "SEA",
-          "player": "Jaxon Smith-Njigba",
-          "bet": "6+ receptions",
-          "prob": 80,
-          "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6",
-          "result": null,
-          "why": "Team leader in receiving: 86 REC, 1,345 YDS, 11 TD.",
-          "live": 3
-        },
-        {
-          "game": "w13-dal-sea",
-          "team": "DAL",
-          "player": "Dak Prescott",
-          "bet": "200+ passing yards",
-          "prob": 80,
-          "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200",
-          "result": null,
-          "why": "Team leader in passing: 295/448, 3,340 YDS, 27 TD, 7 INT.",
-          "live": 88
-        }
-      ]
-    },
-    {
-      "auto": true,
       "key": "w13-kc-la",
       "game": "w13-kc-la",
       "name": "Chiefs at Rams",
@@ -5409,63 +5365,52 @@
           "actual": 15
         }
       ]
+    },
+    {
+      "auto": true,
+      "key": "w13-dal-sea",
+      "game": "w13-dal-sea",
+      "name": "Cowboys at Seahawks",
+      "tag": "Mon · Safe",
+      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
+      "legs": [
+        {
+          "game": "w13-dal-sea",
+          "team": "DAL",
+          "player": "CeeDee Lamb",
+          "bet": "50+ receiving yards",
+          "prob": 81,
+          "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50",
+          "result": "hit",
+          "why": "Team leader in receiving: 95 REC, 1,242 YDS, 9 TD.",
+          "actual": 99
+        },
+        {
+          "game": "w13-dal-sea",
+          "team": "SEA",
+          "player": "Jaxon Smith-Njigba",
+          "bet": "6+ receptions",
+          "prob": 80,
+          "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6",
+          "result": "miss",
+          "why": "Team leader in receiving: 86 REC, 1,345 YDS, 11 TD.",
+          "actual": 2
+        },
+        {
+          "game": "w13-dal-sea",
+          "team": "DAL",
+          "player": "Dak Prescott",
+          "bet": "200+ passing yards",
+          "prob": 80,
+          "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200",
+          "result": "miss",
+          "why": "Team leader in passing: 295/448, 3,340 YDS, 27 TD, 7 INT.",
+          "actual": 193
+        }
+      ]
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50": {
-      "game": "w13-dal-sea",
-      "player": "CeeDee Lamb",
-      "bet": "50+ receiving yards",
-      "prob": 81,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-08T03:29:34.480Z"
-    },
-    "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6": {
-      "game": "w13-dal-sea",
-      "player": "Jaxon Smith-Njigba",
-      "bet": "6+ receptions",
-      "prob": 80,
-      "result": null,
-      "live": 3,
-      "liveAt": "2026-12-08T03:29:34.480Z"
-    },
-    "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200": {
-      "game": "w13-dal-sea",
-      "player": "Dak Prescott",
-      "bet": "200+ passing yards",
-      "prob": 80,
-      "result": null,
-      "live": 88,
-      "liveAt": "2026-12-08T03:29:34.480Z"
-    },
-    "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30": {
-      "game": "w13-car-min",
-      "player": "Tetairoa McMillan",
-      "bet": "30+ receiving yards",
-      "prob": 80,
-      "result": "hit",
-      "actual": 94,
-      "played": true
-    },
-    "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15": {
-      "game": "w13-det-atl",
-      "player": "Jahmyr Gibbs",
-      "bet": "15+ receiving yards",
-      "prob": 80,
-      "result": "hit",
-      "actual": 91,
-      "played": true
-    },
-    "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-30": {
-      "game": "w13-hou-pit",
-      "player": "Nico Collins",
-      "bet": "30+ receiving yards",
-      "prob": 80,
-      "result": "miss",
-      "actual": 15,
-      "played": true
-    },
     "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-25": {
       "game": "w13-buf-ne",
       "player": "Khalil Shakir",
@@ -5520,6 +5465,33 @@
       "actual": 172,
       "played": true
     },
+    "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50": {
+      "game": "w13-dal-sea",
+      "player": "CeeDee Lamb",
+      "bet": "50+ receiving yards",
+      "prob": 81,
+      "result": "hit",
+      "actual": 99,
+      "played": true
+    },
+    "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6": {
+      "game": "w13-dal-sea",
+      "player": "Jaxon Smith-Njigba",
+      "bet": "6+ receptions",
+      "prob": 80,
+      "result": "miss",
+      "actual": 2,
+      "played": true
+    },
+    "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200": {
+      "game": "w13-dal-sea",
+      "player": "Dak Prescott",
+      "bet": "200+ passing yards",
+      "prob": 80,
+      "result": "miss",
+      "actual": 193,
+      "played": true
+    },
     "KXNFLRECYDS-26DEC03KCLAR-KCTKELCE87-25": {
       "game": "w13-kc-la",
       "player": "Travis Kelce",
@@ -5545,6 +5517,33 @@
       "prob": 84,
       "result": "hit",
       "actual": 107,
+      "played": true
+    },
+    "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30": {
+      "game": "w13-car-min",
+      "player": "Tetairoa McMillan",
+      "bet": "30+ receiving yards",
+      "prob": 80,
+      "result": "hit",
+      "actual": 94,
+      "played": true
+    },
+    "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-15": {
+      "game": "w13-det-atl",
+      "player": "Jahmyr Gibbs",
+      "bet": "15+ receiving yards",
+      "prob": 80,
+      "result": "hit",
+      "actual": 91,
+      "played": true
+    },
+    "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-30": {
+      "game": "w13-hou-pit",
+      "player": "Nico Collins",
+      "bet": "30+ receiving yards",
+      "prob": 80,
+      "result": "miss",
+      "actual": 15,
       "played": true
     }
   }

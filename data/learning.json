@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:29:34.722Z",
+  "updated": "2026-12-08T06:25:35.288Z",
   "weeks": [
     10,
     11,
@@ -32,19 +32,19 @@
       "adj": 0
     },
     "72-84": {
-      "n": 18,
-      "hits": 14,
-      "expected": 13.78,
-      "gap": 1.2,
-      "adj": 0.3
+      "n": 19,
+      "hits": 15,
+      "expected": 14.52,
+      "gap": 2.5,
+      "adj": 0.7
     }
   },
   "props": {
     "receptions": {
-      "n": 5,
+      "n": 6,
       "hits": 4,
-      "expected": 3.49,
-      "gap": 10.2,
+      "expected": 4.29,
+      "gap": -4.8,
       "adj": 0
     },
     "rushing yards": {
@@ -55,16 +55,16 @@
       "adj": 0
     },
     "passing yards": {
-      "n": 8,
+      "n": 9,
       "hits": 5,
-      "expected": 6.26,
-      "gap": -15.7,
-      "adj": -2.2
+      "expected": 7.06,
+      "gap": -22.9,
+      "adj": -3.5
     },
     "receiving yards": {
-      "n": 32,
-      "hits": 29,
-      "expected": 23.02,
+      "n": 33,
+      "hits": 30,
+      "expected": 23.83,
       "gap": 18.7,
       "adj": 6
     },
@@ -89,8 +89,8 @@
     },
     "Underdog swing": {
       "w": 1,
-      "l": 6,
-      "expected": 1.22
+      "l": 7,
+      "expected": 1.34
     },
     "Thu night safe bet": {
       "w": 1,
@@ -114,8 +114,8 @@
     },
     "Mon night safe bet": {
       "w": 1,
-      "l": 1,
-      "expected": 1.02
+      "l": 2,
+      "expected": 1.54
     },
     "Fri night safe bet": {
       "w": 1,
