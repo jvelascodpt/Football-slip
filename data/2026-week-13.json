@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "updated": "Mon Dec 7, 7:10 PM PT",
-  "refreshed": "Mon Dec 7, 7:10 PM PT",
+  "refreshed": "Mon Dec 7, 7:29 PM PT",
   "games": [
     {
       "id": "w13-kc-la",
@@ -5083,7 +5083,7 @@
         10,
         30
       ],
-      "live": "3rd qtr 10:28"
+      "live": "4th qtr 13:25"
     }
   ],
   "parlays": [
@@ -5305,7 +5305,7 @@
           "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6",
           "result": null,
           "why": "Team leader in receiving: 86 REC, 1,345 YDS, 11 TD.",
-          "live": 10
+          "live": 3
         },
         {
           "game": "w13-dal-sea",
@@ -5316,7 +5316,7 @@
           "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200",
           "result": null,
           "why": "Team leader in passing: 295/448, 3,340 YDS, 27 TD, 7 INT.",
-          "live": 79
+          "live": 88
         }
       ]
     },
@@ -5419,7 +5419,7 @@
       "prob": 81,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-08T03:10:11.336Z"
+      "liveAt": "2026-12-08T03:29:34.480Z"
     },
     "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6": {
       "game": "w13-dal-sea",
@@ -5427,8 +5427,8 @@
       "bet": "6+ receptions",
       "prob": 80,
       "result": null,
-      "live": 10,
-      "liveAt": "2026-12-08T03:10:11.336Z"
+      "live": 3,
+      "liveAt": "2026-12-08T03:29:34.480Z"
     },
     "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200": {
       "game": "w13-dal-sea",
@@ -5436,8 +5436,8 @@
       "bet": "200+ passing yards",
       "prob": 80,
       "result": null,
-      "live": 79,
-      "liveAt": "2026-12-08T03:10:11.336Z"
+      "live": 88,
+      "liveAt": "2026-12-08T03:29:34.480Z"
     },
     "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30": {
       "game": "w13-car-min",
