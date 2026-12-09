@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Tue Dec 8, 8:01 AM PT",
-  "refreshed": "Tue Dec 8, 8:01 AM PT",
+  "updated": "Tue Dec 8, 4:18 PM PT",
+  "refreshed": "Tue Dec 8, 4:18 PM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -19,22 +19,14 @@
       "info": {
         "venue": "Gillette Stadium",
         "city": "Foxborough",
-        "weather": "34° Intermittent clouds",
-        "spread": "MIN -5.5",
+        "weather": "36° Intermittent clouds",
+        "spread": "MIN -4.5",
         "total": 39.5,
-        "mlAway": "-238",
-        "mlHome": "+197"
+        "mlAway": "-226",
+        "mlHome": "+188"
       },
-      "pick": "MIN",
-      "prob": 68,
-      "source": "DraftKings",
-      "kalshi": [
-        69,
-        32
-      ],
-      "note": "Vikings 9-3, Patriots 7-5. Last week: Vikings beat the Panthers 30-17; Patriots beat the Bills 26-24. Kalshi has the Vikings at 69%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           69.4,
           30.3
@@ -87,8 +79,8 @@
               {
                 "name": "Andrew Van Ginkel",
                 "pos": "LB",
-                "status": "Questionable",
-                "detail": "Shoulder",
+                "status": "Out",
+                "detail": "Surgery",
                 "why": "Team leader in sacks"
               },
               {
@@ -101,16 +93,16 @@
             ],
             "injuries": [
               {
+                "name": "Andrew Van Ginkel",
+                "pos": "LB",
+                "status": "Out",
+                "detail": "Surgery"
+              },
+              {
                 "name": "Isaiah Rodgers",
                 "pos": "CB",
                 "status": "Questionable",
                 "detail": "Thigh"
-              },
-              {
-                "name": "Andrew Van Ginkel",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Shoulder"
               },
               {
                 "name": "Blake Cashman",
@@ -125,10 +117,10 @@
                 "detail": "Groin"
               },
               {
-                "name": "Charles Demmings",
-                "pos": "CB",
+                "name": "Jordan Addison",
+                "pos": "WR",
                 "status": "Questionable",
-                "detail": "Shoulder"
+                "detail": "Surgery"
               }
             ],
             "leaders": [
@@ -192,25 +184,25 @@
             ],
             "news": [
               {
-                "h": "Have the Vikings fixed their offense?",
-                "d": "Kevin Seifert highlights the Vikings offense in their win against the Panthers.",
-                "url": "https://www.espn.com/video/clip/_/id/50714764/have-vikings-fixed-their-offense",
+                "h": "Vikings lose Andrew Van Ginkel for the season",
+                "d": "Kevin Seifert reports on the impact of Van Ginkel's season-ending injury and how Minnesota plans to replace him.",
+                "url": "https://www.espn.com/video/clip/_/id/50723755/vikings-lose-andrew-van-ginkel-season",
                 "video": true,
-                "at": "2026-12-07T16:42:33Z"
+                "at": "2026-12-08T18:58:28Z"
               },
               {
-                "h": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
-                "d": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
-                "url": "https://www.espn.com/video/clip/_/id/50714648/why-michael-irvin-giving-justin-jefferson-all-credit-world",
+                "h": "Who steps up for the Vikings in Andrew Van Ginkel's absence?",
+                "d": "Who steps up for the Vikings in Andrew Van Ginkel's absence?",
+                "url": "https://www.espn.com/video/clip/_/id/50723423/who-steps-vikings-andrew-van-ginkel-absence",
                 "video": true,
-                "at": "2026-12-07T16:30:44Z"
+                "at": "2026-12-08T18:22:33Z"
               },
               {
-                "h": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
-                "d": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
-                "url": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
+                "h": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
+                "d": "Vikings linebacker Andrew Van Ginkel will miss the rest of the season with a shoulder injury that will require surgery.",
+                "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
                 "video": false,
-                "at": "2026-12-07T03:53:13Z"
+                "at": "2026-12-08T18:21:43Z"
               }
             ]
           },
@@ -366,7 +358,7 @@
                 "d": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
                 "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
                 "video": false,
-                "at": "2026-12-07T22:32:10Z"
+                "at": "2026-12-08T22:33:38Z"
               },
               {
                 "h": "Tommy DeVito's impact in the Patriots' win over the Bills",
@@ -385,7 +377,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "MIN",
+      "prob": 67,
+      "source": "DraftKings",
+      "kalshi": [
+        69,
+        32
+      ],
+      "note": "Vikings 9-3, Patriots 7-5. Last week: Vikings beat the Panthers 30-17; Patriots beat the Bills 26-24. Kalshi has the Vikings at 69%."
     },
     {
       "id": "w14-kc-cin",
@@ -402,22 +402,14 @@
       "info": {
         "venue": "Paycor Stadium",
         "city": "Cincinnati",
-        "weather": "47° Cloudy",
-        "spread": "KC -3",
+        "weather": "49° Rain",
+        "spread": "KC -2.5",
         "total": 47.5,
-        "mlAway": "-142",
-        "mlHome": "+120"
+        "mlAway": "-143",
+        "mlHome": "+121"
       },
-      "pick": "KC",
-      "prob": 56,
-      "source": "DraftKings",
-      "kalshi": [
-        59,
-        43
-      ],
-      "note": "Chiefs 9-3, Bengals 8-4. Last week: Chiefs beat the Rams 17-10; Bengals lost to the Browns 27-10. Kalshi has the Chiefs at 59%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           56.9,
           42.8
@@ -738,7 +730,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "KC",
+      "prob": 57,
+      "source": "DraftKings",
+      "kalshi": [
+        59,
+        43
+      ],
+      "note": "Chiefs 9-3, Bengals 8-4. Last week: Chiefs beat the Rams 17-10; Bengals lost to the Browns 27-10. Kalshi has the Chiefs at 59%."
     },
     {
       "id": "w14-atl-cle",
@@ -755,22 +755,14 @@
       "info": {
         "venue": "Huntington Bank Field",
         "city": "Cleveland",
-        "weather": "50° Cloudy",
+        "weather": "49° Cloudy",
         "spread": "CLE -4.5",
         "total": 36.5,
-        "mlAway": "+182",
-        "mlHome": "-219"
+        "mlAway": "+187",
+        "mlHome": "-226"
       },
-      "pick": "CLE",
-      "prob": 66,
-      "source": "DraftKings",
-      "kalshi": [
-        33,
-        68
-      ],
-      "note": "Falcons 3-9, Browns 7-5. Last week: Falcons lost to the Lions 20-12; Browns beat the Bengals 27-10. Kalshi has the Browns at 68%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           40.1,
           59.6
@@ -986,7 +978,7 @@
               {
                 "name": "Carson Schwesinger",
                 "pos": "LB",
-                "status": "Out",
+                "status": "Injured Reserve",
                 "detail": "Surgery",
                 "why": "Team leader in tackles"
               },
@@ -1002,7 +994,7 @@
               {
                 "name": "Carson Schwesinger",
                 "pos": "LB",
-                "status": "Out",
+                "status": "Injured Reserve",
                 "detail": "Surgery"
               },
               {
@@ -1114,7 +1106,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "CLE",
+      "prob": 67,
+      "source": "DraftKings",
+      "kalshi": [
+        34,
+        68
+      ],
+      "note": "Falcons 3-9, Browns 7-5. Last week: Falcons lost to the Lions 20-12; Browns beat the Bengals 27-10. Kalshi has the Browns at 68%."
     },
     {
       "id": "w14-ten-det",
@@ -1132,21 +1132,13 @@
         "venue": "Ford Field",
         "city": "Detroit",
         "weather": "Indoors",
-        "spread": "DET -8.5",
+        "spread": "DET -7.5",
         "total": 54.5,
-        "mlAway": "+380",
-        "mlHome": "-495"
+        "mlAway": "+338",
+        "mlHome": "-432"
       },
-      "pick": "DET",
-      "prob": 80,
-      "source": "DraftKings",
-      "kalshi": [
-        20,
-        81
-      ],
-      "note": "Titans 2-10, Lions 9-3. Last week: Titans beat the Commanders 27-20; Lions beat the Falcons 20-12. Kalshi has the Lions at 81%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           14,
           85.9
@@ -1303,11 +1295,11 @@
                 "at": "2026-12-06T23:50:32Z"
               },
               {
-                "h": "Washington Commanders vs. Tennessee Titans Game Highlights",
-                "d": "Washington Commanders vs. Tennessee Titans Game Highlights",
-                "url": "https://www.espn.com/video/clip/_/id/50707093/washington-commanders-vs-tennessee-titans-game-highlights",
-                "video": true,
-                "at": "2026-12-06T21:53:24Z"
+                "h": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
+                "d": "— The Tennessee Titans' youth movement in their latest rebuild got a much-needed boost of confidence where it matters most Sunday.",
+                "url": "http://www.espn.com/nfl/recap?gameId=401873102",
+                "video": false,
+                "at": "2026-12-06T23:13:34Z"
               }
             ]
           },
@@ -1466,16 +1458,24 @@
                 "at": "2026-12-06T23:09:32Z"
               },
               {
-                "h": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
-                "d": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
-                "url": "https://www.espn.com/video/clip/_/id/50706945/game-highlights",
-                "video": true,
-                "at": "2026-12-06T21:33:02Z"
+                "h": "Lions All-Pro OT Sewell suffers MCL sprain, but RB Gibbs (ankle) might be OK",
+                "d": "Lions offensive tackle Penei Sewell suffered a sprained MCL, coach Dan Campbell said, but running back Jahmyr Gibbs appears to have avoided a major injury.",
+                "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
+                "video": false,
+                "at": "2026-12-06T23:26:19Z"
               }
             ]
           }
         }
-      }
+      },
+      "pick": "DET",
+      "prob": 78,
+      "source": "DraftKings",
+      "kalshi": [
+        20,
+        81
+      ],
+      "note": "Titans 2-10, Lions 9-3. Last week: Titans beat the Commanders 27-20; Lions beat the Falcons 20-12. Kalshi has the Lions at 81%."
     },
     {
       "id": "w14-chi-mia",
@@ -1492,22 +1492,14 @@
       "info": {
         "venue": "Hard Rock Stadium",
         "city": "Miami Gardens",
-        "weather": "76° Thunderstorms",
+        "weather": "78° Intermittent clouds",
         "spread": "CHI -16.5",
         "total": 43.5,
-        "mlAway": "-2500",
-        "mlHome": "+1180"
+        "mlAway": "-2200",
+        "mlHome": "+1080"
       },
-      "pick": "CHI",
-      "prob": 92,
-      "source": "DraftKings",
-      "kalshi": [
-        93,
-        8
-      ],
-      "note": "Bears 10-2, Dolphins 1-11. Last week: Bears beat the Jaguars 27-9; Dolphins lost to the Broncos 41-10. Kalshi has the Bears at 93%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           88.7,
           11.2
@@ -1658,25 +1650,25 @@
             ],
             "news": [
               {
-                "h": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-                "d": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
-                "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-                "video": false,
-                "at": "2026-12-07T23:17:21Z"
+                "h": "Cockcroft's standout players to go for in IDP leagues in Week 14",
+                "d": "Cockcroft's standout players to go for in IDP leagues in Week 14",
+                "url": "https://www.espn.com/video/clip/_/id/50726223/cockcroft-standout-players-go-idp-leagues-week-14",
+                "video": true,
+                "at": "2026-12-08T23:45:26Z"
               },
               {
-                "h": "Bears find way to 'crack the code' in seventh straight win",
-                "d": "The Bears had four takeaways and didn't turn the ball over in beating a solid Jaguars team.",
-                "url": "https://www.espn.com/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams",
-                "video": false,
-                "at": "2026-12-07T01:20:41Z"
+                "h": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+                "d": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+                "url": "https://www.espn.com/video/clip/_/id/50726164/cockcroft-loves-bears-defense-fantasy-managers-week-14",
+                "video": true,
+                "at": "2026-12-08T23:37:40Z"
               },
               {
-                "h": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
-                "d": "— Playing another division leader in the rain, Caleb Williams and Co. stuck to their usual winning formula.",
-                "url": "http://www.espn.com/nfl/recap?gameId=401873100",
+                "h": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
+                "d": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
+                "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
                 "video": false,
-                "at": "2026-12-07T00:18:32Z"
+                "at": "2026-12-08T23:41:20Z"
               }
             ]
           },
@@ -1722,32 +1714,32 @@
             "key": [],
             "injuries": [
               {
+                "name": "Seydou Traore",
+                "pos": "TE",
+                "status": "Injured Reserve",
+                "detail": "Calf"
+              },
+              {
+                "name": "Chris Johnson",
+                "pos": "CB",
+                "status": "Injured Reserve",
+                "detail": "Surgery"
+              },
+              {
+                "name": "Bradley Pinion",
+                "pos": "P",
+                "status": "Injured Reserve",
+                "detail": "Groin"
+              },
+              {
                 "name": "Jared Wayne",
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Quadriceps"
               },
               {
-                "name": "Bradley Pinion",
-                "pos": "P",
-                "status": "Questionable",
-                "detail": "Groin"
-              },
-              {
                 "name": "Willie Gay Jr.",
                 "pos": "LB",
-                "status": "Questionable",
-                "detail": "Neck"
-              },
-              {
-                "name": "Austin Jackson",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Elbow"
-              },
-              {
-                "name": "JuJu Brents",
-                "pos": "CB",
                 "status": "Questionable",
                 "detail": "Neck"
               }
@@ -1836,7 +1828,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "CHI",
+      "prob": 92,
+      "source": "DraftKings",
+      "kalshi": [
+        93,
+        8
+      ],
+      "note": "Bears 10-2, Dolphins 1-11. Last week: Bears beat the Jaguars 27-9; Dolphins lost to the Broncos 41-10. Kalshi has the Bears at 93%."
     },
     {
       "id": "w14-den-nyj",
@@ -1853,22 +1853,14 @@
       "info": {
         "venue": "MetLife Stadium",
         "city": "East Rutherford",
-        "weather": "51° Mostly sunny",
+        "weather": "53° Partly sunny",
         "spread": "DEN -3",
         "total": 42.5,
-        "mlAway": "-173",
-        "mlHome": "+146"
+        "mlAway": "-152",
+        "mlHome": "+129"
       },
-      "pick": "DEN",
-      "prob": 61,
-      "source": "DraftKings",
-      "kalshi": [
-        61,
-        40
-      ],
-      "note": "Broncos 9-3, Jets 4-8. Last week: Broncos beat the Dolphins 41-10. Kalshi has the Broncos at 61%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           70.4,
           29.4
@@ -2089,28 +2081,28 @@
                 "detail": "Shoulder"
               },
               {
-                "name": "David Onyemata",
-                "pos": "DT",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
                 "name": "Max Mitchell",
                 "pos": "OT",
                 "status": "Injured Reserve",
                 "detail": "Concussion"
               },
               {
-                "name": "Omar Cooper Jr.",
-                "pos": "WR",
-                "status": "Questionable",
-                "detail": "Ankle"
+                "name": "Kiko Mauigoa",
+                "pos": "LB",
+                "status": "Injured Reserve",
+                "detail": "Quadriceps"
               },
               {
                 "name": "David Bailey",
                 "pos": "LB",
                 "status": "Questionable",
                 "detail": "Knee"
+              },
+              {
+                "name": "Omar Cooper Jr.",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Ankle"
               }
             ],
             "leaders": [
@@ -2174,6 +2166,13 @@
             ],
             "news": [
               {
+                "h": "Jets sticking with Geno Smith",
+                "d": "Rich Cimini reports on the Jets staying with Geno Smith as the starting quarterback over Cade Klubnik.",
+                "url": "https://www.espn.com/video/clip/_/id/50726432/jets-sticking-geno-smith",
+                "video": true,
+                "at": "2026-12-09T00:10:33Z"
+              },
+              {
                 "h": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
                 "d": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
                 "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments",
@@ -2190,7 +2189,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "DEN",
+      "prob": 58,
+      "source": "DraftKings",
+      "kalshi": [
+        58,
+        43
+      ],
+      "note": "Broncos 9-3, Jets 4-8. Last week: Broncos beat the Dolphins 41-10. Kalshi has the Broncos at 58%."
     },
     {
       "id": "w14-ind-phi",
@@ -2207,22 +2214,14 @@
       "info": {
         "venue": "Lincoln Financial Field",
         "city": "Philadelphia",
-        "weather": "53° Mostly sunny",
+        "weather": "55° Mostly sunny",
         "spread": "PHI -3",
         "total": 41.5,
-        "mlAway": "+132",
-        "mlHome": "-157"
+        "mlAway": "+128",
+        "mlHome": "-152"
       },
-      "pick": "PHI",
-      "prob": 59,
-      "source": "DraftKings",
-      "kalshi": [
-        41,
-        60
-      ],
-      "note": "Colts 3-9, Eagles 4-8. Last week: Eagles lost to the Cardinals 39-38. Kalshi has the Eagles at 60%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           52.4,
           47.2
@@ -2369,7 +2368,7 @@
                 "d": "Richardson, who will be a free agent in 2027, can build on the momentum from his last outing.",
                 "url": "https://www.espn.com/nfl/story/_/id/50679623/colts-anthony-richardson-last-stand",
                 "video": false,
-                "at": "2026-12-08T11:00:03Z"
+                "at": "2026-12-08T17:39:34Z"
               }
             ]
           },
@@ -2537,7 +2536,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "PHI",
+      "prob": 58,
+      "source": "DraftKings",
+      "kalshi": [
+        42,
+        59
+      ],
+      "note": "Colts 3-9, Eagles 4-8. Last week: Eagles lost to the Cardinals 39-38. Kalshi has the Eagles at 59%."
     },
     {
       "id": "w14-hou-was",
@@ -2554,22 +2561,14 @@
       "info": {
         "venue": "Northwest Stadium",
         "city": "Landover",
-        "weather": "55° Intermittent clouds",
-        "spread": "HOU -3",
+        "weather": "56° Intermittent clouds",
+        "spread": "HOU -2.5",
         "total": 44.5,
-        "mlAway": "-148",
+        "mlAway": "-147",
         "mlHome": "+125"
       },
-      "pick": "HOU",
-      "prob": 57,
-      "source": "DraftKings",
-      "kalshi": [
-        58,
-        43
-      ],
-      "note": "Texans 5-7, Commanders 5-6-1. Last week: Texans lost to the Steelers 13-10; Commanders lost to the Titans 27-20. Kalshi has the Texans at 58%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           63.2,
           36.5
@@ -2621,6 +2620,12 @@
             "key": [],
             "injuries": [
               {
+                "name": "Aireontae Ersery",
+                "pos": "OT",
+                "status": "Questionable",
+                "detail": "Strain"
+              },
+              {
                 "name": "Nikko Remigio",
                 "pos": "WR",
                 "status": "Questionable",
@@ -2643,12 +2648,6 @@
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Hip"
-              },
-              {
-                "name": "Aireontae Ersery",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Groin"
               }
             ],
             "leaders": [
@@ -2875,6 +2874,13 @@
             ],
             "news": [
               {
+                "h": "Commanders' run game remains inconsistent",
+                "d": "John Keim on Washington's run game needing to be more consistent ahead of the matchup against Houston.",
+                "url": "https://www.espn.com/video/clip/_/id/50723262/commanders-run-game-remains-inconsistent",
+                "video": true,
+                "at": "2026-12-08T17:43:38Z"
+              },
+              {
                 "h": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
                 "d": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
                 "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
@@ -2887,18 +2893,19 @@
                 "url": "https://www.espn.com/video/clip/_/id/50710108/commanders-blow-golden-opportunity-week-13-loss",
                 "video": true,
                 "at": "2026-12-07T01:57:13Z"
-              },
-              {
-                "h": "Washington Commanders vs. Tennessee Titans Game Highlights",
-                "d": "Washington Commanders vs. Tennessee Titans Game Highlights",
-                "url": "https://www.espn.com/video/clip/_/id/50707093/washington-commanders-vs-tennessee-titans-game-highlights",
-                "video": true,
-                "at": "2026-12-06T21:53:24Z"
               }
             ]
           }
         }
-      }
+      },
+      "pick": "HOU",
+      "prob": 57,
+      "source": "DraftKings",
+      "kalshi": [
+        58,
+        43
+      ],
+      "note": "Texans 5-7, Commanders 5-6-1. Last week: Texans lost to the Steelers 13-10; Commanders lost to the Titans 27-20. Kalshi has the Texans at 58%."
     },
     {
       "id": "w14-no-car",
@@ -2915,22 +2922,14 @@
       "info": {
         "venue": "Bank of America Stadium",
         "city": "Charlotte",
-        "weather": "56° Cloudy",
+        "weather": "56° Intermittent clouds",
         "spread": "CAR -5.5",
         "total": 45.5,
-        "mlAway": "+206",
-        "mlHome": "-250"
+        "mlAway": "+210",
+        "mlHome": "-255"
       },
-      "pick": "CAR",
-      "prob": 69,
-      "source": "DraftKings",
-      "kalshi": [
-        31,
-        71
-      ],
-      "note": "Saints 3-9, Panthers 6-6. Last week: Saints lost to the Packers 33-20; Panthers lost to the Vikings 30-17. Kalshi has the Panthers at 71%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           28.3,
           71.5
@@ -3259,7 +3258,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "CAR",
+      "prob": 69,
+      "source": "DraftKings",
+      "kalshi": [
+        31,
+        71
+      ],
+      "note": "Saints 3-9, Panthers 6-6. Last week: Saints lost to the Packers 33-20; Panthers lost to the Vikings 30-17. Kalshi has the Panthers at 71%."
     },
     {
       "id": "w14-tb-bal",
@@ -3276,22 +3283,14 @@
       "info": {
         "venue": "M&T Bank Stadium",
         "city": "Baltimore",
-        "weather": "56° Intermittent clouds",
+        "weather": "54° Intermittent clouds",
         "spread": "BAL -2.5",
         "total": 43.5,
-        "mlAway": "+116",
-        "mlHome": "-137"
+        "mlAway": "+115",
+        "mlHome": "-136"
       },
-      "pick": "BAL",
-      "prob": 56,
-      "source": "DraftKings",
-      "kalshi": [
-        46,
-        56
-      ],
-      "note": "Buccaneers 4-8, Ravens 4-8. Last week: Buccaneers beat the Chargers 20-12. Kalshi has the Ravens at 56%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           61.3,
           38.4
@@ -3421,13 +3420,6 @@
               }
             ],
             "news": [
-              {
-                "h": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
-                "d": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
-                "url": "https://www.espn.com/video/clip/_/id/50706984/los-angeles-chargers-vs-tampa-bay-buccaneers-game-highlights",
-                "video": true,
-                "at": "2026-12-06T22:05:24Z"
-              },
               {
                 "h": "Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
                 "d": "— The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers.",
@@ -3585,6 +3577,13 @@
             ],
             "news": [
               {
+                "h": "Ex-Ravens star Haloti Ngata remembered as gentle giant at funeral service",
+                "d": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
+                "url": "https://www.espn.com/nfl/story/_/id/50725879/ex-ravens-star-haloti-ngata-hailed-gentle-giant-funeral",
+                "video": false,
+                "at": "2026-12-08T23:21:15Z"
+              },
+              {
                 "h": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
                 "d": "GM Eric DeCosta argues he is not focused on Baltimore's draft standing with five games remaining.",
                 "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14",
@@ -3597,18 +3596,19 @@
                 "url": "https://www.espn.com/video/clip/_/id/50718921/ravens-message-coming-their-bye-week",
                 "video": true,
                 "at": "2026-12-08T03:11:52Z"
-              },
-              {
-                "h": "Ngata suffered medical emergency at home before his death",
-                "d": "Former Baltimore Ravens player Haloti Ngata suffered a medical emergency and died at his Utah home, according to the Summit County Sheriff's Department.",
-                "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
-                "video": false,
-                "at": "2026-12-01T22:57:27Z"
               }
             ]
           }
         }
-      }
+      },
+      "pick": "BAL",
+      "prob": 55,
+      "source": "DraftKings",
+      "kalshi": [
+        46,
+        56
+      ],
+      "note": "Buccaneers 4-8, Ravens 4-8. Last week: Buccaneers beat the Chargers 20-12. Kalshi has the Ravens at 56%."
     },
     {
       "id": "w14-lac-lv",
@@ -3626,21 +3626,13 @@
         "venue": "Allegiant Stadium",
         "city": "Las Vegas",
         "weather": "Indoors",
-        "spread": "LV -3.5",
+        "spread": "LV -3",
         "total": 43.5,
-        "mlAway": "+151",
-        "mlHome": "-180"
+        "mlAway": "+132",
+        "mlHome": "-156"
       },
-      "pick": "LV",
-      "prob": 62,
-      "source": "DraftKings",
-      "kalshi": [
-        38,
-        63
-      ],
-      "note": "Chargers 1-11, Raiders 5-7. Last week: Chargers lost to the Buccaneers 20-12. Kalshi has the Raiders at 63%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           62.1,
           37.6
@@ -3797,11 +3789,11 @@
                 "at": "2026-12-08T02:22:20Z"
               },
               {
-                "h": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
-                "d": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
-                "url": "https://www.espn.com/video/clip/_/id/50706984/los-angeles-chargers-vs-tampa-bay-buccaneers-game-highlights",
-                "video": true,
-                "at": "2026-12-06T22:05:24Z"
+                "h": "Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
+                "d": "— The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers.",
+                "url": "http://www.espn.com/nfl/recap?gameId=401873101",
+                "video": false,
+                "at": "2026-12-06T23:23:32Z"
               }
             ]
           },
@@ -3955,7 +3947,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "LV",
+      "prob": 59,
+      "source": "DraftKings",
+      "kalshi": [
+        41,
+        60
+      ],
+      "note": "Chargers 1-11, Raiders 5-7. Last week: Chargers lost to the Buccaneers 20-12. Kalshi has the Raiders at 60%."
     },
     {
       "id": "w14-la-sf",
@@ -3972,22 +3972,14 @@
       "info": {
         "venue": "Levi's Stadium",
         "city": "Santa Clara",
-        "weather": "58° Intermittent clouds",
+        "weather": "57° Intermittent clouds",
         "spread": "SF -5.5",
         "total": 46.5,
-        "mlAway": "+211",
-        "mlHome": "-256"
+        "mlAway": "+221",
+        "mlHome": "-269"
       },
-      "pick": "SF",
-      "prob": 69,
-      "source": "DraftKings",
-      "kalshi": [
-        31,
-        71
-      ],
-      "note": "Rams 7-5, 49ers 11-1. Last week: Rams lost to the Chiefs 17-10; 49ers beat the Giants 33-23. Kalshi has the 49ers at 71%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           35.2,
           64.6
@@ -4041,7 +4033,7 @@
               {
                 "name": "Ethan Evans",
                 "pos": "P",
-                "status": "Out",
+                "status": "Injured Reserve",
                 "detail": "Dislocated"
               },
               {
@@ -4194,16 +4186,16 @@
             "key": [],
             "injuries": [
               {
+                "name": "Malik Mustapha",
+                "pos": "S",
+                "status": "Injured Reserve",
+                "detail": "Surgery"
+              },
+              {
                 "name": "C.J. West",
                 "pos": "DT",
                 "status": "Out",
                 "detail": "Sprain"
-              },
-              {
-                "name": "Malik Mustapha",
-                "pos": "S",
-                "status": "Out",
-                "detail": "Surgery"
               },
               {
                 "name": "De'Zhaun Stribling",
@@ -4308,7 +4300,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "SF",
+      "prob": 70,
+      "source": "DraftKings",
+      "kalshi": [
+        31,
+        71
+      ],
+      "note": "Rams 7-5, 49ers 11-1. Last week: Rams lost to the Chiefs 17-10; 49ers beat the Giants 33-23. Kalshi has the 49ers at 71%."
     },
     {
       "id": "w14-nyg-sea",
@@ -4325,22 +4325,14 @@
       "info": {
         "venue": "Lumen Field",
         "city": "Seattle",
-        "weather": "47° Cloudy",
+        "weather": "49° Intermittent clouds",
         "spread": "SEA -7",
         "total": 40.5,
-        "mlAway": "+276",
-        "mlHome": "-344"
+        "mlAway": "+278",
+        "mlHome": "-346"
       },
-      "pick": "SEA",
-      "prob": 74,
-      "source": "DraftKings",
-      "kalshi": [
-        26,
-        75
-      ],
-      "note": "Giants 7-4-1, Seahawks 7-5. Last week: Giants lost to the 49ers 33-23; Seahawks beat the Cowboys 36-10. Kalshi has the Seahawks at 75%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           21.7,
           78.1
@@ -4677,7 +4669,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "SEA",
+      "prob": 75,
+      "source": "DraftKings",
+      "kalshi": [
+        26,
+        76
+      ],
+      "note": "Giants 7-4-1, Seahawks 7-5. Last week: Giants lost to the 49ers 33-23; Seahawks beat the Cowboys 36-10. Kalshi has the Seahawks at 76%."
     },
     {
       "id": "w14-buf-gb",
@@ -4694,22 +4694,14 @@
       "info": {
         "venue": "Lambeau Field",
         "city": "Green Bay",
-        "weather": "33° Mostly cloudy",
+        "weather": "32° Mostly cloudy",
         "spread": "BUF -2.5",
         "total": 49.5,
-        "mlAway": "-148",
-        "mlHome": "+125"
+        "mlAway": "-143",
+        "mlHome": "+121"
       },
-      "pick": "BUF",
-      "prob": 57,
-      "source": "DraftKings",
-      "kalshi": [
-        57,
-        44
-      ],
-      "note": "Bills 10-2, Packers 7-5. Last week: Bills lost to the Patriots 26-24; Packers beat the Saints 33-20. Kalshi has the Bills at 57%.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           59.4,
           40.3
@@ -5045,7 +5037,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "BUF",
+      "prob": 57,
+      "source": "DraftKings",
+      "kalshi": [
+        58,
+        44
+      ],
+      "note": "Bills 10-2, Packers 7-5. Last week: Bills lost to the Patriots 26-24; Packers beat the Saints 33-20. Kalshi has the Bills at 58%."
     },
     {
       "id": "w14-pit-jac",
@@ -5062,22 +5062,14 @@
       "info": {
         "venue": "EverBank Stadium",
         "city": "Jacksonville",
-        "weather": "67° Cloudy",
+        "weather": "67° Showers",
         "spread": "JAX -6.5",
-        "total": 40.5,
-        "mlAway": "+214",
-        "mlHome": "-260"
+        "total": 39.5,
+        "mlAway": "+245",
+        "mlHome": "-301"
       },
-      "pick": "JAC",
-      "prob": 69,
-      "source": "DraftKings",
-      "kalshi": [
-        28,
-        73
-      ],
-      "note": "Steelers 8-4, Jaguars 8-4. Last week: Steelers beat the Texans 13-10; Jaguars lost to the Bears 27-9. Kalshi sells the Steelers at 28%, cheaper than the 31% estimate.",
       "report": {
-        "updated": "2026-12-08T16:01:42.813Z",
+        "updated": "2026-12-09T00:18:27.254Z",
         "fpi": [
           33.2,
           66.5
@@ -5220,6 +5212,13 @@
             ],
             "news": [
               {
+                "h": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
+                "d": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
+                "url": "https://www.espn.com/video/clip/_/id/50724368/does-cam-heyward-think-mike-tomlin-take-cowboys-job",
+                "video": true,
+                "at": "2026-12-08T21:28:07Z"
+              },
+              {
                 "h": "Steelers back on top of division after win over Texans",
                 "d": "Brooke Pryor recaps what the Steelers' win over the Texans means for their playoff chances.",
                 "url": "https://www.espn.com/video/clip/_/id/50714380/steelers-back-top-division-win-texans",
@@ -5232,13 +5231,6 @@
                 "url": "https://www.espn.com/video/clip/_/id/50713699/can-mason-rudolph-lead-steelers-playoffs",
                 "video": true,
                 "at": "2026-12-07T15:45:24Z"
-              },
-              {
-                "h": "Dominant defense fuels Steelers to second straight win, AFC North lead",
-                "d": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
-                "url": "https://www.espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
-                "video": false,
-                "at": "2026-12-07T13:17:20Z"
               }
             ]
           },
@@ -5413,7 +5405,15 @@
             ]
           }
         }
-      }
+      },
+      "pick": "JAC",
+      "prob": 72,
+      "source": "DraftKings",
+      "kalshi": [
+        28,
+        74
+      ],
+      "note": "Steelers 8-4, Jaguars 8-4. Last week: Steelers beat the Texans 13-10; Jaguars lost to the Bears 27-9. Kalshi has the Jaguars at 74%."
     }
   ],
   "parlays": [
@@ -5453,33 +5453,207 @@
           "SEA"
         ],
         [
-          "w14-no-car",
-          "CAR"
+          "w14-pit-jac",
+          "JAC"
         ],
         [
           "w14-la-sf",
           "SF"
         ]
       ],
-      "note": "Safe three plus the Panthers and 49ers."
+      "note": "Safe three plus the Jaguars and 49ers."
     },
     {
       "name": "Underdog swing",
       "tag": "Long shot",
       "legs": [
         [
-          "w14-den-nyj",
-          "NYJ"
+          "w14-tb-bal",
+          "TB"
         ],
         [
           "w14-kc-cin",
           "CIN"
         ]
       ],
-      "note": "The two likeliest underdogs: Jets 39%, Bengals 44%. Small stake only."
+      "note": "The two likeliest underdogs: Buccaneers 45%, Bengals 43%. Small stake only."
     }
   ],
   "tickets": [],
+  "props": [
+    {
+      "auto": true,
+      "key": "w14-min-ne",
+      "game": "w14-min-ne",
+      "name": "Vikings at Patriots",
+      "tag": "Thu · Safe",
+      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
+      "legs": [
+        {
+          "game": "w14-min-ne",
+          "team": "MIN",
+          "player": "Justin Jefferson",
+          "bet": "50+ receiving yards",
+          "prob": 81,
+          "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
+          "result": null,
+          "why": "Team leader in receiving: 68 REC, 846 YDS, 5 TD."
+        },
+        {
+          "game": "w14-min-ne",
+          "team": "NE",
+          "player": "Rhamondre Stevenson",
+          "bet": "30+ rushing yards",
+          "prob": 80,
+          "ticker": "KXNFLRSHYDS-26DEC10MINNE-NERSTEVENSON38-30",
+          "result": null,
+          "why": "Team leader in rushing: 143 CAR, 604 YDS, 5 TD."
+        },
+        {
+          "game": "w14-min-ne",
+          "team": "MIN",
+          "player": "Aaron Jones Sr.",
+          "bet": "20+ rushing yards",
+          "prob": 75,
+          "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINAJONES33-20",
+          "result": null,
+          "why": "Team leader in rushing: 154 CAR, 647 YDS, 5 TD."
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-safe",
+      "games": [
+        "w14-kc-cin",
+        "w14-ten-det",
+        "w14-la-sf"
+      ],
+      "name": "Sunday safe bet",
+      "tag": "Safe",
+      "note": "Three Kalshi player props near 80% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w14-kc-cin",
+          "team": "KC",
+          "player": "Travis Kelce",
+          "bet": "25+ receiving yards",
+          "prob": 77,
+          "ticker": "KXNFLRECYDS-26DEC13KCCIN-KCTKELCE87-25",
+          "result": null,
+          "why": "Team leader in receiving: 48 REC, 671 YDS, 4 TD."
+        },
+        {
+          "game": "w14-ten-det",
+          "team": "TEN",
+          "player": "Cam Ward",
+          "bet": "1+ passing touchdowns",
+          "prob": 84,
+          "ticker": "KXNFLPASSTDS-26DEC13TENDET-TENCWARD1-1",
+          "result": null,
+          "why": "Team leader in passing: 250/378, 2,500 YDS, 13 TD, 6 INT."
+        },
+        {
+          "game": "w14-la-sf",
+          "team": "LA",
+          "player": "Tyler Higbee",
+          "bet": "15+ receiving yards",
+          "prob": 72,
+          "ticker": "KXNFLRECYDS-26DEC13LARSF-LARTHIGBEE89-15",
+          "result": null,
+          "why": ""
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-medium",
+      "games": [
+        "w14-ten-det",
+        "w14-kc-cin",
+        "w14-la-sf",
+        "w14-no-car"
+      ],
+      "name": "Sunday medium bet",
+      "tag": "Medium",
+      "note": "Four Kalshi player props near 70% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w14-ten-det",
+          "team": "TEN",
+          "player": "Tony Pollard",
+          "bet": "10+ receiving yards",
+          "prob": 71,
+          "ticker": "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10",
+          "result": null,
+          "why": "Team leader in rushing: 220 CAR, 918 YDS, 6 TD."
+        },
+        {
+          "game": "w14-kc-cin",
+          "team": "KC",
+          "player": "Kenneth Walker III",
+          "bet": "10+ receiving yards",
+          "prob": 68,
+          "ticker": "KXNFLRECYDS-26DEC13KCCIN-KCKWALKER9-10",
+          "result": null,
+          "why": "Team leader in rushing: 179 CAR, 932 YDS, 8 TD."
+        },
+        {
+          "game": "w14-la-sf",
+          "team": "LA",
+          "player": "Blake Corum",
+          "bet": "10+ receiving yards",
+          "prob": 65,
+          "ticker": "KXNFLRECYDS-26DEC13LARSF-LARBCORUM24-10",
+          "result": null,
+          "why": "Team leader in rushing: 154 CAR, 838 YDS, 6 TD."
+        },
+        {
+          "game": "w14-no-car",
+          "team": "CAR",
+          "player": "Chuba Hubbard",
+          "bet": "1+ touchdowns",
+          "prob": 64,
+          "ticker": "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1",
+          "result": null,
+          "why": "Team leader in rushing: 224 CAR, 1,080 YDS, 12 TD."
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-payout",
+      "games": [
+        "w14-ten-det",
+        "w14-kc-cin"
+      ],
+      "name": "Sunday high payout",
+      "tag": "High payout",
+      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
+      "legs": [
+        {
+          "game": "w14-ten-det",
+          "team": "DET",
+          "player": "Amon-Ra St. Brown",
+          "bet": "100+ receiving yards",
+          "prob": 37,
+          "ticker": "KXNFLRECYDS-26DEC13TENDET-DETASTBROWN14-100",
+          "result": null,
+          "why": "Team leader in receiving: 83 REC, 999 YDS, 8 TD."
+        },
+        {
+          "game": "w14-kc-cin",
+          "team": "KC",
+          "player": "Kenneth Walker III",
+          "bet": "25+ receiving yards",
+          "prob": 36,
+          "ticker": "KXNFLRECYDS-26DEC13KCCIN-KCKWALKER9-25",
+          "result": null,
+          "why": "Team leader in rushing: 179 CAR, 932 YDS, 8 TD."
+        }
+      ]
+    }
+  ],
   "markets": {
     "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50": {
       "game": "w14-min-ne",
@@ -5501,48 +5675,76 @@
       "bet": "20+ rushing yards",
       "prob": 77,
       "result": null
-    }
-  },
-  "props": [
-    {
-      "auto": true,
-      "key": "w14-min-ne",
+    },
+    "KXNFLRSHYDS-26DEC10MINNE-NERSTEVENSON38-30": {
       "game": "w14-min-ne",
-      "name": "Vikings at Patriots",
-      "tag": "Thu · Safe",
-      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
-      "legs": [
-        {
-          "game": "w14-min-ne",
-          "team": "MIN",
-          "player": "Justin Jefferson",
-          "bet": "50+ receiving yards",
-          "prob": 82,
-          "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
-          "result": null,
-          "why": "Team leader in receiving: 68 REC, 846 YDS, 5 TD."
-        },
-        {
-          "game": "w14-min-ne",
-          "team": "NE",
-          "player": "Rhamondre Stevenson",
-          "bet": "2+ receptions",
-          "prob": 79,
-          "ticker": "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-2",
-          "result": null,
-          "why": "Team leader in rushing: 143 CAR, 604 YDS, 5 TD."
-        },
-        {
-          "game": "w14-min-ne",
-          "team": "MIN",
-          "player": "Aaron Jones Sr.",
-          "bet": "20+ rushing yards",
-          "prob": 77,
-          "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINAJONES33-20",
-          "result": null,
-          "why": "Team leader in rushing: 154 CAR, 647 YDS, 5 TD."
-        }
-      ]
+      "player": "Rhamondre Stevenson",
+      "bet": "30+ rushing yards",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13KCCIN-KCTKELCE87-25": {
+      "game": "w14-kc-cin",
+      "player": "Travis Kelce",
+      "bet": "25+ receiving yards",
+      "prob": 77,
+      "result": null
+    },
+    "KXNFLPASSTDS-26DEC13TENDET-TENCWARD1-1": {
+      "game": "w14-ten-det",
+      "player": "Cam Ward",
+      "bet": "1+ passing touchdowns",
+      "prob": 84,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13LARSF-LARTHIGBEE89-15": {
+      "game": "w14-la-sf",
+      "player": "Tyler Higbee",
+      "bet": "15+ receiving yards",
+      "prob": 72,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
+      "game": "w14-ten-det",
+      "player": "Tony Pollard",
+      "bet": "10+ receiving yards",
+      "prob": 71,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13KCCIN-KCKWALKER9-10": {
+      "game": "w14-kc-cin",
+      "player": "Kenneth Walker III",
+      "bet": "10+ receiving yards",
+      "prob": 68,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13LARSF-LARBCORUM24-10": {
+      "game": "w14-la-sf",
+      "player": "Blake Corum",
+      "bet": "10+ receiving yards",
+      "prob": 65,
+      "result": null
+    },
+    "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1": {
+      "game": "w14-no-car",
+      "player": "Chuba Hubbard",
+      "bet": "1+ touchdowns",
+      "prob": 64,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13TENDET-DETASTBROWN14-100": {
+      "game": "w14-ten-det",
+      "player": "Amon-Ra St. Brown",
+      "bet": "100+ receiving yards",
+      "prob": 37,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13KCCIN-KCKWALKER9-25": {
+      "game": "w14-kc-cin",
+      "player": "Kenneth Walker III",
+      "bet": "25+ receiving yards",
+      "prob": 36,
+      "result": null
     }
-  ]
+  }
 }
