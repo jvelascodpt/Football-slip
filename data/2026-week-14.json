@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Thu Dec 10, 10:48 PM PT",
-  "refreshed": "Thu Dec 10, 10:48 PM PT",
+  "updated": "Fri Dec 11, 1:42 AM PT",
+  "refreshed": "Fri Dec 11, 1:42 AM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -399,17 +399,17 @@
       "info": {
         "venue": "Paycor Stadium",
         "city": "Cincinnati",
-        "weather": "46° Rain",
+        "weather": "48° Rain",
         "spread": "KC -2.5",
         "total": 47.5,
         "mlAway": "-147",
         "mlHome": "+124"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          56.9,
-          42.8
+          57,
+          42.6
         ],
         "edges": [
           "Chiefs offense (9th in scoring) vs Bengals defense (12th in points allowed): even matchup.",
@@ -752,17 +752,17 @@
       "info": {
         "venue": "Huntington Bank Field",
         "city": "Cleveland",
-        "weather": "48° Rain",
+        "weather": "49° Rain",
         "spread": "CLE -3",
         "total": 35.5,
         "mlAway": "+146",
         "mlHome": "-173"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          40.1,
-          59.6
+          39.6,
+          60.1
         ],
         "edges": [
           "Falcons offense (30th in scoring) vs Browns defense (9th in points allowed): edge to the defense.",
@@ -1135,10 +1135,10 @@
         "mlHome": "-575"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          14,
-          85.9
+          13.9,
+          86
         ],
         "edges": [
           "Titans offense (22nd in scoring) vs Lions defense (17th in points allowed): even matchup.",
@@ -1482,17 +1482,17 @@
       "info": {
         "venue": "Hard Rock Stadium",
         "city": "Miami Gardens",
-        "weather": "81° Cloudy",
+        "weather": "82° Cloudy",
         "spread": "CHI -15.5",
         "total": 40.5,
         "mlAway": "-1260",
         "mlHome": "+780"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          88.7,
-          11.2
+          88.8,
+          11.1
         ],
         "edges": [
           "Bears offense (6th in scoring) vs Dolphins defense (23rd in points allowed): edge to the offense.",
@@ -1858,17 +1858,17 @@
       "info": {
         "venue": "MetLife Stadium",
         "city": "East Rutherford",
-        "weather": "54° Sunny",
+        "weather": "53° Mostly sunny",
         "spread": "DEN -3",
         "total": 42.5,
         "mlAway": "-156",
-        "mlHome": "+132"
+        "mlHome": "+131"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          70.4,
-          29.4
+          70.9,
+          28.9
         ],
         "edges": [
           "Broncos offense (14th in scoring) vs Jets defense (20th in points allowed): even matchup.",
@@ -2196,7 +2196,7 @@
         }
       },
       "pick": "DEN",
-      "prob": 59,
+      "prob": 58,
       "source": "DraftKings",
       "kalshi": [
         60,
@@ -2219,17 +2219,17 @@
       "info": {
         "venue": "Lincoln Financial Field",
         "city": "Philadelphia",
-        "weather": "54° Partly sunny",
+        "weather": "55° Mostly sunny",
         "spread": "PHI -3",
         "total": 42.5,
         "mlAway": "+130",
         "mlHome": "-154"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          52.4,
-          47.2
+          52.2,
+          47.4
         ],
         "edges": [
           "Colts offense (26th in scoring) vs Eagles defense (23rd in points allowed): even matchup.",
@@ -2573,17 +2573,17 @@
       "info": {
         "venue": "Northwest Stadium",
         "city": "Landover",
-        "weather": "55° Partly sunny",
+        "weather": "54° Partly sunny",
         "spread": "HOU -3",
         "total": 44.5,
-        "mlAway": "-157",
+        "mlAway": "-158",
         "mlHome": "+133"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          63.2,
-          36.5
+          63.1,
+          36.6
         ],
         "edges": [
           "Texans offense (10th in scoring) vs Commanders defense (19th in points allowed): even matchup.",
@@ -2933,9 +2933,9 @@
         "mlHome": "-255"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          28.3,
+          28.2,
           71.5
         ],
         "edges": [
@@ -3298,11 +3298,11 @@
         "weather": "53° Mostly sunny",
         "spread": "BAL -2.5",
         "total": 43.5,
-        "mlAway": "+116",
-        "mlHome": "-137"
+        "mlAway": "+117",
+        "mlHome": "-139"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
           61.3,
           38.4
@@ -3641,10 +3641,10 @@
         "mlHome": "-172"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          62.1,
-          37.6
+          61.3,
+          38.4
         ],
         "edges": [
           "Chargers offense (31st in scoring) vs Raiders defense (29th in points allowed): even matchup.",
@@ -4009,10 +4009,10 @@
         "mlHome": "-267"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          35.2,
-          64.6
+          35,
+          64.7
         ],
         "edges": [
           "Rams offense (12th in scoring) vs 49ers defense (9th in points allowed): even matchup.",
@@ -4355,17 +4355,17 @@
       "info": {
         "venue": "Lumen Field",
         "city": "Seattle",
-        "weather": "45° Cloudy",
+        "weather": "47° Cloudy",
         "spread": "SEA -8.5",
         "total": 39.5,
         "mlAway": "+329",
         "mlHome": "-419"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          21.7,
-          78.1
+          22,
+          77.8
         ],
         "edges": [
           "Giants offense (13th in scoring) vs Seahawks defense (3rd in points allowed): edge to the defense.",
@@ -4731,17 +4731,17 @@
       "info": {
         "venue": "Lambeau Field",
         "city": "Green Bay",
-        "weather": "32° Intermittent clouds",
+        "weather": "30° Partly cloudy",
         "spread": "BUF -2.5",
         "total": 50.5,
-        "mlAway": "-145",
+        "mlAway": "-144",
         "mlHome": "+122"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
-          59.4,
-          40.3
+          59.8,
+          39.8
         ],
         "edges": [
           "Bills offense (3rd in scoring) vs Packers defense (16th in points allowed): edge to the offense.",
@@ -5100,14 +5100,14 @@
       "info": {
         "venue": "EverBank Stadium",
         "city": "Jacksonville",
-        "weather": "72° Cloudy",
+        "weather": "68° Cloudy",
         "spread": "JAX -6.5",
         "total": 38.5,
         "mlAway": "+249",
         "mlHome": "-306"
       },
       "report": {
-        "updated": "2026-12-11T06:48:06.057Z",
+        "updated": "2026-12-11T09:42:30.002Z",
         "fpi": [
           33.2,
           66.5
@@ -5569,8 +5569,8 @@
       "games": [
         "w14-den-nyj",
         "w14-no-car",
-        "w14-tb-bal",
-        "w14-ten-det"
+        "w14-ten-det",
+        "w14-atl-cle"
       ],
       "name": "Sunday medium bet",
       "tag": "Medium",
@@ -5597,16 +5597,6 @@
           "why": "Team leader in receiving: 76 REC, 1,004 YDS, 2 TD."
         },
         {
-          "game": "w14-tb-bal",
-          "team": "TB",
-          "player": "Emeka Egbuka",
-          "bet": "30+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-30",
-          "result": null,
-          "why": "Team leader in receiving: 45 REC, 427 YDS, 3 TD."
-        },
-        {
           "game": "w14-ten-det",
           "team": "TEN",
           "player": "Tony Pollard",
@@ -5615,6 +5605,16 @@
           "ticker": "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10",
           "result": null,
           "why": "Team leader in rushing: 220 CAR, 918 YDS, 6 TD."
+        },
+        {
+          "game": "w14-atl-cle",
+          "team": "ATL",
+          "player": "Drake London",
+          "bet": "40+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-ATLDLONDON5-40",
+          "result": null,
+          "why": "Team leader in receiving: 64 REC, 997 YDS, 2 TD."
         }
       ]
     },
@@ -5623,7 +5623,7 @@
       "key": "mix-payout",
       "games": [
         "w14-buf-gb",
-        "w14-nyg-sea"
+        "w14-den-nyj"
       ],
       "name": "Sunday high payout",
       "tag": "High payout",
@@ -5640,14 +5640,14 @@
           "why": "Team leader in rushing: 256 CAR, 1,230 YDS, 12 TD."
         },
         {
-          "game": "w14-nyg-sea",
-          "team": "SEA",
-          "player": "Jaxon Smith-Njigba",
-          "bet": "110+ receiving yards",
+          "game": "w14-den-nyj",
+          "team": "NYJ",
+          "player": "Braelon Allen",
+          "bet": "10+ receiving yards",
           "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC13NYGSEA-SEAJSMITHNJIGBA11-110",
+          "ticker": "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10",
           "result": null,
-          "why": "Team leader in receiving: 88 REC, 1,377 YDS, 11 TD."
+          "why": "Team leader in rushing: 157 CAR, 767 YDS, 3 TD."
         }
       ]
     },
@@ -5736,96 +5736,6 @@
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
-      "game": "w14-min-ne",
-      "player": "DeMario Douglas",
-      "bet": "10+ receiving yards",
-      "prob": 81,
-      "result": "hit",
-      "actual": 51,
-      "played": true
-    },
-    "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-2": {
-      "game": "w14-min-ne",
-      "player": "Rhamondre Stevenson",
-      "bet": "2+ receptions",
-      "prob": 82,
-      "result": "hit",
-      "actual": 4,
-      "played": true
-    },
-    "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-5": {
-      "game": "w14-min-ne",
-      "player": "Justin Jefferson",
-      "bet": "5+ receptions",
-      "prob": 83,
-      "result": "hit",
-      "actual": 7,
-      "played": true
-    },
-    "KXNFLRECYDS-26DEC13LARSF-SFGKITTLE85-25": {
-      "game": "w14-la-sf",
-      "player": "George Kittle",
-      "bet": "25+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13NOCAR-NOCOLAVE12-30": {
-      "game": "w14-no-car",
-      "player": "Chris Olave",
-      "bet": "30+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13NYGSEA-SEAJSMITHNJIGBA11-60": {
-      "game": "w14-nyg-sea",
-      "player": "Jaxon Smith-Njigba",
-      "bet": "60+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13ATLCLE-ATLDLONDON5-40": {
-      "game": "w14-atl-cle",
-      "player": "Drake London",
-      "bet": "40+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-50": {
-      "game": "w14-ind-phi",
-      "player": "DeVonta Smith",
-      "bet": "50+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13KCCIN-KCKWALKER9-10": {
-      "game": "w14-kc-cin",
-      "player": "Kenneth Walker III",
-      "bet": "10+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
-      "game": "w14-ten-det",
-      "player": "Tony Pollard",
-      "bet": "10+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10": {
-      "game": "w14-buf-gb",
-      "player": "James Cook III",
-      "bet": "10+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13HOUWAS-WASSDIGGS3-60": {
-      "game": "w14-hou-was",
-      "player": "Stefon Diggs",
-      "bet": "60+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
     "KXNFLRECYDS-26DEC13ATLCLE-ATLDLONDON5-30": {
       "game": "w14-atl-cle",
       "player": "Drake London",
@@ -5837,6 +5747,13 @@
       "game": "w14-ind-phi",
       "player": "Tyler Warren",
       "bet": "20+ receiving yards",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13NYGSEA-SEAJSMITHNJIGBA11-60": {
+      "game": "w14-nyg-sea",
+      "player": "Jaxon Smith-Njigba",
+      "bet": "60+ receiving yards",
       "prob": 80,
       "result": null
     },
@@ -5859,6 +5776,20 @@
       "player": "Emeka Egbuka",
       "bet": "30+ receiving yards",
       "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
+      "game": "w14-ten-det",
+      "player": "Tony Pollard",
+      "bet": "10+ receiving yards",
+      "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10": {
+      "game": "w14-buf-gb",
+      "player": "James Cook III",
+      "bet": "10+ receiving yards",
+      "prob": 40,
       "result": null
     },
     "KXNFLRECYDS-26DEC13NYGSEA-SEAJSMITHNJIGBA11-110": {
@@ -5887,6 +5818,47 @@
       "player": "Jaylen Warren",
       "bet": "40+ rushing yards",
       "prob": 77,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
+      "game": "w14-min-ne",
+      "player": "DeMario Douglas",
+      "bet": "10+ receiving yards",
+      "prob": 81,
+      "result": "hit",
+      "actual": 51,
+      "played": true
+    },
+    "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-2": {
+      "game": "w14-min-ne",
+      "player": "Rhamondre Stevenson",
+      "bet": "2+ receptions",
+      "prob": 82,
+      "result": "hit",
+      "actual": 4,
+      "played": true
+    },
+    "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-5": {
+      "game": "w14-min-ne",
+      "player": "Justin Jefferson",
+      "bet": "5+ receptions",
+      "prob": 83,
+      "result": "hit",
+      "actual": 7,
+      "played": true
+    },
+    "KXNFLRECYDS-26DEC13ATLCLE-ATLDLONDON5-40": {
+      "game": "w14-atl-cle",
+      "player": "Drake London",
+      "bet": "40+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10": {
+      "game": "w14-den-nyj",
+      "player": "Braelon Allen",
+      "bet": "10+ receiving yards",
+      "prob": 40,
       "result": null
     }
   }
