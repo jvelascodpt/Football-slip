@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Fri Dec 11, 10:45 PM PT",
-  "refreshed": "Fri Dec 11, 10:45 PM PT",
+  "updated": "Sat Dec 12, 2:06 AM PT",
+  "refreshed": "Sat Dec 12, 2:06 AM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -399,17 +399,17 @@
       "info": {
         "venue": "Paycor Stadium",
         "city": "Cincinnati",
-        "weather": "48° Rain",
+        "weather": "49° Rain",
         "spread": "KC -2.5",
         "total": 48.5,
         "mlAway": "-145",
         "mlHome": "+122"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
-          57,
-          42.6
+          57.2,
+          42.5
         ],
         "edges": [
           "Chiefs offense (9th in scoring) vs Bengals defense (12th in points allowed): even matchup.",
@@ -752,14 +752,14 @@
       "info": {
         "venue": "Huntington Bank Field",
         "city": "Cleveland",
-        "weather": "49° Cloudy",
+        "weather": "50° Cloudy",
         "spread": "CLE -3",
         "total": 35.5,
-        "mlAway": "+146",
+        "mlAway": "+145",
         "mlHome": "-172"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           39.6,
           60.1
@@ -1134,7 +1134,7 @@
         "mlHome": "-620"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           13.9,
           86
@@ -1480,14 +1480,14 @@
       "info": {
         "venue": "Hard Rock Stadium",
         "city": "Miami Gardens",
-        "weather": "82° Cloudy",
+        "weather": "80° Cloudy",
         "spread": "CHI -15.5",
         "total": 40.5,
-        "mlAway": "-1580",
+        "mlAway": "-1600",
         "mlHome": "+890"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           88.8,
           11.1
@@ -1856,14 +1856,14 @@
       "info": {
         "venue": "MetLife Stadium",
         "city": "East Rutherford",
-        "weather": "55° Sunny",
+        "weather": "55° Mostly sunny",
         "spread": "DEN -3",
         "total": 42.5,
         "mlAway": "-158",
         "mlHome": "+133"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           70.9,
           28.9
@@ -2217,14 +2217,14 @@
       "info": {
         "venue": "Lincoln Financial Field",
         "city": "Philadelphia",
-        "weather": "55° Mostly sunny",
+        "weather": "56° Mostly sunny",
         "spread": "PHI -3",
         "total": 42.5,
         "mlAway": "+128",
-        "mlHome": "-151"
+        "mlHome": "-152"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           52.2,
           47.4
@@ -2571,14 +2571,14 @@
       "info": {
         "venue": "Northwest Stadium",
         "city": "Landover",
-        "weather": "54° Partly sunny",
+        "weather": "55° Partly sunny",
         "spread": "HOU -3",
         "total": 45.5,
         "mlAway": "-160",
         "mlHome": "+135"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           63.1,
           36.6
@@ -2924,14 +2924,14 @@
       "info": {
         "venue": "Bank of America Stadium",
         "city": "Charlotte",
-        "weather": "55° Cloudy",
+        "weather": "56° Cloudy",
         "spread": "CAR -5.5",
         "total": 45.5,
         "mlAway": "+203",
         "mlHome": "-246"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           28.2,
           71.5
@@ -3285,14 +3285,14 @@
       "info": {
         "venue": "M&T Bank Stadium",
         "city": "Baltimore",
-        "weather": "53° Mostly sunny",
+        "weather": "54° Mostly sunny",
         "spread": "BAL -2.5",
         "total": 43.5,
         "mlAway": "+116",
         "mlHome": "-137"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           61.3,
           38.4
@@ -3627,11 +3627,11 @@
         "weather": "Indoors",
         "spread": "LV -3",
         "total": 43.5,
-        "mlAway": "+144",
-        "mlHome": "-170"
+        "mlAway": "+146",
+        "mlHome": "-173"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           61.3,
           38.4
@@ -3988,11 +3988,11 @@
         "weather": "57° Mostly sunny",
         "spread": "SF -5.5",
         "total": 46.5,
-        "mlAway": "+218",
+        "mlAway": "+219",
         "mlHome": "-266"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           35,
           64.7
@@ -4345,7 +4345,7 @@
         "mlHome": "-460"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           22,
           77.8
@@ -4699,14 +4699,14 @@
       "info": {
         "venue": "Lambeau Field",
         "city": "Green Bay",
-        "weather": "30° Partly cloudy",
+        "weather": "28° Partly cloudy",
         "spread": "BUF -2.5",
         "total": 50.5,
         "mlAway": "-144",
         "mlHome": "+122"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           59.8,
           39.8
@@ -5060,14 +5060,14 @@
       "info": {
         "venue": "EverBank Stadium",
         "city": "Jacksonville",
-        "weather": "68° Thunderstorms",
+        "weather": "68° Cloudy",
         "spread": "JAX -6.5",
         "total": 38.5,
         "mlAway": "+240",
         "mlHome": "-294"
       },
       "report": {
-        "updated": "2026-12-12T06:45:46.399Z",
+        "updated": "2026-12-12T10:06:03.179Z",
         "fpi": [
           33.2,
           66.5
@@ -5476,14 +5476,24 @@
       "auto": true,
       "key": "mix-safe",
       "games": [
+        "w14-buf-gb",
         "w14-ind-phi",
-        "w14-lac-lv",
-        "w14-nyg-sea"
+        "w14-lac-lv"
       ],
       "name": "Sunday safe bet",
       "tag": "Safe",
       "note": "Three Kalshi player props near 80% each, each from a different game.",
       "legs": [
+        {
+          "game": "w14-buf-gb",
+          "team": "BUF",
+          "player": "Khalil Shakir",
+          "bet": "20+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFKSHAKIR10-20",
+          "result": null,
+          "why": "Team leader in receiving: 46 REC, 662 YDS, 2 TD."
+        },
         {
           "game": "w14-ind-phi",
           "team": "PHI",
@@ -5503,16 +5513,6 @@
           "ticker": "KXNFLRECYDS-26DEC13LACLV-LACLMCCONKEY15-30",
           "result": null,
           "why": "Team leader in receiving: 30 REC, 473 YDS, 3 TD."
-        },
-        {
-          "game": "w14-nyg-sea",
-          "team": "SEA",
-          "player": "Jaxon Smith-Njigba",
-          "bet": "60+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC13NYGSEA-SEAJSMITHNJIGBA11-60",
-          "result": null,
-          "why": "Team leader in receiving: 88 REC, 1,377 YDS, 11 TD."
         }
       ]
     },
@@ -5575,7 +5575,7 @@
       "auto": true,
       "key": "mix-payout",
       "games": [
-        "w14-buf-gb",
+        "w14-den-nyj",
         "w14-no-car"
       ],
       "name": "Sunday high payout",
@@ -5583,14 +5583,14 @@
       "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
       "legs": [
         {
-          "game": "w14-buf-gb",
-          "team": "BUF",
-          "player": "James Cook III",
-          "bet": "10+ receiving yards",
+          "game": "w14-den-nyj",
+          "team": "NYJ",
+          "player": "Garrett Wilson",
+          "bet": "60+ receiving yards",
           "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10",
+          "ticker": "KXNFLRECYDS-26DEC13DENNYJ-NYJGWILSON5-60",
           "result": null,
-          "why": "Team leader in rushing: 256 CAR, 1,230 YDS, 12 TD."
+          "why": "Team leader in receiving: 57 REC, 766 YDS, 3 TD."
         },
         {
           "game": "w14-no-car",
@@ -5689,17 +5689,17 @@
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26DEC13ATLCLE-ATLDLONDON5-30": {
-      "game": "w14-atl-cle",
-      "player": "Drake London",
-      "bet": "30+ receiving yards",
+    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-40": {
+      "game": "w14-ind-phi",
+      "player": "DeVonta Smith",
+      "bet": "40+ receiving yards",
       "prob": 80,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13INDPHI-INDTWARREN84-20": {
-      "game": "w14-ind-phi",
-      "player": "Tyler Warren",
-      "bet": "20+ receiving yards",
+    "KXNFLRECYDS-26DEC13LACLV-LACLMCCONKEY15-30": {
+      "game": "w14-lac-lv",
+      "player": "Ladd McConkey",
+      "bet": "30+ receiving yards",
       "prob": 80,
       "result": null
     },
@@ -5717,24 +5717,24 @@
       "prob": 70,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13NOCAR-NOCOLAVE12-40": {
+    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-50": {
+      "game": "w14-ind-phi",
+      "player": "DeVonta Smith",
+      "bet": "50+ receiving yards",
+      "prob": 71,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-50": {
       "game": "w14-no-car",
-      "player": "Chris Olave",
-      "bet": "40+ receiving yards",
-      "prob": 70,
+      "player": "Tetairoa McMillan",
+      "bet": "50+ receiving yards",
+      "prob": 69,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
-      "game": "w14-ten-det",
-      "player": "Tony Pollard",
-      "bet": "10+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13ATLCLE-ATLDLONDON5-40": {
-      "game": "w14-atl-cle",
-      "player": "Drake London",
-      "bet": "40+ receiving yards",
+    "KXNFLRECYDS-26DEC13TBBAL-BALZFLOWERS4-60": {
+      "game": "w14-tb-bal",
+      "player": "Zay Flowers",
+      "bet": "60+ receiving yards",
       "prob": 69,
       "result": null
     },
@@ -5745,32 +5745,32 @@
       "prob": 40,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10": {
-      "game": "w14-den-nyj",
-      "player": "Braelon Allen",
-      "bet": "10+ receiving yards",
+    "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-80": {
+      "game": "w14-no-car",
+      "player": "Tetairoa McMillan",
+      "bet": "80+ receiving yards",
       "prob": 40,
       "result": null
     },
-    "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-15": {
+    "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20": {
       "game": "w14-pit-jac",
       "player": "DK Metcalf",
-      "bet": "15+ receiving yards",
-      "prob": 83,
+      "bet": "20+ receiving yards",
+      "prob": 78,
       "result": null
     },
-    "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1": {
+    "KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-175": {
       "game": "w14-pit-jac",
       "player": "Trevor Lawrence",
-      "bet": "1+ passing touchdowns",
-      "prob": 82,
+      "bet": "175+ passing yards",
+      "prob": 81,
       "result": null
     },
-    "KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-40": {
+    "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2": {
       "game": "w14-pit-jac",
       "player": "Jaylen Warren",
-      "bet": "40+ rushing yards",
-      "prob": 77,
+      "bet": "2+ receptions",
+      "prob": 75,
       "result": null
     },
     "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
@@ -5800,67 +5800,18 @@
       "actual": 7,
       "played": true
     },
-    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-40": {
-      "game": "w14-ind-phi",
-      "player": "DeVonta Smith",
-      "bet": "40+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13LACLV-LACLMCCONKEY15-30": {
-      "game": "w14-lac-lv",
-      "player": "Ladd McConkey",
-      "bet": "30+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-50": {
-      "game": "w14-ind-phi",
-      "player": "DeVonta Smith",
-      "bet": "50+ receiving yards",
-      "prob": 71,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-50": {
-      "game": "w14-no-car",
-      "player": "Tetairoa McMillan",
-      "bet": "50+ receiving yards",
-      "prob": 69,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13TBBAL-BALZFLOWERS4-60": {
-      "game": "w14-tb-bal",
-      "player": "Zay Flowers",
-      "bet": "60+ receiving yards",
-      "prob": 69,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-80": {
-      "game": "w14-no-car",
-      "player": "Tetairoa McMillan",
-      "bet": "80+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20": {
-      "game": "w14-pit-jac",
-      "player": "DK Metcalf",
+    "KXNFLRECYDS-26DEC13BUFGB-BUFKSHAKIR10-20": {
+      "game": "w14-buf-gb",
+      "player": "Khalil Shakir",
       "bet": "20+ receiving yards",
-      "prob": 78,
+      "prob": 80,
       "result": null
     },
-    "KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-175": {
-      "game": "w14-pit-jac",
-      "player": "Trevor Lawrence",
-      "bet": "175+ passing yards",
-      "prob": 81,
-      "result": null
-    },
-    "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2": {
-      "game": "w14-pit-jac",
-      "player": "Jaylen Warren",
-      "bet": "2+ receptions",
-      "prob": 75,
+    "KXNFLRECYDS-26DEC13DENNYJ-NYJGWILSON5-60": {
+      "game": "w14-den-nyj",
+      "player": "Garrett Wilson",
+      "bet": "60+ receiving yards",
+      "prob": 40,
       "result": null
     }
   }
