@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Sat Dec 12, 9:22 PM PT",
-  "refreshed": "Sat Dec 12, 9:22 PM PT",
+  "updated": "Sat Dec 12, 11:57 PM PT",
+  "refreshed": "Sat Dec 12, 11:57 PM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -406,7 +406,7 @@
         "mlHome": "+121"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           57.2,
           42.5
@@ -730,7 +730,7 @@
       },
       "pick": "KC",
       "prob": 57,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         57,
         44
@@ -752,14 +752,14 @@
       "info": {
         "venue": "Huntington Bank Field",
         "city": "Cleveland",
-        "weather": "48° Cloudy",
+        "weather": "51° Cloudy",
         "spread": "CLE -3",
         "total": 36.5,
-        "mlAway": "+144",
+        "mlAway": "+143",
         "mlHome": "-170"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           39.6,
           60.1
@@ -1104,8 +1104,8 @@
         }
       },
       "pick": "CLE",
-      "prob": 61,
-      "source": "DraftKings",
+      "prob": 60,
+      "source": "Draft Kings",
       "kalshi": [
         39,
         62
@@ -1130,11 +1130,11 @@
         "weather": "Indoors",
         "spread": "DET -9.5",
         "total": 53.5,
-        "mlAway": "+434",
-        "mlHome": "-580"
+        "mlAway": "+432",
+        "mlHome": "-576"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           13.9,
           86
@@ -1458,7 +1458,7 @@
       },
       "pick": "DET",
       "prob": 82,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         19,
         82
@@ -1483,14 +1483,14 @@
         "weather": "81° Cloudy",
         "spread": "CHI -16.5",
         "total": 39.5,
-        "mlAway": "-1780",
+        "mlAway": "-1760",
         "mlHome": "+950"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
-          88.8,
-          11.1
+          93.9,
+          6
         ],
         "edges": [
           "Bears offense (6th in scoring) vs Dolphins defense (23rd in points allowed): edge to the offense.",
@@ -1834,7 +1834,7 @@
       },
       "pick": "CHI",
       "prob": 91,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         93,
         8
@@ -1858,12 +1858,12 @@
         "city": "East Rutherford",
         "weather": "55° Mostly sunny",
         "spread": "DEN -3",
-        "total": 42.5,
-        "mlAway": "-156",
-        "mlHome": "+132"
+        "total": 43.5,
+        "mlAway": "-161",
+        "mlHome": "+136"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           70.9,
           28.9
@@ -2195,12 +2195,12 @@
       },
       "pick": "DEN",
       "prob": 59,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
-        60,
+        61,
         41
       ],
-      "note": "Broncos 9-3, Jets 4-8. Last week: Broncos beat the Dolphins 41-10. Kalshi has the Broncos at 60%."
+      "note": "Broncos 9-3, Jets 4-8. Last week: Broncos beat the Dolphins 41-10. Kalshi has the Broncos at 61%."
     },
     {
       "id": "w14-ind-phi",
@@ -2218,13 +2218,13 @@
         "venue": "Lincoln Financial Field",
         "city": "Philadelphia",
         "weather": "54° Mostly sunny",
-        "spread": "PHI -3",
+        "spread": "PHI -2.5",
         "total": 42.5,
-        "mlAway": "+127",
+        "mlAway": "+126",
         "mlHome": "-150"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           52.2,
           47.4
@@ -2549,7 +2549,7 @@
       },
       "pick": "PHI",
       "prob": 58,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         41,
         60
@@ -2578,10 +2578,10 @@
         "mlHome": "+131"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
-          63.1,
-          36.6
+          64.3,
+          35.5
         ],
         "edges": [
           "Texans offense (10th in scoring) vs Commanders defense (19th in points allowed): even matchup.",
@@ -2902,7 +2902,7 @@
       },
       "pick": "HOU",
       "prob": 58,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         61,
         40
@@ -2931,7 +2931,7 @@
         "mlHome": "-257"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           28.2,
           71.5
@@ -3256,7 +3256,7 @@
       },
       "pick": "CAR",
       "prob": 69,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         30,
         71
@@ -3285,10 +3285,10 @@
         "mlHome": "-132"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
-          61.3,
-          38.4
+          68.2,
+          31.5
         ],
         "edges": [
           "Buccaneers offense (20th in scoring) vs Ravens defense (26th in points allowed): even matchup.",
@@ -3603,7 +3603,7 @@
       },
       "pick": "BAL",
       "prob": 55,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         45,
         56
@@ -3628,11 +3628,11 @@
         "weather": "Indoors",
         "spread": "LV -3",
         "total": 43.5,
-        "mlAway": "+149",
-        "mlHome": "-178"
+        "mlAway": "+144",
+        "mlHome": "-171"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           61.3,
           38.4
@@ -3964,7 +3964,7 @@
       },
       "pick": "LV",
       "prob": 61,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         40,
         61
@@ -3989,11 +3989,11 @@
         "weather": "57° Mostly sunny",
         "spread": "SF -5.5",
         "total": 46.5,
-        "mlAway": "+206",
-        "mlHome": "-250"
+        "mlAway": "+200",
+        "mlHome": "-242"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           35,
           64.7
@@ -4316,8 +4316,8 @@
         }
       },
       "pick": "SF",
-      "prob": 69,
-      "source": "DraftKings",
+      "prob": 68,
+      "source": "Draft Kings",
       "kalshi": [
         31,
         70
@@ -4346,7 +4346,7 @@
         "mlHome": "-466"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           22,
           77.8
@@ -4678,7 +4678,7 @@
       },
       "pick": "SEA",
       "prob": 79,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         21,
         80
@@ -4707,7 +4707,7 @@
         "mlHome": "+122"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           59.8,
           39.8
@@ -5039,7 +5039,7 @@
       },
       "pick": "BUF",
       "prob": 57,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         57,
         44
@@ -5068,7 +5068,7 @@
         "mlHome": "-302"
       },
       "report": {
-        "updated": "2026-12-13T05:22:46.484Z",
+        "updated": "2026-12-13T07:57:47.239Z",
         "fpi": [
           33.2,
           66.5
@@ -5400,7 +5400,7 @@
       },
       "pick": "JAC",
       "prob": 72,
-      "source": "DraftKings",
+      "source": "Draft Kings",
       "kalshi": [
         28,
         73
@@ -5460,15 +5460,15 @@
       "tag": "Long shot",
       "legs": [
         [
-          "w14-tb-bal",
-          "TB"
-        ],
-        [
           "w14-atl-cle",
           "ATL"
+        ],
+        [
+          "w14-tb-bal",
+          "TB"
         ]
       ],
-      "note": "The two likeliest underdogs: Buccaneers 45%, Falcons 39%. Small stake only."
+      "note": "The two likeliest underdogs: Falcons 40%, Buccaneers 45%. Small stake only."
     }
   ],
   "tickets": [],
@@ -5477,14 +5477,24 @@
       "auto": true,
       "key": "mix-safe",
       "games": [
+        "w14-chi-mia",
         "w14-den-nyj",
-        "w14-tb-bal",
-        "w14-buf-gb"
+        "w14-atl-cle"
       ],
       "name": "Sunday safe bet",
       "tag": "Safe",
       "note": "Three Kalshi player props near 80% each, each from a different game.",
       "legs": [
+        {
+          "game": "w14-chi-mia",
+          "team": "CHI",
+          "player": "Rome Odunze",
+          "bet": "25+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25",
+          "result": null,
+          "why": "Team leader in receiving: 47 REC, 789 YDS, 5 TD."
+        },
         {
           "game": "w14-den-nyj",
           "team": "DEN",
@@ -5496,24 +5506,14 @@
           "why": "Team leader in receiving: 43 REC, 495 YDS, 2 TD."
         },
         {
-          "game": "w14-tb-bal",
-          "team": "TB",
-          "player": "Emeka Egbuka",
-          "bet": "20+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-20",
-          "result": null,
-          "why": "Team leader in receiving: 45 REC, 427 YDS, 3 TD."
-        },
-        {
-          "game": "w14-buf-gb",
-          "team": "BUF",
-          "player": "Khalil Shakir",
+          "game": "w14-atl-cle",
+          "team": "CLE",
+          "player": "Harold Fannin Jr.",
           "bet": "20+ receiving yards",
           "prob": 79,
-          "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFKSHAKIR10-20",
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-20",
           "result": null,
-          "why": "Team leader in receiving: 46 REC, 662 YDS, 2 TD."
+          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD."
         }
       ]
     },
@@ -5523,8 +5523,8 @@
       "games": [
         "w14-buf-gb",
         "w14-chi-mia",
-        "w14-ind-phi",
-        "w14-tb-bal"
+        "w14-ten-det",
+        "w14-atl-cle"
       ],
       "name": "Sunday medium bet",
       "tag": "Medium",
@@ -5545,30 +5545,30 @@
           "team": "MIA",
           "player": "Caleb Douglas",
           "bet": "30+ receiving yards",
-          "prob": 71,
+          "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30",
           "result": null,
           "why": "Team leader in receiving: 31 REC, 516 YDS, 2 TD."
         },
         {
-          "game": "w14-ind-phi",
-          "team": "PHI",
-          "player": "DeVonta Smith",
-          "bet": "50+ receiving yards",
-          "prob": 69,
-          "ticker": "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-50",
+          "game": "w14-ten-det",
+          "team": "TEN",
+          "player": "Tony Pollard",
+          "bet": "10+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10",
           "result": null,
-          "why": "Team leader in receiving: 46 REC, 611 YDS, 5 TD."
+          "why": "Team leader in rushing: 220 CAR, 918 YDS, 6 TD."
         },
         {
-          "game": "w14-tb-bal",
-          "team": "TB",
-          "player": "Emeka Egbuka",
-          "bet": "30+ receiving yards",
-          "prob": 69,
-          "ticker": "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-30",
+          "game": "w14-atl-cle",
+          "team": "CLE",
+          "player": "Harold Fannin Jr.",
+          "bet": "25+ receiving yards",
+          "prob": 71,
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-25",
           "result": null,
-          "why": "Team leader in receiving: 45 REC, 427 YDS, 3 TD."
+          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD."
         }
       ]
     },
@@ -5576,32 +5576,32 @@
       "auto": true,
       "key": "mix-payout",
       "games": [
-        "w14-den-nyj",
-        "w14-hou-was"
+        "w14-atl-cle",
+        "w14-buf-gb"
       ],
       "name": "Sunday high payout",
       "tag": "High payout",
       "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
       "legs": [
         {
-          "game": "w14-den-nyj",
-          "team": "NYJ",
-          "player": "Braelon Allen",
-          "bet": "10+ receiving yards",
+          "game": "w14-atl-cle",
+          "team": "CLE",
+          "player": "Harold Fannin Jr.",
+          "bet": "50+ receiving yards",
           "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10",
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-50",
           "result": null,
-          "why": "Team leader in rushing: 157 CAR, 767 YDS, 3 TD."
+          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD."
         },
         {
-          "game": "w14-hou-was",
-          "team": "HOU",
-          "player": "Woody Marks",
-          "bet": "20+ receiving yards",
+          "game": "w14-buf-gb",
+          "team": "BUF",
+          "player": "James Cook III",
+          "bet": "10+ receiving yards",
           "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC13HOUWAS-HOUWMARKS4-20",
+          "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10",
           "result": null,
-          "why": "Team leader in rushing: 124 CAR, 449 YDS, 2 TD."
+          "why": "Team leader in rushing: 256 CAR, 1,230 YDS, 12 TD."
         }
       ]
     },
@@ -5638,7 +5638,7 @@
           "team": "PIT",
           "player": "Jaylen Warren",
           "bet": "2+ receptions",
-          "prob": 75,
+          "prob": 74,
           "ticker": "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2",
           "result": null,
           "why": "Team leader in rushing: 173 CAR, 856 YDS, 2 TD."
@@ -5690,66 +5690,66 @@
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26DEC13BUFGB-BUFKSHAKIR10-20": {
-      "game": "w14-buf-gb",
-      "player": "Khalil Shakir",
+    "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-15": {
+      "game": "w14-den-nyj",
+      "player": "Jaylen Waddle",
+      "bet": "15+ receiving yards",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-20": {
+      "game": "w14-tb-bal",
+      "player": "Emeka Egbuka",
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-40": {
-      "game": "w14-ind-phi",
-      "player": "DeVonta Smith",
-      "bet": "40+ receiving yards",
-      "prob": 80,
+    "KXNFLRECYDS-26DEC13BUFGB-BUFKSHAKIR10-20": {
+      "game": "w14-buf-gb",
+      "player": "Khalil Shakir",
+      "bet": "20+ receiving yards",
+      "prob": 79,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13LACLV-LACLMCCONKEY15-30": {
-      "game": "w14-lac-lv",
-      "player": "Ladd McConkey",
-      "bet": "30+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-25": {
-      "game": "w14-den-nyj",
-      "player": "Jaylen Waddle",
-      "bet": "25+ receiving yards",
+    "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50": {
+      "game": "w14-buf-gb",
+      "player": "Christian Watson",
+      "bet": "50+ receiving yards",
       "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30": {
+      "game": "w14-chi-mia",
+      "player": "Caleb Douglas",
+      "bet": "30+ receiving yards",
+      "prob": 71,
       "result": null
     },
     "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-50": {
       "game": "w14-ind-phi",
       "player": "DeVonta Smith",
       "bet": "50+ receiving yards",
-      "prob": 71,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-50": {
-      "game": "w14-no-car",
-      "player": "Tetairoa McMillan",
-      "bet": "50+ receiving yards",
       "prob": 69,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13TBBAL-BALZFLOWERS4-60": {
+    "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-30": {
       "game": "w14-tb-bal",
-      "player": "Zay Flowers",
-      "bet": "60+ receiving yards",
+      "player": "Emeka Egbuka",
+      "bet": "30+ receiving yards",
       "prob": 69,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13DENNYJ-NYJGWILSON5-60": {
+    "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10": {
       "game": "w14-den-nyj",
-      "player": "Garrett Wilson",
-      "bet": "60+ receiving yards",
+      "player": "Braelon Allen",
+      "bet": "10+ receiving yards",
       "prob": 40,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-80": {
-      "game": "w14-no-car",
-      "player": "Tetairoa McMillan",
-      "bet": "80+ receiving yards",
+    "KXNFLRECYDS-26DEC13HOUWAS-HOUWMARKS4-20": {
+      "game": "w14-hou-was",
+      "player": "Woody Marks",
+      "bet": "20+ receiving yards",
       "prob": 40,
       "result": null
     },
@@ -5757,14 +5757,14 @@
       "game": "w14-pit-jac",
       "player": "DK Metcalf",
       "bet": "20+ receiving yards",
-      "prob": 78,
+      "prob": 77,
       "result": null
     },
-    "KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-175": {
+    "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1": {
       "game": "w14-pit-jac",
       "player": "Trevor Lawrence",
-      "bet": "175+ passing yards",
-      "prob": 81,
+      "bet": "1+ passing touchdowns",
+      "prob": 80,
       "result": null
     },
     "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2": {
@@ -5801,60 +5801,46 @@
       "actual": 7,
       "played": true
     },
-    "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-15": {
-      "game": "w14-den-nyj",
-      "player": "Jaylen Waddle",
-      "bet": "15+ receiving yards",
+    "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25": {
+      "game": "w14-chi-mia",
+      "player": "Rome Odunze",
+      "bet": "25+ receiving yards",
       "prob": 80,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-20": {
-      "game": "w14-tb-bal",
-      "player": "Emeka Egbuka",
+    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-20": {
+      "game": "w14-atl-cle",
+      "player": "Harold Fannin Jr.",
       "bet": "20+ receiving yards",
-      "prob": 80,
+      "prob": 79,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50": {
-      "game": "w14-buf-gb",
-      "player": "Christian Watson",
-      "bet": "50+ receiving yards",
+    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
+      "game": "w14-ten-det",
+      "player": "Tony Pollard",
+      "bet": "10+ receiving yards",
       "prob": 70,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30": {
-      "game": "w14-chi-mia",
-      "player": "Caleb Douglas",
-      "bet": "30+ receiving yards",
+    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-25": {
+      "game": "w14-atl-cle",
+      "player": "Harold Fannin Jr.",
+      "bet": "25+ receiving yards",
       "prob": 71,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-30": {
-      "game": "w14-tb-bal",
-      "player": "Emeka Egbuka",
-      "bet": "30+ receiving yards",
-      "prob": 69,
+    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-50": {
+      "game": "w14-atl-cle",
+      "player": "Harold Fannin Jr.",
+      "bet": "50+ receiving yards",
+      "prob": 40,
       "result": null
     },
-    "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10": {
-      "game": "w14-den-nyj",
-      "player": "Braelon Allen",
+    "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10": {
+      "game": "w14-buf-gb",
+      "player": "James Cook III",
       "bet": "10+ receiving yards",
       "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13HOUWAS-HOUWMARKS4-20": {
-      "game": "w14-hou-was",
-      "player": "Woody Marks",
-      "bet": "20+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
-    "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1": {
-      "game": "w14-pit-jac",
-      "player": "Trevor Lawrence",
-      "bet": "1+ passing touchdowns",
-      "prob": 80,
       "result": null
     }
   }
