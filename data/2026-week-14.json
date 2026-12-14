@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Sat Dec 12, 11:57 PM PT",
-  "refreshed": "Sat Dec 12, 11:57 PM PT",
+  "updated": "Sun Dec 13, 8:36 PM PT",
+  "refreshed": "Sun Dec 13, 8:36 PM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -389,9 +389,6 @@
       "espnId": "401873119",
       "away": "KC",
       "home": "CIN",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "9-3",
         "8-4"
@@ -735,16 +732,20 @@
         57,
         44
       ],
-      "note": "Chiefs 9-3, Bengals 8-4. Last week: Chiefs beat the Rams 17-10; Bengals lost to the Browns 27-10. Kalshi has the Chiefs at 57%."
+      "note": "Chiefs 9-3, Bengals 8-4. Last week: Chiefs beat the Rams 17-10; Bengals lost to the Browns 27-10. Kalshi has the Chiefs at 57%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        20,
+        30
+      ]
     },
     {
       "id": "w14-atl-cle",
       "espnId": "401873110",
       "away": "ATL",
       "home": "CLE",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "3-9",
         "7-5"
@@ -1110,16 +1111,20 @@
         39,
         62
       ],
-      "note": "Falcons 3-9, Browns 7-5. Last week: Falcons lost to the Lions 20-12; Browns beat the Bengals 27-10. Kalshi has the Browns at 62%."
+      "note": "Falcons 3-9, Browns 7-5. Last week: Falcons lost to the Lions 20-12; Browns beat the Bengals 27-10. Kalshi has the Browns at 62%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        13,
+        27
+      ]
     },
     {
       "id": "w14-ten-det",
       "espnId": "401873117",
       "away": "TEN",
       "home": "DET",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "2-10",
         "9-3"
@@ -1463,16 +1468,20 @@
         19,
         82
       ],
-      "note": "Titans 2-10, Lions 9-3. Last week: Titans beat the Commanders 27-20; Lions beat the Falcons 20-12. Kalshi has the Lions at 82%."
+      "note": "Titans 2-10, Lions 9-3. Last week: Titans beat the Commanders 27-20; Lions beat the Falcons 20-12. Kalshi has the Lions at 82%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        24,
+        31
+      ]
     },
     {
       "id": "w14-chi-mia",
       "espnId": "401873111",
       "away": "CHI",
       "home": "MIA",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "10-2",
         "1-11"
@@ -1839,16 +1848,20 @@
         93,
         8
       ],
-      "note": "Bears 10-2, Dolphins 1-11. Last week: Bears beat the Jaguars 27-9; Dolphins lost to the Broncos 41-10. Kalshi has the Bears at 93%."
+      "note": "Bears 10-2, Dolphins 1-11. Last week: Bears beat the Jaguars 27-9; Dolphins lost to the Broncos 41-10. Kalshi has the Bears at 93%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        29,
+        23
+      ]
     },
     {
       "id": "w14-den-nyj",
       "espnId": "401873112",
       "away": "DEN",
       "home": "NYJ",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "9-3",
         "4-8"
@@ -2200,16 +2213,20 @@
         61,
         41
       ],
-      "note": "Broncos 9-3, Jets 4-8. Last week: Broncos beat the Dolphins 41-10. Kalshi has the Broncos at 61%."
+      "note": "Broncos 9-3, Jets 4-8. Last week: Broncos beat the Dolphins 41-10. Kalshi has the Broncos at 61%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        24,
+        22
+      ]
     },
     {
       "id": "w14-ind-phi",
       "espnId": "401873114",
       "away": "IND",
       "home": "PHI",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "3-9",
         "4-8"
@@ -2554,16 +2571,20 @@
         41,
         60
       ],
-      "note": "Colts 3-9, Eagles 4-8. Last week: Eagles lost to the Cardinals 39-38. Kalshi has the Eagles at 60%."
+      "note": "Colts 3-9, Eagles 4-8. Last week: Eagles lost to the Cardinals 39-38. Kalshi has the Eagles at 60%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        27,
+        0
+      ]
     },
     {
       "id": "w14-hou-was",
       "espnId": "401873113",
       "away": "HOU",
       "home": "WAS",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "5-7",
         "5-6-1"
@@ -2907,16 +2928,20 @@
         61,
         40
       ],
-      "note": "Texans 5-7, Commanders 5-6-1. Last week: Texans lost to the Steelers 13-10; Commanders lost to the Titans 27-20. Kalshi has the Texans at 61%."
+      "note": "Texans 5-7, Commanders 5-6-1. Last week: Texans lost to the Steelers 13-10; Commanders lost to the Titans 27-20. Kalshi has the Texans at 61%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        19,
+        22
+      ]
     },
     {
       "id": "w14-no-car",
       "espnId": "401873115",
       "away": "NO",
       "home": "CAR",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "3-9",
         "6-6"
@@ -3261,16 +3286,20 @@
         30,
         71
       ],
-      "note": "Saints 3-9, Panthers 6-6. Last week: Saints lost to the Packers 33-20; Panthers lost to the Vikings 30-17. Kalshi has the Panthers at 71%."
+      "note": "Saints 3-9, Panthers 6-6. Last week: Saints lost to the Packers 33-20; Panthers lost to the Vikings 30-17. Kalshi has the Panthers at 71%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        35,
+        52
+      ]
     },
     {
       "id": "w14-tb-bal",
       "espnId": "401873116",
       "away": "TB",
       "home": "BAL",
-      "start": "2026-12-13T18:00:00.000Z",
-      "kick": "Sun 10:00 AM",
-      "status": "upcoming",
       "record": [
         "4-8",
         "4-8"
@@ -3608,16 +3637,20 @@
         45,
         56
       ],
-      "note": "Buccaneers 4-8, Ravens 4-8. Last week: Buccaneers beat the Chargers 20-12. Kalshi has the Ravens at 56%."
+      "note": "Buccaneers 4-8, Ravens 4-8. Last week: Buccaneers beat the Chargers 20-12. Kalshi has the Ravens at 56%.",
+      "start": "2026-12-13T18:00:00.000Z",
+      "kick": "Sun 10:00 AM",
+      "status": "final",
+      "score": [
+        33,
+        32
+      ]
     },
     {
       "id": "w14-lac-lv",
       "espnId": "401873118",
       "away": "LAC",
       "home": "LV",
-      "start": "2026-12-13T21:05:00.000Z",
-      "kick": "Sun 1:05 PM",
-      "status": "upcoming",
       "record": [
         "1-11",
         "5-7"
@@ -3969,16 +4002,20 @@
         40,
         61
       ],
-      "note": "Chargers 1-11, Raiders 5-7. Last week: Chargers lost to the Buccaneers 20-12. Kalshi has the Raiders at 61%."
+      "note": "Chargers 1-11, Raiders 5-7. Last week: Chargers lost to the Buccaneers 20-12. Kalshi has the Raiders at 61%.",
+      "start": "2026-12-13T21:05:00.000Z",
+      "kick": "Sun 1:05 PM",
+      "status": "final",
+      "score": [
+        41,
+        18
+      ]
     },
     {
       "id": "w14-la-sf",
       "espnId": "401873120",
       "away": "LA",
       "home": "SF",
-      "start": "2026-12-13T21:25:00.000Z",
-      "kick": "Sun 1:25 PM",
-      "status": "upcoming",
       "record": [
         "7-5",
         "11-1"
@@ -4322,16 +4359,20 @@
         31,
         70
       ],
-      "note": "Rams 7-5, 49ers 11-1. Last week: Rams lost to the Chiefs 17-10; 49ers beat the Giants 33-23. Kalshi has the 49ers at 70%."
+      "note": "Rams 7-5, 49ers 11-1. Last week: Rams lost to the Chiefs 17-10; 49ers beat the Giants 33-23. Kalshi has the 49ers at 70%.",
+      "start": "2026-12-13T21:25:00.000Z",
+      "kick": "Sun 1:25 PM",
+      "status": "final",
+      "score": [
+        12,
+        27
+      ]
     },
     {
       "id": "w14-nyg-sea",
       "espnId": "401873121",
       "away": "NYG",
       "home": "SEA",
-      "start": "2026-12-13T21:25:00.000Z",
-      "kick": "Sun 1:25 PM",
-      "status": "upcoming",
       "record": [
         "7-4-1",
         "7-5"
@@ -4683,16 +4724,20 @@
         21,
         80
       ],
-      "note": "Giants 7-4-1, Seahawks 7-5. Last week: Giants lost to the 49ers 33-23; Seahawks beat the Cowboys 36-10. Kalshi has the Seahawks at 80%."
+      "note": "Giants 7-4-1, Seahawks 7-5. Last week: Giants lost to the 49ers 33-23; Seahawks beat the Cowboys 36-10. Kalshi has the Seahawks at 80%.",
+      "start": "2026-12-13T21:25:00.000Z",
+      "kick": "Sun 1:25 PM",
+      "status": "final",
+      "score": [
+        10,
+        38
+      ]
     },
     {
       "id": "w14-buf-gb",
       "espnId": "401873122",
       "away": "BUF",
       "home": "GB",
-      "start": "2026-12-14T01:20:00.000Z",
-      "kick": "Sun 5:20 PM",
-      "status": "upcoming",
       "record": [
         "10-2",
         "7-5"
@@ -5044,7 +5089,15 @@
         57,
         44
       ],
-      "note": "Bills 10-2, Packers 7-5. Last week: Bills lost to the Patriots 26-24; Packers beat the Saints 33-20. Kalshi has the Bills at 57%."
+      "note": "Bills 10-2, Packers 7-5. Last week: Bills lost to the Patriots 26-24; Packers beat the Saints 33-20. Kalshi has the Bills at 57%.",
+      "start": "2026-12-14T01:20:00.000Z",
+      "kick": "Sun 5:20 PM",
+      "status": "live",
+      "score": [
+        34,
+        37
+      ],
+      "live": "4th qtr 0:24"
     },
     {
       "id": "w14-pit-jac",
@@ -5064,11 +5117,11 @@
         "weather": "68° Cloudy",
         "spread": "JAX -6.5",
         "total": 37.5,
-        "mlAway": "+246",
-        "mlHome": "-302"
+        "mlAway": "+237",
+        "mlHome": "-290"
       },
       "report": {
-        "updated": "2026-12-13T07:57:47.239Z",
+        "updated": "2026-12-14T04:36:05.857Z",
         "fpi": [
           33.2,
           66.5
@@ -5211,18 +5264,25 @@
             ],
             "news": [
               {
+                "h": "Why hiring Mike Tomlin could be complicated",
+                "d": "Why hiring Mike Tomlin could be complicated",
+                "url": "https://www.espn.com/video/clip/_/id/50770063/why-hiring-mike-tomlin-complicated",
+                "video": true,
+                "at": "2026-12-13T16:21:36Z"
+              },
+              {
+                "h": "Sources: Mike Tomlin's contract a deterrent as he, Belichick could draw interest",
+                "d": "Mike Tomlin has expressed no interest in returning to coaching, but should an NFL team want to pursue him this offseason, it may have to wait out the expiration of his Steelers contract, sources told ESPN.",
+                "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
+                "video": false,
+                "at": "2026-12-13T18:50:49Z"
+              },
+              {
                 "h": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
                 "d": "— The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the ",
                 "url": "http://www.espn.com/nfl/preview?gameId=401873123",
                 "video": false,
                 "at": "2026-12-11T00:22:34Z"
-              },
-              {
-                "h": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
-                "d": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
-                "url": "https://www.espn.com/video/clip/_/id/50724368/does-cam-heyward-think-mike-tomlin-take-cowboys-job",
-                "video": true,
-                "at": "2026-12-08T21:28:07Z"
               }
             ]
           },
@@ -5399,8 +5459,8 @@
         }
       },
       "pick": "JAC",
-      "prob": 72,
-      "source": "Draft Kings",
+      "prob": 71,
+      "source": "DraftKings",
       "kalshi": [
         28,
         73
@@ -5475,138 +5535,6 @@
   "props": [
     {
       "auto": true,
-      "key": "mix-safe",
-      "games": [
-        "w14-chi-mia",
-        "w14-den-nyj",
-        "w14-atl-cle"
-      ],
-      "name": "Sunday safe bet",
-      "tag": "Safe",
-      "note": "Three Kalshi player props near 80% each, each from a different game.",
-      "legs": [
-        {
-          "game": "w14-chi-mia",
-          "team": "CHI",
-          "player": "Rome Odunze",
-          "bet": "25+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25",
-          "result": null,
-          "why": "Team leader in receiving: 47 REC, 789 YDS, 5 TD."
-        },
-        {
-          "game": "w14-den-nyj",
-          "team": "DEN",
-          "player": "Jaylen Waddle",
-          "bet": "15+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-15",
-          "result": null,
-          "why": "Team leader in receiving: 43 REC, 495 YDS, 2 TD."
-        },
-        {
-          "game": "w14-atl-cle",
-          "team": "CLE",
-          "player": "Harold Fannin Jr.",
-          "bet": "20+ receiving yards",
-          "prob": 79,
-          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-20",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD."
-        }
-      ]
-    },
-    {
-      "auto": true,
-      "key": "mix-medium",
-      "games": [
-        "w14-buf-gb",
-        "w14-chi-mia",
-        "w14-ten-det",
-        "w14-atl-cle"
-      ],
-      "name": "Sunday medium bet",
-      "tag": "Medium",
-      "note": "Four Kalshi player props near 70% each, each from a different game.",
-      "legs": [
-        {
-          "game": "w14-buf-gb",
-          "team": "GB",
-          "player": "Christian Watson",
-          "bet": "50+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50",
-          "result": null,
-          "why": "Team leader in receiving: 60 REC, 1,084 YDS, 9 TD."
-        },
-        {
-          "game": "w14-chi-mia",
-          "team": "MIA",
-          "player": "Caleb Douglas",
-          "bet": "30+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30",
-          "result": null,
-          "why": "Team leader in receiving: 31 REC, 516 YDS, 2 TD."
-        },
-        {
-          "game": "w14-ten-det",
-          "team": "TEN",
-          "player": "Tony Pollard",
-          "bet": "10+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10",
-          "result": null,
-          "why": "Team leader in rushing: 220 CAR, 918 YDS, 6 TD."
-        },
-        {
-          "game": "w14-atl-cle",
-          "team": "CLE",
-          "player": "Harold Fannin Jr.",
-          "bet": "25+ receiving yards",
-          "prob": 71,
-          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-25",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD."
-        }
-      ]
-    },
-    {
-      "auto": true,
-      "key": "mix-payout",
-      "games": [
-        "w14-atl-cle",
-        "w14-buf-gb"
-      ],
-      "name": "Sunday high payout",
-      "tag": "High payout",
-      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
-      "legs": [
-        {
-          "game": "w14-atl-cle",
-          "team": "CLE",
-          "player": "Harold Fannin Jr.",
-          "bet": "50+ receiving yards",
-          "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-50",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD."
-        },
-        {
-          "game": "w14-buf-gb",
-          "team": "BUF",
-          "player": "James Cook III",
-          "bet": "10+ receiving yards",
-          "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10",
-          "result": null,
-          "why": "Team leader in rushing: 256 CAR, 1,230 YDS, 12 TD."
-        }
-      ]
-    },
-    {
-      "auto": true,
       "key": "w14-pit-jac",
       "game": "w14-pit-jac",
       "name": "Steelers at Jaguars",
@@ -5618,7 +5546,7 @@
           "team": "PIT",
           "player": "DK Metcalf",
           "bet": "20+ receiving yards",
-          "prob": 77,
+          "prob": 78,
           "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20",
           "result": null,
           "why": "Team leader in receiving: 43 REC, 529 YDS, 3 TD."
@@ -5638,7 +5566,7 @@
           "team": "PIT",
           "player": "Jaylen Warren",
           "bet": "2+ receptions",
-          "prob": 74,
+          "prob": 75,
           "ticker": "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2",
           "result": null,
           "why": "Team leader in rushing: 173 CAR, 856 YDS, 2 TD."
@@ -5687,71 +5615,230 @@
           "actual": 7
         }
       ]
+    },
+    {
+      "auto": true,
+      "key": "mix-safe",
+      "games": [
+        "w14-chi-mia",
+        "w14-den-nyj",
+        "w14-atl-cle"
+      ],
+      "name": "Sunday safe bet",
+      "tag": "Safe",
+      "note": "Three Kalshi player props near 80% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w14-chi-mia",
+          "team": "CHI",
+          "player": "Rome Odunze",
+          "bet": "25+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25",
+          "result": "hit",
+          "why": "Team leader in receiving: 47 REC, 789 YDS, 5 TD.",
+          "actual": 63
+        },
+        {
+          "game": "w14-den-nyj",
+          "team": "DEN",
+          "player": "Jaylen Waddle",
+          "bet": "15+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-15",
+          "result": "hit",
+          "why": "Team leader in receiving: 43 REC, 495 YDS, 2 TD.",
+          "actual": 57
+        },
+        {
+          "game": "w14-atl-cle",
+          "team": "CLE",
+          "player": "Harold Fannin Jr.",
+          "bet": "20+ receiving yards",
+          "prob": 79,
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-20",
+          "result": "hit",
+          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD.",
+          "actual": 45
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-medium",
+      "games": [
+        "w14-buf-gb",
+        "w14-chi-mia",
+        "w14-ten-det",
+        "w14-atl-cle"
+      ],
+      "name": "Sunday medium bet",
+      "tag": "Medium",
+      "note": "Four Kalshi player props near 70% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w14-buf-gb",
+          "team": "GB",
+          "player": "Christian Watson",
+          "bet": "50+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50",
+          "result": null,
+          "why": "Team leader in receiving: 60 REC, 1,084 YDS, 9 TD.",
+          "live": 18
+        },
+        {
+          "game": "w14-chi-mia",
+          "team": "MIA",
+          "player": "Caleb Douglas",
+          "bet": "30+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30",
+          "result": "hit",
+          "why": "Team leader in receiving: 31 REC, 516 YDS, 2 TD.",
+          "actual": 34
+        },
+        {
+          "game": "w14-ten-det",
+          "team": "TEN",
+          "player": "Tony Pollard",
+          "bet": "10+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10",
+          "result": "hit",
+          "why": "Team leader in rushing: 220 CAR, 918 YDS, 6 TD.",
+          "actual": 16
+        },
+        {
+          "game": "w14-atl-cle",
+          "team": "CLE",
+          "player": "Harold Fannin Jr.",
+          "bet": "25+ receiving yards",
+          "prob": 71,
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-25",
+          "result": "hit",
+          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD.",
+          "actual": 45
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-payout",
+      "games": [
+        "w14-atl-cle",
+        "w14-buf-gb"
+      ],
+      "name": "Sunday high payout",
+      "tag": "High payout",
+      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
+      "legs": [
+        {
+          "game": "w14-atl-cle",
+          "team": "CLE",
+          "player": "Harold Fannin Jr.",
+          "bet": "50+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-50",
+          "result": "miss",
+          "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD.",
+          "actual": 45
+        },
+        {
+          "game": "w14-buf-gb",
+          "team": "BUF",
+          "player": "James Cook III",
+          "bet": "10+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10",
+          "result": null,
+          "why": "Team leader in rushing: 256 CAR, 1,230 YDS, 12 TD.",
+          "live": 100
+        }
+      ]
     }
   ],
   "markets": {
+    "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25": {
+      "game": "w14-chi-mia",
+      "player": "Rome Odunze",
+      "bet": "25+ receiving yards",
+      "prob": 80,
+      "result": "hit",
+      "actual": 63,
+      "played": true
+    },
     "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-15": {
       "game": "w14-den-nyj",
       "player": "Jaylen Waddle",
       "bet": "15+ receiving yards",
       "prob": 80,
-      "result": null
+      "result": "hit",
+      "actual": 57,
+      "played": true
     },
-    "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-20": {
-      "game": "w14-tb-bal",
-      "player": "Emeka Egbuka",
-      "bet": "20+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13BUFGB-BUFKSHAKIR10-20": {
-      "game": "w14-buf-gb",
-      "player": "Khalil Shakir",
+    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-20": {
+      "game": "w14-atl-cle",
+      "player": "Harold Fannin Jr.",
       "bet": "20+ receiving yards",
       "prob": 79,
-      "result": null
+      "result": "hit",
+      "actual": 45,
+      "played": true
     },
     "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50": {
       "game": "w14-buf-gb",
       "player": "Christian Watson",
       "bet": "50+ receiving yards",
       "prob": 70,
-      "result": null
+      "result": null,
+      "live": 18,
+      "liveAt": "2026-12-14T04:36:10.186Z"
     },
     "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30": {
       "game": "w14-chi-mia",
       "player": "Caleb Douglas",
       "bet": "30+ receiving yards",
+      "prob": 70,
+      "result": "hit",
+      "actual": 34,
+      "played": true
+    },
+    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
+      "game": "w14-ten-det",
+      "player": "Tony Pollard",
+      "bet": "10+ receiving yards",
+      "prob": 70,
+      "result": "hit",
+      "actual": 16,
+      "played": true
+    },
+    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-25": {
+      "game": "w14-atl-cle",
+      "player": "Harold Fannin Jr.",
+      "bet": "25+ receiving yards",
       "prob": 71,
-      "result": null
+      "result": "hit",
+      "actual": 45,
+      "played": true
     },
-    "KXNFLRECYDS-26DEC13INDPHI-PHIDSMITH6-50": {
-      "game": "w14-ind-phi",
-      "player": "DeVonta Smith",
+    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-50": {
+      "game": "w14-atl-cle",
+      "player": "Harold Fannin Jr.",
       "bet": "50+ receiving yards",
-      "prob": 69,
-      "result": null
+      "prob": 40,
+      "result": "miss",
+      "actual": 45,
+      "played": true
     },
-    "KXNFLRECYDS-26DEC13TBBAL-TBEEGBUKA2-30": {
-      "game": "w14-tb-bal",
-      "player": "Emeka Egbuka",
-      "bet": "30+ receiving yards",
-      "prob": 69,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13DENNYJ-NYJBALLEN0-10": {
-      "game": "w14-den-nyj",
-      "player": "Braelon Allen",
+    "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10": {
+      "game": "w14-buf-gb",
+      "player": "James Cook III",
       "bet": "10+ receiving yards",
       "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13HOUWAS-HOUWMARKS4-20": {
-      "game": "w14-hou-was",
-      "player": "Woody Marks",
-      "bet": "20+ receiving yards",
-      "prob": 40,
-      "result": null
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-14T04:36:10.186Z"
     },
     "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20": {
       "game": "w14-pit-jac",
@@ -5771,7 +5858,7 @@
       "game": "w14-pit-jac",
       "player": "Jaylen Warren",
       "bet": "2+ receptions",
-      "prob": 75,
+      "prob": 74,
       "result": null
     },
     "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
@@ -5800,48 +5887,6 @@
       "result": "hit",
       "actual": 7,
       "played": true
-    },
-    "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25": {
-      "game": "w14-chi-mia",
-      "player": "Rome Odunze",
-      "bet": "25+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-20": {
-      "game": "w14-atl-cle",
-      "player": "Harold Fannin Jr.",
-      "bet": "20+ receiving yards",
-      "prob": 79,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13TENDET-TENTPOLLARD20-10": {
-      "game": "w14-ten-det",
-      "player": "Tony Pollard",
-      "bet": "10+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-25": {
-      "game": "w14-atl-cle",
-      "player": "Harold Fannin Jr.",
-      "bet": "25+ receiving yards",
-      "prob": 71,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13ATLCLE-CLEHFANNIN44-50": {
-      "game": "w14-atl-cle",
-      "player": "Harold Fannin Jr.",
-      "bet": "50+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10": {
-      "game": "w14-buf-gb",
-      "player": "James Cook III",
-      "bet": "10+ receiving yards",
-      "prob": 40,
-      "result": null
     }
   }
 }
