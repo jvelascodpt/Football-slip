@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Sun Dec 13, 10:40 PM PT",
-  "refreshed": "Sun Dec 13, 10:40 PM PT",
+  "updated": "Mon Dec 14, 12:34 AM PT",
+  "refreshed": "Mon Dec 14, 12:34 AM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -5113,17 +5113,17 @@
       "info": {
         "venue": "EverBank Stadium",
         "city": "Jacksonville",
-        "weather": "68° Cloudy",
+        "weather": "69° Cloudy",
         "spread": "JAX -6",
         "total": 37.5,
-        "mlAway": "+224",
-        "mlHome": "-273"
+        "mlAway": "+229",
+        "mlHome": "-280"
       },
       "report": {
-        "updated": "2026-12-14T06:40:40.784Z",
+        "updated": "2026-12-14T08:34:37.843Z",
         "fpi": [
-          33.2,
-          66.5
+          32.5,
+          67.3
         ],
         "edges": [
           "Steelers offense (22nd in scoring) vs Jaguars defense (4th in points allowed): edge to the defense.",
@@ -5458,7 +5458,7 @@
         }
       },
       "pick": "JAC",
-      "prob": 70,
+      "prob": 71,
       "source": "DraftKings",
       "kalshi": [
         29,
@@ -5555,7 +5555,7 @@
           "team": "JAC",
           "player": "Trevor Lawrence",
           "bet": "1+ passing touchdowns",
-          "prob": 80,
+          "prob": 79,
           "ticker": "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1",
           "result": null,
           "why": "Team leader in passing: 239/375, 2,992 YDS, 22 TD, 10 INT."
