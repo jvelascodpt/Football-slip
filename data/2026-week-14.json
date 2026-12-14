@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "updated": "Sun Dec 13, 8:36 PM PT",
-  "refreshed": "Sun Dec 13, 8:36 PM PT",
+  "refreshed": "Sun Dec 13, 8:59 PM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -5092,12 +5092,11 @@
       "note": "Bills 10-2, Packers 7-5. Last week: Bills lost to the Patriots 26-24; Packers beat the Saints 33-20. Kalshi has the Bills at 57%.",
       "start": "2026-12-14T01:20:00.000Z",
       "kick": "Sun 5:20 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        34,
+        40,
         37
-      ],
-      "live": "4th qtr 0:24"
+      ]
     },
     {
       "id": "w14-pit-jac",
@@ -5683,9 +5682,9 @@
           "bet": "50+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50",
-          "result": null,
+          "result": "miss",
           "why": "Team leader in receiving: 60 REC, 1,084 YDS, 9 TD.",
-          "live": 18
+          "actual": 48
         },
         {
           "game": "w14-chi-mia",
@@ -5751,9 +5750,9 @@
           "bet": "10+ receiving yards",
           "prob": 40,
           "ticker": "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-10",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 256 CAR, 1,230 YDS, 12 TD.",
-          "live": 100
+          "actual": 21
         }
       ]
     }
@@ -5791,9 +5790,10 @@
       "player": "Christian Watson",
       "bet": "50+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 18,
-      "liveAt": "2026-12-14T04:36:10.186Z"
+      "result": "miss",
+      "liveAt": "2026-12-14T04:36:10.186Z",
+      "actual": 48,
+      "played": true
     },
     "KXNFLRECYDS-26DEC13CHIMIA-MIACDOUGLAS7-30": {
       "game": "w14-chi-mia",
@@ -5836,9 +5836,10 @@
       "player": "James Cook III",
       "bet": "10+ receiving yards",
       "prob": 40,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-14T04:36:10.186Z"
+      "result": "hit",
+      "liveAt": "2026-12-14T04:36:10.186Z",
+      "actual": 21,
+      "played": true
     },
     "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20": {
       "game": "w14-pit-jac",
