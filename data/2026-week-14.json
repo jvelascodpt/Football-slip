@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Sun Dec 13, 8:36 PM PT",
-  "refreshed": "Sun Dec 13, 8:59 PM PT",
+  "updated": "Sun Dec 13, 10:40 PM PT",
+  "refreshed": "Sun Dec 13, 10:40 PM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -5114,31 +5114,31 @@
         "venue": "EverBank Stadium",
         "city": "Jacksonville",
         "weather": "68° Cloudy",
-        "spread": "JAX -6.5",
+        "spread": "JAX -6",
         "total": 37.5,
-        "mlAway": "+237",
-        "mlHome": "-290"
+        "mlAway": "+224",
+        "mlHome": "-273"
       },
       "report": {
-        "updated": "2026-12-14T04:36:05.857Z",
+        "updated": "2026-12-14T06:40:40.784Z",
         "fpi": [
           33.2,
           66.5
         ],
         "edges": [
-          "Steelers offense (21st in scoring) vs Jaguars defense (4th in points allowed): edge to the defense.",
-          "Jaguars offense (5th in scoring) vs Steelers defense (5th in points allowed): even matchup."
+          "Steelers offense (22nd in scoring) vs Jaguars defense (4th in points allowed): edge to the defense.",
+          "Jaguars offense (6th in scoring) vs Steelers defense (5th in points allowed): even matchup."
         ],
         "teams": {
           "PIT": {
             "rank": {
               "ppg": [
                 21.2,
-                21
+                22
               ],
               "ypg": [
                 330.8,
-                23
+                24
               ],
               "pass": [
                 200.2,
@@ -5146,7 +5146,7 @@
               ],
               "rush": [
                 108.3,
-                18
+                19
               ],
               "oppg": [
                 18,
@@ -5158,7 +5158,7 @@
               ],
               "opass": [
                 222,
-                16
+                15
               ],
               "orush": [
                 80.9,
@@ -5166,7 +5166,7 @@
               ],
               "to": [
                 8,
-                2
+                3
               ]
             },
             "key": [],
@@ -5289,7 +5289,7 @@
             "rank": {
               "ppg": [
                 27.8,
-                5
+                6
               ],
               "ypg": [
                 361.9,
@@ -5297,11 +5297,11 @@
               ],
               "pass": [
                 235.8,
-                10
+                11
               ],
               "rush": [
                 111.9,
-                15
+                16
               ],
               "oppg": [
                 17.8,
@@ -5309,11 +5309,11 @@
               ],
               "oypg": [
                 325.4,
-                8
+                7
               ],
               "opass": [
                 223.7,
-                19
+                18
               ],
               "orush": [
                 92.3,
@@ -5321,7 +5321,7 @@
               ],
               "to": [
                 4,
-                9
+                10
               ]
             },
             "key": [
@@ -5458,13 +5458,13 @@
         }
       },
       "pick": "JAC",
-      "prob": 71,
+      "prob": 70,
       "source": "DraftKings",
       "kalshi": [
-        28,
-        73
+        29,
+        72
       ],
-      "note": "Steelers 8-4, Jaguars 8-4. Last week: Steelers beat the Texans 13-10; Jaguars lost to the Bears 27-9. Kalshi has the Jaguars at 73%."
+      "note": "Steelers 8-4, Jaguars 8-4. Last week: Steelers beat the Texans 13-10; Jaguars lost to the Bears 27-9. Kalshi has the Jaguars at 72%."
     }
   ],
   "parlays": [
@@ -5758,6 +5758,54 @@
     }
   ],
   "markets": {
+    "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20": {
+      "game": "w14-pit-jac",
+      "player": "DK Metcalf",
+      "bet": "20+ receiving yards",
+      "prob": 78,
+      "result": null
+    },
+    "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1": {
+      "game": "w14-pit-jac",
+      "player": "Trevor Lawrence",
+      "bet": "1+ passing touchdowns",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2": {
+      "game": "w14-pit-jac",
+      "player": "Jaylen Warren",
+      "bet": "2+ receptions",
+      "prob": 75,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
+      "game": "w14-min-ne",
+      "player": "DeMario Douglas",
+      "bet": "10+ receiving yards",
+      "prob": 81,
+      "result": "hit",
+      "actual": 51,
+      "played": true
+    },
+    "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-2": {
+      "game": "w14-min-ne",
+      "player": "Rhamondre Stevenson",
+      "bet": "2+ receptions",
+      "prob": 82,
+      "result": "hit",
+      "actual": 4,
+      "played": true
+    },
+    "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-5": {
+      "game": "w14-min-ne",
+      "player": "Justin Jefferson",
+      "bet": "5+ receptions",
+      "prob": 83,
+      "result": "hit",
+      "actual": 7,
+      "played": true
+    },
     "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-25": {
       "game": "w14-chi-mia",
       "player": "Rome Odunze",
@@ -5791,7 +5839,6 @@
       "bet": "50+ receiving yards",
       "prob": 70,
       "result": "miss",
-      "liveAt": "2026-12-14T04:36:10.186Z",
       "actual": 48,
       "played": true
     },
@@ -5837,56 +5884,7 @@
       "bet": "10+ receiving yards",
       "prob": 40,
       "result": "hit",
-      "liveAt": "2026-12-14T04:36:10.186Z",
       "actual": 21,
-      "played": true
-    },
-    "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20": {
-      "game": "w14-pit-jac",
-      "player": "DK Metcalf",
-      "bet": "20+ receiving yards",
-      "prob": 77,
-      "result": null
-    },
-    "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1": {
-      "game": "w14-pit-jac",
-      "player": "Trevor Lawrence",
-      "bet": "1+ passing touchdowns",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2": {
-      "game": "w14-pit-jac",
-      "player": "Jaylen Warren",
-      "bet": "2+ receptions",
-      "prob": 74,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
-      "game": "w14-min-ne",
-      "player": "DeMario Douglas",
-      "bet": "10+ receiving yards",
-      "prob": 81,
-      "result": "hit",
-      "actual": 51,
-      "played": true
-    },
-    "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-2": {
-      "game": "w14-min-ne",
-      "player": "Rhamondre Stevenson",
-      "bet": "2+ receptions",
-      "prob": 82,
-      "result": "hit",
-      "actual": 4,
-      "played": true
-    },
-    "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-5": {
-      "game": "w14-min-ne",
-      "player": "Justin Jefferson",
-      "bet": "5+ receptions",
-      "prob": 83,
-      "result": "hit",
-      "actual": 7,
       "played": true
     }
   }
