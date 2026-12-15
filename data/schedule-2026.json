@@ -151,32 +151,25 @@
           "city": "Seattle"
         },
         {
-          "away": "TB",
-          "home": "ATL",
-          "start": "2026-12-27T05:00:00.000Z",
-          "venue": "Mercedes-Benz Stadium",
-          "city": "Atlanta"
-        },
-        {
           "away": "CIN",
           "home": "IND",
-          "start": "2026-12-27T05:00:00.000Z",
+          "start": "2026-12-26T21:30:00.000Z",
           "venue": "Lucas Oil Stadium",
           "city": "Indianapolis"
         },
         {
           "away": "WAS",
           "home": "MIN",
-          "start": "2026-12-27T05:00:00.000Z",
+          "start": "2026-12-27T01:00:00.000Z",
           "venue": "U.S. Bank Stadium",
           "city": "Minneapolis"
         },
         {
-          "away": "CAR",
-          "home": "PIT",
-          "start": "2026-12-27T05:00:00.000Z",
-          "venue": "Acrisure Stadium",
-          "city": "Pittsburgh"
+          "away": "TB",
+          "home": "ATL",
+          "start": "2026-12-27T18:00:00.000Z",
+          "venue": "Mercedes-Benz Stadium",
+          "city": "Atlanta"
         },
         {
           "away": "LAC",
@@ -198,6 +191,13 @@
           "start": "2026-12-27T18:00:00.000Z",
           "venue": "MetLife Stadium",
           "city": "East Rutherford"
+        },
+        {
+          "away": "CAR",
+          "home": "PIT",
+          "start": "2026-12-27T18:00:00.000Z",
+          "venue": "Acrisure Stadium",
+          "city": "Pittsburgh"
         },
         {
           "away": "CLE",

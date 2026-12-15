@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Mon Dec 14, 12:34 AM PT",
-  "refreshed": "Mon Dec 14, 12:34 AM PT",
+  "updated": "Tue Dec 15, 2:58 AM PT",
+  "refreshed": "Tue Dec 15, 2:58 AM PT",
   "games": [
     {
       "id": "w14-min-ne",
@@ -5103,9 +5103,6 @@
       "espnId": "401873123",
       "away": "PIT",
       "home": "JAC",
-      "start": "2026-12-15T01:15:00.000Z",
-      "kick": "Mon 5:15 PM",
-      "status": "upcoming",
       "record": [
         "8-4",
         "8-4"
@@ -5464,7 +5461,14 @@
         29,
         72
       ],
-      "note": "Steelers 8-4, Jaguars 8-4. Last week: Steelers beat the Texans 13-10; Jaguars lost to the Bears 27-9. Kalshi has the Jaguars at 72%."
+      "note": "Steelers 8-4, Jaguars 8-4. Last week: Steelers beat the Texans 13-10; Jaguars lost to the Bears 27-9. Kalshi has the Jaguars at 72%.",
+      "start": "2026-12-15T01:15:00.000Z",
+      "kick": "Mon 5:15 PM",
+      "status": "final",
+      "score": [
+        9,
+        27
+      ]
     }
   ],
   "parlays": [
@@ -5532,46 +5536,6 @@
   ],
   "tickets": [],
   "props": [
-    {
-      "auto": true,
-      "key": "w14-pit-jac",
-      "game": "w14-pit-jac",
-      "name": "Steelers at Jaguars",
-      "tag": "Mon · Safe",
-      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
-      "legs": [
-        {
-          "game": "w14-pit-jac",
-          "team": "PIT",
-          "player": "DK Metcalf",
-          "bet": "20+ receiving yards",
-          "prob": 78,
-          "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20",
-          "result": null,
-          "why": "Team leader in receiving: 43 REC, 529 YDS, 3 TD."
-        },
-        {
-          "game": "w14-pit-jac",
-          "team": "JAC",
-          "player": "Trevor Lawrence",
-          "bet": "1+ passing touchdowns",
-          "prob": 79,
-          "ticker": "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1",
-          "result": null,
-          "why": "Team leader in passing: 239/375, 2,992 YDS, 22 TD, 10 INT."
-        },
-        {
-          "game": "w14-pit-jac",
-          "team": "PIT",
-          "player": "Jaylen Warren",
-          "bet": "2+ receptions",
-          "prob": 75,
-          "ticker": "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2",
-          "result": null,
-          "why": "Team leader in rushing: 173 CAR, 856 YDS, 2 TD."
-        }
-      ]
-    },
     {
       "auto": true,
       "key": "w14-min-ne",
@@ -5659,6 +5623,49 @@
           "result": "hit",
           "why": "Team leader in receiving: 55 REC, 657 YDS, 4 TD.",
           "actual": 45
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "w14-pit-jac",
+      "game": "w14-pit-jac",
+      "name": "Steelers at Jaguars",
+      "tag": "Mon · Safe",
+      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
+      "legs": [
+        {
+          "game": "w14-pit-jac",
+          "team": "PIT",
+          "player": "DK Metcalf",
+          "bet": "20+ receiving yards",
+          "prob": 78,
+          "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20",
+          "result": "hit",
+          "why": "Team leader in receiving: 43 REC, 529 YDS, 3 TD.",
+          "actual": 91
+        },
+        {
+          "game": "w14-pit-jac",
+          "team": "JAC",
+          "player": "Trevor Lawrence",
+          "bet": "1+ passing touchdowns",
+          "prob": 79,
+          "ticker": "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1",
+          "result": "hit",
+          "why": "Team leader in passing: 239/375, 2,992 YDS, 22 TD, 10 INT.",
+          "actual": 1
+        },
+        {
+          "game": "w14-pit-jac",
+          "team": "PIT",
+          "player": "Jaylen Warren",
+          "bet": "2+ receptions",
+          "prob": 75,
+          "ticker": "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2",
+          "result": "hit",
+          "why": "Team leader in rushing: 173 CAR, 856 YDS, 2 TD.",
+          "actual": 3
         }
       ]
     },
@@ -5763,21 +5770,27 @@
       "player": "DK Metcalf",
       "bet": "20+ receiving yards",
       "prob": 78,
-      "result": null
+      "result": "hit",
+      "actual": 91,
+      "played": true
     },
     "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-1": {
       "game": "w14-pit-jac",
       "player": "Trevor Lawrence",
       "bet": "1+ passing touchdowns",
-      "prob": 80,
-      "result": null
+      "prob": 79,
+      "result": "hit",
+      "actual": 1,
+      "played": true
     },
     "KXNFLREC-26DEC14PITJAC-PITJWARREN30-2": {
       "game": "w14-pit-jac",
       "player": "Jaylen Warren",
       "bet": "2+ receptions",
       "prob": 75,
-      "result": null
+      "result": "hit",
+      "actual": 3,
+      "played": true
     },
     "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10": {
       "game": "w14-min-ne",
