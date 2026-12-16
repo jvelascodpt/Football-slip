@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 15,
-  "updated": "Tue Dec 15, 10:47 PM PT",
-  "refreshed": "Tue Dec 15, 10:47 PM PT",
+  "updated": "Wed Dec 16, 12:55 AM PT",
+  "refreshed": "Wed Dec 16, 12:55 AM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -26,7 +26,7 @@
         "mlHome": "+470"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           86,
           13.9
@@ -380,14 +380,14 @@
       "info": {
         "venue": "Lincoln Financial Field",
         "city": "Philadelphia",
-        "weather": "40° Partly cloudy",
+        "weather": "41° Partly cloudy",
         "spread": "SEA -11.5",
         "total": 39.5,
         "mlAway": "-660",
         "mlHome": "+479"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           88.5,
           11.4
@@ -741,14 +741,14 @@
       "info": {
         "venue": "Highmark Stadium",
         "city": "Orchard Park",
-        "weather": "33° Cloudy",
+        "weather": "31° Cloudy",
         "spread": "BUF -3",
         "total": 56.5,
         "mlAway": "+134",
         "mlHome": "-158"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           39.5,
           60.2
@@ -1109,7 +1109,7 @@
         "mlHome": "-930"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           12.8,
           87.1
@@ -1470,7 +1470,7 @@
         "mlHome": "-113"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           56.7,
           43
@@ -1796,7 +1796,7 @@
       "prob": 51,
       "source": "DraftKings",
       "kalshi": [
-        51,
+        52,
         50
       ],
       "note": "Colts 4-9, Titans 2-11. Last week: Colts beat the Eagles 27-0; Titans lost to the Lions 31-24. Close to a coin flip. Kalshi has the Titans at 50%."
@@ -1816,14 +1816,14 @@
       "info": {
         "venue": "MetLife Stadium",
         "city": "East Rutherford",
-        "weather": "45° Intermittent clouds",
+        "weather": "44° Intermittent clouds",
         "spread": "NYG -3",
         "total": 41.5,
         "mlAway": "+127",
         "mlHome": "-151"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           38.4,
           61.2
@@ -2206,7 +2206,7 @@
         "mlHome": "-135"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           32.3,
           67.5
@@ -2567,7 +2567,7 @@
         "mlHome": "-305"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           22.4,
           77.5
@@ -2928,14 +2928,14 @@
       "info": {
         "venue": "Northwest Stadium",
         "city": "Landover",
-        "weather": "49° Intermittent clouds",
+        "weather": "46° Partly sunny",
         "spread": "WSH -5.5",
         "total": 41.5,
         "mlAway": "+196",
         "mlHome": "-237"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           22.1,
           77.7
@@ -3296,7 +3296,7 @@
         "mlHome": "+164"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           62.1,
           37.6
@@ -3653,11 +3653,11 @@
         "weather": "Indoors",
         "spread": "HOU -3.5",
         "total": 42.5,
-        "mlAway": "+152",
-        "mlHome": "-181"
+        "mlAway": "+154",
+        "mlHome": "-184"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           45.4,
           54.2
@@ -4025,7 +4025,7 @@
         "mlHome": "+188"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           61.1,
           38.6
@@ -4351,12 +4351,12 @@
         "city": "Las Vegas",
         "weather": "Indoors",
         "spread": "DEN -6.5",
-        "total": 44.5,
+        "total": 45.5,
         "mlAway": "-281",
         "mlHome": "+230"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           82.6,
           17.2
@@ -4709,7 +4709,7 @@
         "mlHome": "-199"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           30.9,
           68.9
@@ -5078,7 +5078,7 @@
         "mlHome": "-215"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           49.7,
           49.9
@@ -5440,7 +5440,7 @@
         "mlHome": "-600"
       },
       "report": {
-        "updated": "2026-12-16T06:47:19.485Z",
+        "updated": "2026-12-16T08:55:07.851Z",
         "fpi": [
           14,
           85.9
@@ -5899,7 +5899,7 @@
       "games": [
         "w15-sea-phi",
         "w15-chi-buf",
-        "w15-jac-hou"
+        "w15-ind-ten"
       ],
       "name": "Saturday safe bet",
       "tag": "Safe",
@@ -5920,20 +5920,20 @@
           "team": "BUF",
           "player": "Khalil Shakir",
           "bet": "30+ receiving yards",
-          "prob": 78,
+          "prob": 79,
           "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30",
           "result": null,
           "why": "Team leader in receiving: 55 REC, 730 YDS, 3 TD."
         },
         {
-          "game": "w15-jac-hou",
-          "team": "HOU",
-          "player": "Nico Collins",
-          "bet": "40+ receiving yards",
-          "prob": 76,
-          "ticker": "KXNFLRECYDS-26DEC20JACHOU-HOUNCOLLINS12-40",
+          "game": "w15-ind-ten",
+          "team": "IND",
+          "player": "Tyler Warren",
+          "bet": "20+ receiving yards",
+          "prob": 78,
+          "ticker": "KXNFLRECYDS-26DEC20INDTEN-INDTWARREN84-20",
           "result": null,
-          "why": "Team leader in receiving: 56 REC, 736 YDS, 6 TD."
+          "why": "Team leader in receiving: 50 REC, 395 YDS, 2 TD."
         }
       ]
     },
@@ -5942,9 +5942,9 @@
       "key": "mix-medium",
       "games": [
         "w15-sea-phi",
+        "w15-bal-pit",
         "w15-chi-buf",
-        "w15-cin-car",
-        "w15-mia-gb"
+        "w15-cin-car"
       ],
       "name": "Saturday medium bet",
       "tag": "Medium",
@@ -5952,13 +5952,23 @@
       "legs": [
         {
           "game": "w15-sea-phi",
-          "team": "PHI",
-          "player": "DeVonta Smith",
-          "bet": "40+ receiving yards",
-          "prob": 68,
-          "ticker": "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-40",
+          "team": "SEA",
+          "player": "Jaxon Smith-Njigba",
+          "bet": "80+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-80",
           "result": null,
-          "why": "Team leader in receiving: 46 REC, 611 YDS, 5 TD."
+          "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD."
+        },
+        {
+          "game": "w15-bal-pit",
+          "team": "PIT",
+          "player": "DK Metcalf",
+          "bet": "30+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-30",
+          "result": null,
+          "why": "Team leader in receiving: 46 REC, 620 YDS, 3 TD."
         },
         {
           "game": "w15-chi-buf",
@@ -5979,16 +5989,6 @@
           "ticker": "KXNFLRECYDS-26DEC20CINCAR-CARCHUBBARD30-10",
           "result": null,
           "why": "Team leader in rushing: 255 CAR, 1,254 YDS, 15 TD."
-        },
-        {
-          "game": "w15-mia-gb",
-          "team": "GB",
-          "player": "Jordan Love",
-          "bet": "2+ passing touchdowns",
-          "prob": 70,
-          "ticker": "KXNFLPASSTDS-26DEC20MIAGB-GBJLOVE10-2",
-          "result": null,
-          "why": "Team leader in passing: 293/463, 3,662 YDS, 27 TD, 10 INT."
         }
       ]
     },
@@ -5996,44 +5996,37 @@
       "auto": true,
       "key": "mix-payout",
       "games": [
-        "w15-cin-car",
-        "w15-chi-buf"
+        "w15-bal-pit",
+        "w15-sea-phi"
       ],
       "name": "Sunday high payout",
       "tag": "High payout",
       "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
       "legs": [
         {
-          "game": "w15-cin-car",
-          "team": "CAR",
-          "player": "Chuba Hubbard",
-          "bet": "25+ receiving yards",
-          "prob": 41,
-          "ticker": "KXNFLRECYDS-26DEC20CINCAR-CARCHUBBARD30-25",
+          "game": "w15-bal-pit",
+          "team": "BAL",
+          "player": "Zay Flowers",
+          "bet": "90+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC20BALPIT-BALZFLOWERS4-90",
           "result": null,
-          "why": "Team leader in rushing: 255 CAR, 1,254 YDS, 15 TD."
+          "why": "Team leader in receiving: 66 REC, 999 YDS, 5 TD."
         },
         {
-          "game": "w15-chi-buf",
-          "team": "BUF",
-          "player": "Khalil Shakir",
-          "bet": "60+ receiving yards",
-          "prob": 43,
-          "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-60",
+          "game": "w15-sea-phi",
+          "team": "SEA",
+          "player": "Jaxon Smith-Njigba",
+          "bet": "120+ receiving yards",
+          "prob": 38,
+          "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120",
           "result": null,
-          "why": "Team leader in receiving: 55 REC, 730 YDS, 3 TD."
+          "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD."
         }
       ]
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-15": {
-      "game": "w15-sf-lac",
-      "player": "Christian McCaffrey",
-      "bet": "15+ receiving yards",
-      "prob": 81,
-      "result": null
-    },
     "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30": {
       "game": "w15-sf-lac",
       "player": "Ladd McConkey",
@@ -6041,32 +6034,18 @@
       "prob": 82,
       "result": null
     },
-    "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3": {
-      "game": "w15-sf-lac",
-      "player": "George Kittle",
-      "bet": "3+ receptions",
-      "prob": 79,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-130": {
-      "game": "w15-sea-phi",
-      "player": "Jaxon Smith-Njigba",
-      "bet": "130+ receiving yards",
-      "prob": 32,
-      "result": null
-    },
-    "KXNFLTD-26DEC19CHIBUF-CHIRODUNZE15-1": {
-      "game": "w15-chi-buf",
-      "player": "Rome Odunze",
-      "bet": "1+ touchdowns",
-      "prob": 43,
-      "result": null
-    },
     "KXNFLRSHYDS-26DEC17SFLAC-SFCMCCAFFREY23-40": {
       "game": "w15-sf-lac",
       "player": "Christian McCaffrey",
       "bet": "40+ rushing yards",
       "prob": 80,
+      "result": null
+    },
+    "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3": {
+      "game": "w15-sf-lac",
+      "player": "George Kittle",
+      "bet": "3+ receptions",
+      "prob": 78,
       "result": null
     },
     "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-30": {
@@ -6130,6 +6109,41 @@
       "player": "Khalil Shakir",
       "bet": "60+ receiving yards",
       "prob": 43,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20INDTEN-INDTWARREN84-20": {
+      "game": "w15-ind-ten",
+      "player": "Tyler Warren",
+      "bet": "20+ receiving yards",
+      "prob": 78,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-80": {
+      "game": "w15-sea-phi",
+      "player": "Jaxon Smith-Njigba",
+      "bet": "80+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-30": {
+      "game": "w15-bal-pit",
+      "player": "DK Metcalf",
+      "bet": "30+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20BALPIT-BALZFLOWERS4-90": {
+      "game": "w15-bal-pit",
+      "player": "Zay Flowers",
+      "bet": "90+ receiving yards",
+      "prob": 40,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120": {
+      "game": "w15-sea-phi",
+      "player": "Jaxon Smith-Njigba",
+      "bet": "120+ receiving yards",
+      "prob": 38,
       "result": null
     }
   }
