@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 15,
-  "updated": "Wed Dec 16, 4:54 PM PT",
-  "refreshed": "Wed Dec 16, 4:54 PM PT",
+  "updated": "Thu Dec 17, 10:38 AM PT",
+  "refreshed": "Thu Dec 17, 10:38 AM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -20,13 +20,13 @@
         "venue": "SoFi Stadium",
         "city": "Inglewood",
         "weather": "68° Mostly clear",
-        "spread": "SF -10.5",
+        "spread": "SF -10",
         "total": 50.5,
-        "mlAway": "-660",
-        "mlHome": "+483"
+        "mlAway": "-620",
+        "mlHome": "+456"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           86,
           13.9
@@ -84,10 +84,16 @@
                 "detail": "Sprain"
               },
               {
-                "name": "De'Zhaun Stribling",
-                "pos": "WR",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
+                "name": "Dominick Puni",
+                "pos": "G",
+                "status": "Questionable",
+                "detail": "Knee"
+              },
+              {
+                "name": "Dre Greenlaw",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Neck"
               },
               {
                 "name": "Deebo Samuel Sr.",
@@ -100,12 +106,6 @@
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Tendinitis"
-              },
-              {
-                "name": "Dre Greenlaw",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Neck"
               }
             ],
             "leaders": [
@@ -169,25 +169,25 @@
             ],
             "news": [
               {
+                "h": "How to bet 49ers-Chargers: Tips, analysis and our top prop plays",
+                "d": "Odds, analysis and recommended plays to help you bet Thursday's 49ers-Chargers game.",
+                "url": "https://www.espn.com/espn/betting/story/_/id/50444105/nfl-week-15-odds-49ers-chargers-betting-preview-props",
+                "video": false,
+                "at": "2026-12-17T15:17:15Z"
+              },
+              {
+                "h": "What is Kyle Shanahan's impact on 49ers? 10 stories from his 10 years as coach",
+                "d": "In Shanahan's 10th season as the 49ers' head coach, we asked 10 players and staffers to share top moments from the past decade.",
+                "url": "https://www.espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes",
+                "video": false,
+                "at": "2026-12-17T18:02:37Z"
+              },
+              {
                 "h": "49ers not taking the Chargers lightly",
                 "d": "Nick Wagoner details the 49ers mindset ahead of their matchup vs. the Chargers.",
                 "url": "https://www.espn.com/video/clip/_/id/50802564/49ers-not-taking-chargers-lightly",
                 "video": true,
                 "at": "2026-12-16T22:09:21Z"
-              },
-              {
-                "h": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler",
-                "d": "— The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting ",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873124",
-                "video": false,
-                "at": "2026-12-16T17:25:32Z"
-              },
-              {
-                "h": "Lenoir, Evans updates ahead of Week 15",
-                "d": "Nick Wagoner discusses the health of Deommodore Lenoir and Mike Evans ahead of the 49ers' short week.",
-                "url": "https://www.espn.com/video/clip/_/id/50794851/lenoir-evans-updates-ahead-week-15",
-                "video": true,
-                "at": "2026-12-16T03:05:44Z"
               }
             ]
           },
@@ -233,6 +233,12 @@
             "key": [],
             "injuries": [
               {
+                "name": "Derwin James Jr.",
+                "pos": "S",
+                "status": "Injured Reserve",
+                "detail": "Hamstring"
+              },
+              {
                 "name": "Daiyan Henley",
                 "pos": "LB",
                 "status": "Out",
@@ -249,12 +255,6 @@
                 "pos": "OT",
                 "status": "Injured Reserve",
                 "detail": "Surgery"
-              },
-              {
-                "name": "Derwin James Jr.",
-                "pos": "S",
-                "status": "Injured Reserve",
-                "detail": "Hamstring"
               },
               {
                 "name": "Tre' Harris",
@@ -324,38 +324,38 @@
             ],
             "news": [
               {
-                "h": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler",
-                "d": "— The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting ",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873124",
+                "h": "Week 15 TNF 49ers at Chargers: Highlights, key plays",
+                "d": "We will have all the biggest plays and highlights from the Chargers versus 49ers at SoFi Stadium.",
+                "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
                 "video": false,
-                "at": "2026-12-16T17:25:32Z"
+                "at": "2026-12-17T18:30:59Z"
               },
               {
-                "h": "Chargers release pass rusher Bud Dupree, finally granting his request",
-                "d": "The Chargers released edge rusher Bud Dupree on Monday.",
-                "url": "https://www.espn.com/nfl/story/_/id/50782497/source-chargers-releasing-pass-rusher-bud-dupree",
+                "h": "How to bet 49ers-Chargers: Tips, analysis and our top prop plays",
+                "d": "Odds, analysis and recommended plays to help you bet Thursday's 49ers-Chargers game.",
+                "url": "https://www.espn.com/espn/betting/story/_/id/50444105/nfl-week-15-odds-49ers-chargers-betting-preview-props",
                 "video": false,
-                "at": "2026-12-14T22:03:29Z"
+                "at": "2026-12-17T15:17:15Z"
               },
               {
-                "h": "QB Justin Herbert has best game of season in Chargers' rout of Raiders",
-                "d": "Quarterback Justin Herbert threw for a season-high 272 yards and accounted for four touchdowns in the Chargers' first game since firing offensive coordinator Mike McDaniel, a 41-18 win over the Raiders.",
-                "url": "https://www.espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
+                "h": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
+                "d": "After the firing of its offensive coordinator, the Los Angeles offense looked impressive in its first game under Shane Day.",
+                "url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
                 "video": false,
-                "at": "2026-12-14T03:44:50Z"
+                "at": "2026-12-17T11:00:01Z"
               }
             ]
           }
         }
       },
       "pick": "SF",
-      "prob": 84,
+      "prob": 83,
       "source": "DraftKings",
       "kalshi": [
-        85,
-        16
+        83,
+        18
       ],
-      "note": "49ers 12-1, Chargers 2-11. Last week: 49ers beat the Rams 27-12; Chargers beat the Raiders 41-18. Kalshi has the 49ers at 85%."
+      "note": "49ers 12-1, Chargers 2-11. Last week: 49ers beat the Rams 27-12; Chargers beat the Raiders 41-18. Kalshi has the 49ers at 83%."
     },
     {
       "id": "w15-sea-phi",
@@ -372,14 +372,14 @@
       "info": {
         "venue": "Lincoln Financial Field",
         "city": "Philadelphia",
-        "weather": "39° Partly cloudy",
+        "weather": "38° Mostly clear",
         "spread": "SEA -11.5",
-        "total": 39.5,
-        "mlAway": "-640",
-        "mlHome": "+466"
+        "total": 38.5,
+        "mlAway": "-650",
+        "mlHome": "+474"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           88.5,
           11.4
@@ -437,10 +437,10 @@
                 "detail": "Fracture"
               },
               {
-                "name": "DeMarcus Lawrence",
-                "pos": "LB",
+                "name": "Quenton Nelson",
+                "pos": "G",
                 "status": "Questionable",
-                "detail": "Shoulder"
+                "detail": "Knee"
               },
               {
                 "name": "Irv Charles",
@@ -449,10 +449,10 @@
                 "detail": "Concussion"
               },
               {
-                "name": "Quenton Nelson",
-                "pos": "G",
+                "name": "DeMarcus Lawrence",
+                "pos": "LB",
                 "status": "Questionable",
-                "detail": "Knee"
+                "detail": "Shoulder"
               },
               {
                 "name": "Nehemiah Pritchett",
@@ -583,25 +583,21 @@
                 24
               ]
             },
-            "key": [],
+            "key": [
+              {
+                "name": "Jihaad Campbell",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Knee",
+                "why": "Team leader in tackles"
+              }
+            ],
             "injuries": [
               {
-                "name": "Darius Cooper",
-                "pos": "WR",
-                "status": "Questionable",
-                "detail": "Knee"
-              },
-              {
-                "name": "Dallas Goedert",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Shoulder"
-              },
-              {
-                "name": "Jonathan Jones",
+                "name": "Riq Woolen",
                 "pos": "CB",
                 "status": "Questionable",
-                "detail": "Ankle"
+                "detail": "Quadriceps"
               },
               {
                 "name": "Jalen Carter",
@@ -610,10 +606,22 @@
                 "detail": "Neck"
               },
               {
+                "name": "Jihaad Campbell",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Knee"
+              },
+              {
                 "name": "Jeremiah Trotter Jr.",
                 "pos": "LB",
                 "status": "Questionable",
                 "detail": "Concussion"
+              },
+              {
+                "name": "Darius Cooper",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Knee"
               }
             ],
             "leaders": [
@@ -725,14 +733,14 @@
       "info": {
         "venue": "Highmark Stadium",
         "city": "Orchard Park",
-        "weather": "31° Cloudy",
+        "weather": "30° Cloudy",
         "spread": "BUF -3",
         "total": 56.5,
-        "mlAway": "+126",
-        "mlHome": "-149"
+        "mlAway": "+137",
+        "mlHome": "-163"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           39.5,
           60.2
@@ -802,16 +810,16 @@
                 "detail": "Abdomen"
               },
               {
-                "name": "Clark Phillips III",
-                "pos": "CB",
-                "status": "Questionable",
-                "detail": "Knee"
-              },
-              {
                 "name": "Austin Booker",
                 "pos": "DE",
                 "status": "Questionable",
                 "detail": "Oblique"
+              },
+              {
+                "name": "Clark Phillips III",
+                "pos": "CB",
+                "status": "Questionable",
+                "detail": "Knee"
               }
             ],
             "leaders": [
@@ -947,6 +955,12 @@
             ],
             "injuries": [
               {
+                "name": "Keleki Latu",
+                "pos": "TE",
+                "status": "Out",
+                "detail": "Thumb"
+              },
+              {
                 "name": "Joshua Palmer",
                 "pos": "WR",
                 "status": "Injured Reserve",
@@ -969,12 +983,6 @@
                 "pos": "LB",
                 "status": "Questionable",
                 "detail": "Knee"
-              },
-              {
-                "name": "Keleki Latu",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Thumb"
               }
             ],
             "leaders": [
@@ -1038,11 +1046,18 @@
             ],
             "news": [
               {
+                "h": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+                "d": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+                "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
+                "video": true,
+                "at": "2026-12-17T18:21:51Z"
+              },
+              {
                 "h": "Can the Bills slow down Jeffery Simmons?",
                 "d": "Nick Suss breaks down how the Bills will try and slow down Jeffery Simmons.",
                 "url": "https://www.espn.com/video/clip/_/id/50802825/can-bills-slow-jeffery-simmons",
                 "video": true,
-                "at": "2026-12-16T22:43:39Z"
+                "at": "2026-12-17T14:31:24Z"
               },
               {
                 "h": "Why Stephen A. says Bears-Bills game is more important for Chicago",
@@ -1050,26 +1065,19 @@
                 "url": "https://www.espn.com/video/clip/_/id/50799593/why-stephen-says-bears-bills-game-more-important-chicago",
                 "video": true,
                 "at": "2026-12-16T15:43:24Z"
-              },
-              {
-                "h": "Why this Bills team never stops believing in themselves",
-                "d": "Nick Suss discusses the Bills thrilling 40-37 victory over the Packers.",
-                "url": "https://www.espn.com/video/clip/_/id/50780660/why-bills-team-never-stops-believing",
-                "video": true,
-                "at": "2026-12-14T15:28:22Z"
               }
             ]
           }
         }
       },
       "pick": "BUF",
-      "prob": 57,
+      "prob": 59,
       "source": "DraftKings",
       "kalshi": [
-        42,
-        59
+        41,
+        60
       ],
-      "note": "Bears 11-2, Bills 11-2. Last week: Bears beat the Dolphins 29-23; Bills beat the Packers 40-37. Kalshi has the Bills at 59%."
+      "note": "Bears 11-2, Bills 11-2. Last week: Bears beat the Dolphins 29-23; Bills beat the Packers 40-37. Kalshi has the Bills at 60%."
     },
     {
       "id": "w15-mia-gb",
@@ -1086,14 +1094,14 @@
       "info": {
         "venue": "Lambeau Field",
         "city": "Green Bay",
-        "weather": "41° Intermittent clouds",
+        "weather": "40° Mostly cloudy",
         "spread": "GB -13.5",
         "total": 42.5,
-        "mlAway": "+597",
-        "mlHome": "-870"
+        "mlAway": "+600",
+        "mlHome": "-880"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           12.8,
           87.1
@@ -1151,11 +1159,11 @@
                 "why": "Quarterback"
               },
               {
-                "name": "Chop Robinson",
-                "pos": "LB",
+                "name": "Ollie Gordon II",
+                "pos": "RB",
                 "status": "Questionable",
-                "detail": "Knee",
-                "why": "Team leader in sacks"
+                "detail": "Soreness",
+                "why": "Team leader in rushing"
               }
             ],
             "injuries": [
@@ -1164,6 +1172,12 @@
                 "pos": "QB",
                 "status": "Injured Reserve",
                 "detail": "Groin"
+              },
+              {
+                "name": "Ollie Gordon II",
+                "pos": "RB",
+                "status": "Questionable",
+                "detail": "Soreness"
               },
               {
                 "name": "Dante Trader Jr.",
@@ -1182,12 +1196,6 @@
                 "pos": "TE",
                 "status": "Questionable",
                 "detail": "Ankle"
-              },
-              {
-                "name": "Chop Robinson",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Knee"
               }
             ],
             "leaders": [
@@ -1255,7 +1263,7 @@
                 "d": "Coach Jeff Hafley and GM Jon-Eric Sullivan are building the Dolphins in the image of their former employer.",
                 "url": "https://www.espn.com/nfl/story/_/id/50784567/dolphins-hafley-willis-green-bay-packers-return",
                 "video": false,
-                "at": "2026-12-16T11:31:49Z"
+                "at": "2026-12-17T11:00:15Z"
               },
               {
                 "h": "TD of the year? How Luther Burden III thrilled Bears fans",
@@ -1314,6 +1322,13 @@
             },
             "key": [
               {
+                "name": "Christian Watson",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Undisclosed",
+                "why": "Team leader in receiving"
+              },
+              {
                 "name": "Lukas Van Ness",
                 "pos": "DE",
                 "status": "Questionable",
@@ -1329,28 +1344,28 @@
                 "detail": "Surgery"
               },
               {
-                "name": "Brandon Cisse",
-                "pos": "CB",
-                "status": "Out",
-                "detail": "Sprain"
+                "name": "Warren Brinson",
+                "pos": "DT",
+                "status": "Injured Reserve",
+                "detail": "Groin"
               },
               {
-                "name": "Lukas Van Ness",
-                "pos": "DE",
+                "name": "Christian Watson",
+                "pos": "WR",
                 "status": "Questionable",
-                "detail": "Toe"
-              },
-              {
-                "name": "Micah Parsons",
-                "pos": "DE",
-                "status": "Questionable",
-                "detail": "Knee"
+                "detail": "Undisclosed"
               },
               {
                 "name": "Josh Jacobs",
                 "pos": "RB",
                 "status": "Questionable",
                 "detail": "Finger"
+              },
+              {
+                "name": "Lukas Van Ness",
+                "pos": "DE",
+                "status": "Questionable",
+                "detail": "Toe"
               }
             ],
             "leaders": [
@@ -1414,6 +1429,13 @@
             ],
             "news": [
               {
+                "h": "Why Packers want Jordan Love to run -- at least a bit more",
+                "d": "Love has been posting great passing numbers but hasn't let loose with his legs -- yet.",
+                "url": "https://www.espn.com/nfl/story/_/id/50803260/green-bay-packers-jordan-love-run-miami-dolphins",
+                "video": false,
+                "at": "2026-12-17T13:51:01Z"
+              },
+              {
                 "h": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
                 "d": "Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
                 "url": "https://www.espn.com/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills",
@@ -1425,14 +1447,7 @@
                 "d": "Coach Jeff Hafley and GM Jon-Eric Sullivan are building the Dolphins in the image of their former employer.",
                 "url": "https://www.espn.com/nfl/story/_/id/50784567/dolphins-hafley-willis-green-bay-packers-return",
                 "video": false,
-                "at": "2026-12-16T11:31:49Z"
-              },
-              {
-                "h": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
-                "d": "Packers tight end Tucker Kraft suffered a torn MCL in his left knee that might require surgery, a source told ESPN.",
-                "url": "https://www.espn.com/nfl/story/_/id/50781948/packers-te-tucker-kraft-significant-mcl-tear",
-                "video": false,
-                "at": "2026-12-14T22:17:15Z"
+                "at": "2026-12-17T11:00:15Z"
               }
             ]
           }
@@ -1469,7 +1484,7 @@
         "mlHome": "-104"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           56.7,
           43
@@ -1527,6 +1542,12 @@
                 "detail": "Fracture"
               },
               {
+                "name": "Seth McGowan",
+                "pos": "RB",
+                "status": "Questionable",
+                "detail": "Hamstring"
+              },
+              {
                 "name": "Arden Key",
                 "pos": "DE",
                 "status": "Questionable",
@@ -1543,12 +1564,6 @@
                 "pos": "TE",
                 "status": "Questionable",
                 "detail": "Hamstring"
-              },
-              {
-                "name": "Ashton Dulin",
-                "pos": "WR",
-                "status": "Questionable",
-                "detail": "Toe"
               }
             ],
             "leaders": [
@@ -1623,7 +1638,7 @@
                 "d": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
                 "url": "https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury",
                 "video": false,
-                "at": "2026-12-17T00:40:35Z"
+                "at": "2026-12-17T14:32:12Z"
               },
               {
                 "h": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
@@ -1673,16 +1688,26 @@
                 18
               ]
             },
-            "key": [
-              {
-                "name": "Tony Pollard",
-                "pos": "RB",
-                "status": "Questionable",
-                "detail": "Ankle",
-                "why": "Team leader in rushing"
-              }
-            ],
+            "key": [],
             "injuries": [
+              {
+                "name": "Tommy Townsend",
+                "pos": "P",
+                "status": "Injured Reserve",
+                "detail": "Knee"
+              },
+              {
+                "name": "James Williams Sr.",
+                "pos": "LB",
+                "status": "Injured Reserve",
+                "detail": "Groin"
+              },
+              {
+                "name": "Peter Skoronski",
+                "pos": "G",
+                "status": "Injured Reserve",
+                "detail": "Hamstring"
+              },
               {
                 "name": "John Franklin-Myers",
                 "pos": "DE",
@@ -1694,24 +1719,6 @@
                 "pos": "S",
                 "status": "Questionable",
                 "detail": "Fracture"
-              },
-              {
-                "name": "Tony Pollard",
-                "pos": "RB",
-                "status": "Questionable",
-                "detail": "Ankle"
-              },
-              {
-                "name": "Truman Jones",
-                "pos": "DE",
-                "status": "Questionable",
-                "detail": "Hamstring"
-              },
-              {
-                "name": "Dan Moore Jr.",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Biceps"
               }
             ],
             "leaders": [
@@ -1738,7 +1745,7 @@
               {
                 "cat": "Tackles",
                 "name": "Anthony Hill Jr.",
-                "value": "122"
+                "value": "123"
               }
             ],
             "form": [
@@ -1775,11 +1782,18 @@
             ],
             "news": [
               {
+                "h": "Titans lobbying for Carnell Tate to win OROY",
+                "d": "Turron Davenport explains how the Titans are campaigning for WR Carnell Tate to win the Offensive Rookie of the Year award.",
+                "url": "https://www.espn.com/video/clip/_/id/50804756/titans-lobbying-carnell-tate-win-oroy",
+                "video": true,
+                "at": "2026-12-17T02:03:06Z"
+              },
+              {
                 "h": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
                 "d": "Carnell Tate acknowledged that he \"took it personally\" when critics doubted his ability earlier this year, adding that he \"kept receipts.\"",
                 "url": "https://www.espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts",
                 "video": false,
-                "at": "2026-12-16T20:53:22Z"
+                "at": "2026-12-17T11:28:24Z"
               },
               {
                 "h": "NFL suspends Lions safety Chuck Clark one game without pay",
@@ -1787,13 +1801,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game",
                 "video": false,
                 "at": "2026-12-14T21:32:21Z"
-              },
-              {
-                "h": "Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
-                "d": "— Jameson Williams dropped a perfect pass, which Jared Goff lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
-                "url": "http://www.espn.com/nfl/recap?gameId=401873117",
-                "video": false,
-                "at": "2026-12-13T21:53:32Z"
               }
             ]
           }
@@ -1823,17 +1830,17 @@
       "info": {
         "venue": "MetLife Stadium",
         "city": "East Rutherford",
-        "weather": "44° Intermittent clouds",
+        "weather": "44° Mostly sunny",
         "spread": "NYG -3",
         "total": 41.5,
         "mlAway": "+127",
         "mlHome": "-150"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
-          38.4,
-          61.2
+          37.5,
+          62.2
         ],
         "edges": [
           "Browns offense (26th in scoring) vs Giants defense (20th in points allowed): even matchup.",
@@ -1881,18 +1888,18 @@
             },
             "key": [
               {
-                "name": "Harold Fannin Jr.",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Groin",
-                "why": "Team leader in receiving"
-              },
-              {
                 "name": "Quinshon Judkins",
                 "pos": "RB",
                 "status": "Questionable",
                 "detail": "Concussion",
                 "why": "Team leader in rushing"
+              },
+              {
+                "name": "Harold Fannin Jr.",
+                "pos": "TE",
+                "status": "Questionable",
+                "detail": "Groin",
+                "why": "Team leader in receiving"
               }
             ],
             "injuries": [
@@ -1903,16 +1910,16 @@
                 "detail": "Concussion"
               },
               {
-                "name": "Harold Fannin Jr.",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Groin"
-              },
-              {
                 "name": "Quinshon Judkins",
                 "pos": "RB",
                 "status": "Questionable",
                 "detail": "Concussion"
+              },
+              {
+                "name": "Harold Fannin Jr.",
+                "pos": "TE",
+                "status": "Questionable",
+                "detail": "Groin"
               },
               {
                 "name": "Isaiah McGuire",
@@ -2054,20 +2061,20 @@
               {
                 "name": "Bryan Hudson",
                 "pos": "C",
-                "status": "Doubtful",
-                "detail": "Sprain"
-              },
-              {
-                "name": "Francis Mauigoa",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Shoulder"
+                "status": "Out",
+                "detail": "Surgery"
               },
               {
                 "name": "Xavier Gipson",
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Knee"
+              },
+              {
+                "name": "Francis Mauigoa",
+                "pos": "OT",
+                "status": "Questionable",
+                "detail": "Shoulder"
               },
               {
                 "name": "Darnell Mooney",
@@ -2143,6 +2150,13 @@
             ],
             "news": [
               {
+                "h": "Giants making changes ahead of showdown with Browns",
+                "d": "Jordan Raanan breaks down the personnel adjustments the Giants are making ahead of Week 15.",
+                "url": "https://www.espn.com/video/clip/_/id/50806725/giants-making-changes-ahead-showdown-browns",
+                "video": true,
+                "at": "2026-12-17T13:34:07Z"
+              },
+              {
                 "h": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
                 "d": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
                 "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles",
@@ -2155,13 +2169,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50780405/giants-malik-nabers-week-14-stitches-finger-concern",
                 "video": false,
                 "at": "2026-12-14T17:12:17Z"
-              },
-              {
-                "h": "How the Giants loss to Seahawks affects NFC East battle",
-                "d": "Jordan Raanan breaks down the NFC East battle after the Giants fall to Seattle.",
-                "url": "https://www.espn.com/video/clip/_/id/50780344/how-giants-loss-seahawks-affects-nfc-east-battle",
-                "video": true,
-                "at": "2026-12-14T14:52:22Z"
               }
             ]
           }
@@ -2171,7 +2178,7 @@
       "prob": 58,
       "source": "DraftKings",
       "kalshi": [
-        41,
+        42,
         59
       ],
       "note": "Browns 8-5, Giants 7-5-1. Last week: Browns beat the Falcons 27-13; Giants lost to the Seahawks 38-10. Kalshi has the Giants at 59%."
@@ -2191,14 +2198,14 @@
       "info": {
         "venue": "Acrisure Stadium",
         "city": "Pittsburgh",
-        "weather": "43° Mostly cloudy",
+        "weather": "44° Intermittent clouds",
         "spread": "PIT -2.5",
         "total": 39.5,
-        "mlAway": "+116",
-        "mlHome": "-137"
+        "mlAway": "+115",
+        "mlHome": "-136"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           32.3,
           67.5
@@ -2249,13 +2256,6 @@
             },
             "key": [
               {
-                "name": "Lamar Jackson",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Surgery",
-                "why": "Quarterback"
-              },
-              {
                 "name": "Zay Flowers",
                 "pos": "WR",
                 "status": "Questionable",
@@ -2271,10 +2271,16 @@
                 "detail": "Groin"
               },
               {
-                "name": "Lamar Jackson",
-                "pos": "QB",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
+                "name": "Zay Flowers",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Foot"
+              },
+              {
+                "name": "Nate Wiggins",
+                "pos": "CB",
+                "status": "Questionable",
+                "detail": "Concussion"
               },
               {
                 "name": "Trey Hendrickson",
@@ -2287,12 +2293,6 @@
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Knee"
-              },
-              {
-                "name": "Zay Flowers",
-                "pos": "WR",
-                "status": "Questionable",
-                "detail": "Foot"
               }
             ],
             "leaders": [
@@ -2360,7 +2360,7 @@
                 "d": "Jamison Hensley reports on Baltimore's opportunity to change the narrative against the Steelers.",
                 "url": "https://www.espn.com/video/clip/_/id/50802654/ravens-look-make-statement-rivalry-matchup",
                 "video": true,
-                "at": "2026-12-16T22:17:32Z"
+                "at": "2026-12-17T14:32:19Z"
               },
               {
                 "h": "Will Lamar Jackson play again this season?",
@@ -2420,16 +2420,16 @@
             "key": [],
             "injuries": [
               {
+                "name": "Mason McCormick",
+                "pos": "G",
+                "status": "Injured Reserve",
+                "detail": "Dislocated"
+              },
+              {
                 "name": "Travis Homer",
                 "pos": "RB",
                 "status": "Injured Reserve",
                 "detail": "Ankle"
-              },
-              {
-                "name": "Zach Frazier",
-                "pos": "C",
-                "status": "Doubtful",
-                "detail": "Knee"
               },
               {
                 "name": "Chris Boswell",
@@ -2438,13 +2438,13 @@
                 "detail": "Back"
               },
               {
-                "name": "Cole Holcomb",
-                "pos": "LB",
+                "name": "Zach Frazier",
+                "pos": "C",
                 "status": "Questionable",
                 "detail": "Knee"
               },
               {
-                "name": "Jack Sawyer",
+                "name": "Cole Holcomb",
                 "pos": "LB",
                 "status": "Questionable",
                 "detail": "Knee"
@@ -2536,7 +2536,7 @@
         }
       },
       "pick": "PIT",
-      "prob": 56,
+      "prob": 55,
       "source": "DraftKings",
       "kalshi": [
         43,
@@ -2559,14 +2559,14 @@
       "info": {
         "venue": "Raymond James Stadium",
         "city": "Tampa",
-        "weather": "61° Intermittent clouds",
+        "weather": "63° Intermittent clouds",
         "spread": "TB -6.5",
         "total": 42.5,
-        "mlAway": "+261",
-        "mlHome": "-322"
+        "mlAway": "+268",
+        "mlHome": "-333"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           22.4,
           77.5
@@ -2615,19 +2615,27 @@
                 31
               ]
             },
-            "key": [],
+            "key": [
+              {
+                "name": "Pete Werner",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Hamstring",
+                "why": "Team leader in tackles"
+              }
+            ],
             "injuries": [
+              {
+                "name": "Barion Brown",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Knee"
+              },
               {
                 "name": "Jalen Moreno-Cropper",
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Concussion"
-              },
-              {
-                "name": "Quincy Riley",
-                "pos": "CB",
-                "status": "Questionable",
-                "detail": "Back"
               },
               {
                 "name": "Kaden Elliss",
@@ -2636,16 +2644,16 @@
                 "detail": "Hamstring"
               },
               {
-                "name": "Kelvin Banks Jr.",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Toe"
-              },
-              {
-                "name": "Isaiah Stalbird",
+                "name": "Pete Werner",
                 "pos": "LB",
                 "status": "Questionable",
-                "detail": "Illness"
+                "detail": "Hamstring"
+              },
+              {
+                "name": "Charlie Smyth",
+                "pos": "PK",
+                "status": "Questionable",
+                "detail": "Hip"
               }
             ],
             "leaders": [
@@ -2709,18 +2717,18 @@
             ],
             "news": [
               {
+                "h": "All good news for Tyler Shough",
+                "d": "Katherine Terrell on the latest regarding Tyler Shough's recovery from his shoulder injury.",
+                "url": "https://www.espn.com/video/clip/_/id/50809453/all-good-news-tyler-shough",
+                "video": true,
+                "at": "2026-12-17T15:10:06Z"
+              },
+              {
                 "h": "Saints QB Tyler Shough says shoulder responding well, mum on return",
                 "d": "Saints QB Tyler Shough said his shoulder has been responding well to treatment but it's too early to say if he can avoid getting season-ending surgery.",
                 "url": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
                 "video": false,
                 "at": "2026-12-16T01:23:54Z"
-              },
-              {
-                "h": "Saints suffer another lost season after defeat to Panthers",
-                "d": "Katherine Terrell details the disappointment of the Saints players after being eliminated from postseason contention.",
-                "url": "https://www.espn.com/video/clip/_/id/50780929/saints-suffer-another-lost-season-defeat-panthers",
-                "video": true,
-                "at": "2026-12-14T16:05:40Z"
               },
               {
                 "h": "Saints' Cameron Jordan on playoff drought: 'Feels like we failed the city'",
@@ -2781,12 +2789,6 @@
             ],
             "injuries": [
               {
-                "name": "Anthony Nelson",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Knee"
-              },
-              {
                 "name": "Bucky Irving",
                 "pos": "RB",
                 "status": "Questionable",
@@ -2799,16 +2801,22 @@
                 "detail": "Ankle"
               },
               {
-                "name": "Justin Skule",
-                "pos": "OT",
-                "status": "Questionable",
-                "detail": "Calf"
-              },
-              {
                 "name": "Alex Anzalone",
                 "pos": "LB",
                 "status": "Questionable",
                 "detail": "Soreness"
+              },
+              {
+                "name": "Anthony Nelson",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Knee"
+              },
+              {
+                "name": "Justin Skule",
+                "pos": "OT",
+                "status": "Questionable",
+                "detail": "Calf"
               }
             ],
             "leaders": [
@@ -2897,7 +2905,7 @@
         }
       },
       "pick": "TB",
-      "prob": 73,
+      "prob": 74,
       "source": "DraftKings",
       "kalshi": [
         28,
@@ -2920,14 +2928,14 @@
       "info": {
         "venue": "Northwest Stadium",
         "city": "Landover",
-        "weather": "47° Partly sunny",
+        "weather": "45° Mostly sunny",
         "spread": "WSH -5.5",
         "total": 41.5,
-        "mlAway": "+201",
-        "mlHome": "-243"
+        "mlAway": "+209",
+        "mlHome": "-254"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           22.1,
           77.7
@@ -3070,6 +3078,13 @@
             ],
             "news": [
               {
+                "h": "Who were the best blocking wide receivers in NFL history?",
+                "d": "Who were the best blocking wide receivers in NFL history?",
+                "url": "https://www.espn.com/video/clip/_/id/50810650/who-were-best-blocking-wide-receivers-nfl-history",
+                "video": true,
+                "at": "2026-12-17T18:00:46Z"
+              },
+              {
                 "h": "Andy Dalton to remain Falcons' starter despite loss, another playoff-less year",
                 "d": "Andy Dalton will remain the Falcons' starter next weekend against the Commanders.",
                 "url": "https://www.espn.com/nfl/story/_/id/50774125/qb-andy-dalton-remain-starter-falcons",
@@ -3127,6 +3142,12 @@
             "key": [],
             "injuries": [
               {
+                "name": "Antonio Williams",
+                "pos": "WR",
+                "status": "Questionable",
+                "detail": "Surgery"
+              },
+              {
                 "name": "Amik Robertson",
                 "pos": "CB",
                 "status": "Questionable",
@@ -3149,12 +3170,6 @@
                 "pos": "LB",
                 "status": "Questionable",
                 "detail": "Ankle"
-              },
-              {
-                "name": "K'Lavon Chaisson",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Knee"
               }
             ],
             "leaders": [
@@ -3218,6 +3233,13 @@
             ],
             "news": [
               {
+                "h": "Antonio Williams returns to practice after surgery",
+                "d": "John Keim reports on Antonio Williams returning to Commanders' practice after surgery.",
+                "url": "https://www.espn.com/video/clip/_/id/50804214/antonio-williams-returns-practice-surgery",
+                "video": true,
+                "at": "2026-12-17T01:03:56Z"
+              },
+              {
                 "h": "How the Commanders have found their run game",
                 "d": "John Keim details how the Commanders have been able to find success in their run game recently.",
                 "url": "https://www.espn.com/video/clip/_/id/50792096/how-commanders-found-their-run-game",
@@ -3230,26 +3252,19 @@
                 "url": "https://www.espn.com/video/clip/_/id/50790994/sonny-styles-joins-mcafee-details-adjustment-college-nfl",
                 "video": true,
                 "at": "2026-12-15T19:22:07Z"
-              },
-              {
-                "h": "Commanders encouraged by WR Brandon Aiyuk's progress; he 'on the cusp'",
-                "d": "Commanders coach Dan Quinn said WR Brandon Aiyuk's \"right on the cusp\" of returning but stopped short of saying when he'll be on the active roster.",
-                "url": "https://www.espn.com/nfl/story/_/id/50783198/commanders-encouraged-wr-brandon-aiyuk-progress",
-                "video": false,
-                "at": "2026-12-14T22:59:41Z"
               }
             ]
           }
         }
       },
       "pick": "WAS",
-      "prob": 68,
+      "prob": 69,
       "source": "DraftKings",
       "kalshi": [
         31,
-        70
+        71
       ],
-      "note": "Falcons 3-10, Commanders 6-6-1. Last week: Falcons lost to the Browns 27-13; Commanders beat the Texans 22-19. Kalshi has the Commanders at 70%."
+      "note": "Falcons 3-10, Commanders 6-6-1. Last week: Falcons lost to the Browns 27-13; Commanders beat the Texans 22-19. Kalshi has the Commanders at 71%."
     },
     {
       "id": "w15-cin-car",
@@ -3269,11 +3284,11 @@
         "weather": "52° Mostly sunny",
         "spread": "CIN -3.5",
         "total": 55.5,
-        "mlAway": "-194",
-        "mlHome": "+163"
+        "mlAway": "-196",
+        "mlHome": "+164"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           62.1,
           37.6
@@ -3416,6 +3431,13 @@
             ],
             "news": [
               {
+                "h": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+                "d": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+                "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
+                "video": true,
+                "at": "2026-12-17T18:21:51Z"
+              },
+              {
                 "h": "How Creed is taking over the Cincinnati Bengals' locker room",
                 "d": "Before and after Cincinnati's big Week 14 win over Kansas City, hit songs from the band who rose to prominence in the mid 2000s served as the Bengals' soundtrack.",
                 "url": "https://www.espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem",
@@ -3428,13 +3450,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense",
                 "video": false,
                 "at": "2026-12-15T13:25:44Z"
-              },
-              {
-                "h": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
-                "d": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
-                "url": "https://www.espn.com/video/clip/_/id/50779921/domonique-foxworth-upset-officiating-bengals-chiefs",
-                "video": true,
-                "at": "2026-12-14T14:12:24Z"
               }
             ]
           },
@@ -3477,20 +3492,18 @@
                 5
               ]
             },
-            "key": [
-              {
-                "name": "Devin Lloyd",
-                "pos": "LB",
-                "status": "Out",
-                "detail": "Strain",
-                "why": "Team leader in tackles"
-              }
-            ],
+            "key": [],
             "injuries": [
               {
-                "name": "Devin Lloyd",
-                "pos": "LB",
-                "status": "Out",
+                "name": "Xavier Legette",
+                "pos": "WR",
+                "status": "Injured Reserve",
+                "detail": "Knee"
+              },
+              {
+                "name": "Jaycee Horn",
+                "pos": "CB",
+                "status": "Injured Reserve",
                 "detail": "Strain"
               },
               {
@@ -3510,12 +3523,6 @@
                 "pos": "DT",
                 "status": "Questionable",
                 "detail": "Calf"
-              },
-              {
-                "name": "Feleipe Franks",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Wrist"
               }
             ],
             "leaders": [
@@ -3579,6 +3586,13 @@
             ],
             "news": [
               {
+                "h": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
+                "d": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
+                "url": "https://www.espn.com/nfl/story/_/id/50808236/carolina-panthers-defense-challenge-bengals-week-15",
+                "video": false,
+                "at": "2026-12-17T17:53:48Z"
+              },
+              {
                 "h": "When will Jaycee Horn return to action?",
                 "d": "Mike Kaye reports on Jaycee Horn's return to Panthers practice following a quad injury in Week 3.",
                 "url": "https://www.espn.com/video/clip/_/id/50802492/when-jaycee-horn-return-action",
@@ -3591,20 +3605,13 @@
                 "url": "https://www.espn.com/espn/story/_/id/50788882/jsn-chuba-hubbard-record-triple-touchdowns-huge-offensive-week-nfl-stars-africa-links",
                 "video": false,
                 "at": "2026-12-15T13:19:55Z"
-              },
-              {
-                "h": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
-                "d": "The Panthers will be without top linebacker Devin Lloyd against MVP candidate quarterback Joe Burrow and the Bengals in Week 15.",
-                "url": "https://www.espn.com/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday",
-                "video": false,
-                "at": "2026-12-14T19:36:52Z"
               }
             ]
           }
         }
       },
       "pick": "CIN",
-      "prob": 63,
+      "prob": 64,
       "source": "DraftKings",
       "kalshi": [
         65,
@@ -3630,11 +3637,11 @@
         "weather": "Indoors",
         "spread": "HOU -3",
         "total": 42.5,
-        "mlAway": "+126",
-        "mlHome": "-149"
+        "mlAway": "+135",
+        "mlHome": "-160"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           45.4,
           54.2
@@ -3714,18 +3721,6 @@
                 "detail": "Ankle"
               },
               {
-                "name": "Antonio Johnson",
-                "pos": "S",
-                "status": "Questionable",
-                "detail": "Shoulder"
-              },
-              {
-                "name": "Dennis Gardeck",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Neck"
-              },
-              {
                 "name": "Trevor Lawrence",
                 "pos": "QB",
                 "status": "Questionable",
@@ -3736,6 +3731,18 @@
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Sprain"
+              },
+              {
+                "name": "Antonio Johnson",
+                "pos": "S",
+                "status": "Questionable",
+                "detail": "Shoulder"
+              },
+              {
+                "name": "Dennis Gardeck",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Neck"
               }
             ],
             "leaders": [
@@ -3871,6 +3878,18 @@
             ],
             "injuries": [
               {
+                "name": "Reed Blankenship",
+                "pos": "S",
+                "status": "Questionable",
+                "detail": "Shoulder"
+              },
+              {
+                "name": "Marlin Klein",
+                "pos": "TE",
+                "status": "Questionable",
+                "detail": "Concussion"
+              },
+              {
                 "name": "Tank Dell",
                 "pos": "WR",
                 "status": "Questionable",
@@ -3887,18 +3906,6 @@
                 "pos": "DT",
                 "status": "Questionable",
                 "detail": "Hip"
-              },
-              {
-                "name": "Reed Blankenship",
-                "pos": "S",
-                "status": "Questionable",
-                "detail": "Shoulder"
-              },
-              {
-                "name": "Logan Hall",
-                "pos": "DE",
-                "status": "Questionable",
-                "detail": "Knee"
               }
             ],
             "leaders": [
@@ -3925,7 +3932,7 @@
               {
                 "cat": "Tackles",
                 "name": "Reed Blankenship",
-                "value": "78"
+                "value": "77"
               }
             ],
             "form": [
@@ -3987,7 +3994,7 @@
         }
       },
       "pick": "HOU",
-      "prob": 57,
+      "prob": 59,
       "source": "DraftKings",
       "kalshi": [
         43,
@@ -4011,13 +4018,13 @@
         "venue": "State Farm Stadium",
         "city": "Glendale",
         "weather": "Indoors",
-        "spread": "NYJ -4.5",
+        "spread": "NYJ -5.5",
         "total": 43.5,
-        "mlAway": "-213",
-        "mlHome": "+178"
+        "mlAway": "-241",
+        "mlHome": "+199"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           61.1,
           38.6
@@ -4069,22 +4076,22 @@
             "key": [],
             "injuries": [
               {
-                "name": "Blake Freeland",
-                "pos": "OL",
-                "status": "Injured Reserve",
-                "detail": "Back"
-              },
-              {
-                "name": "Anez Cooper",
-                "pos": "G",
-                "status": "Injured Reserve",
-                "detail": "Shoulder"
+                "name": "Tyler Baron",
+                "pos": "DE",
+                "status": "Out",
+                "detail": "Knee"
               },
               {
                 "name": "Max Mitchell",
                 "pos": "OT",
                 "status": "Injured Reserve",
                 "detail": "Concussion"
+              },
+              {
+                "name": "Blake Freeland",
+                "pos": "OL",
+                "status": "Injured Reserve",
+                "detail": "Back"
               },
               {
                 "name": "Adonai Mitchell",
@@ -4323,6 +4330,13 @@
             ],
             "news": [
               {
+                "h": "Cardinals set to start Kedon Slovis",
+                "d": "Josh Weinfuss details the choice to start Kedon Slovis over Carson Beck.",
+                "url": "https://www.espn.com/video/clip/_/id/50810789/cardinals-set-start-kedon-slovis",
+                "video": true,
+                "at": "2026-12-17T18:25:33Z"
+              },
+              {
                 "h": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
                 "d": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
                 "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
@@ -4341,11 +4355,11 @@
         }
       },
       "pick": "NYJ",
-      "prob": 65,
+      "prob": 68,
       "source": "DraftKings",
       "kalshi": [
         68,
-        33
+        32
       ],
       "note": "Jets 4-9, Cardinals 4-9. Last week: Jets lost to the Broncos 24-22. Kalshi has the Jets at 68%."
     },
@@ -4367,11 +4381,11 @@
         "weather": "Indoors",
         "spread": "DEN -7",
         "total": 45.5,
-        "mlAway": "-323",
-        "mlHome": "+262"
+        "mlAway": "-310",
+        "mlHome": "+251"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           82.6,
           17.2
@@ -4435,6 +4449,12 @@
                 "detail": "Hamstring"
               },
               {
+                "name": "Jonathon Cooper",
+                "pos": "LB",
+                "status": "Questionable",
+                "detail": "Ankle"
+              },
+              {
                 "name": "Devon Key",
                 "pos": "S",
                 "status": "Questionable",
@@ -4445,12 +4465,6 @@
                 "pos": "S",
                 "status": "Questionable",
                 "detail": "Personal"
-              },
-              {
-                "name": "Jonathon Cooper",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Ankle"
               }
             ],
             "leaders": [
@@ -4477,7 +4491,7 @@
               {
                 "cat": "Tackles",
                 "name": "Alex Singleton",
-                "value": "149"
+                "value": "150"
               }
             ],
             "form": [
@@ -4514,18 +4528,18 @@
             ],
             "news": [
               {
+                "h": "Four keys to the Denver Broncos finishing the season strong for the playoff push",
+                "d": "The Broncos control their own destiny for the No. 1 seed, but there's plenty up in the air on that quest. Here are four things to watch over the final month.",
+                "url": "https://www.espn.com/nfl/story/_/id/50801003/broncos-four-things-playoffs-bo-nix-run-defense-road-games",
+                "video": false,
+                "at": "2026-12-17T11:43:38Z"
+              },
+              {
                 "h": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
                 "d": "J.K. Dobbins rushed for 47 yards and a touchdown on nine carries in his first game with Jacksonville after getting waived by Denver earlier this month.",
                 "url": "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
                 "video": false,
                 "at": "2026-12-15T07:26:57Z"
-              },
-              {
-                "h": "The reasons for the Broncos' win vs. Jets",
-                "d": "Jeff Legwold reports on the reasons the Broncos were able to pull out a \"great escape\" win against the Jets.",
-                "url": "https://www.espn.com/video/clip/_/id/50776604/the-reasons-broncos-win-vs-jets",
-                "video": true,
-                "at": "2026-12-14T02:11:18Z"
               },
               {
                 "h": "Broncos stun Jets late, win 17th straight one-score game in regular season",
@@ -4677,18 +4691,18 @@
             ],
             "news": [
               {
-                "h": "Raiders fall to Chargers 41-18 amid defensive struggles",
-                "d": "Ryan McFadden on HC Klint Kubiak standing behind DC Rob Leonard despite Raiders' ongoing defensive struggles.",
-                "url": "https://www.espn.com/video/clip/_/id/50780395/raiders-fall-chargers-41-18-amid-defensive-struggles",
-                "video": true,
-                "at": "2026-12-14T14:58:51Z"
-              },
-              {
                 "h": "Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut",
                 "d": "— Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season.",
                 "url": "http://www.espn.com/nfl/recap?gameId=401873118",
                 "video": false,
                 "at": "2026-12-14T01:57:32Z"
+              },
+              {
+                "h": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
+                "d": "The Las Vegas running back has had an impressive season as a receiver. But can he improve on the ground?",
+                "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+                "video": false,
+                "at": "2026-12-12T11:25:24Z"
               }
             ]
           }
@@ -4721,11 +4735,11 @@
         "weather": "73° Intermittent clouds",
         "spread": "LAR -3.5",
         "total": 51.5,
-        "mlAway": "+159",
-        "mlHome": "-190"
+        "mlAway": "+158",
+        "mlHome": "-188"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           30.9,
           68.9
@@ -4789,16 +4803,16 @@
                 "detail": "Shoulder"
               },
               {
-                "name": "Jake Ferguson",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Sprain"
-              },
-              {
                 "name": "KaVontae Turpin",
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Toe"
+              },
+              {
+                "name": "Jake Ferguson",
+                "pos": "TE",
+                "status": "Questionable",
+                "detail": "Sprain"
               },
               {
                 "name": "Jonathan Mingo",
@@ -4938,10 +4952,16 @@
                 "detail": "Ruptured"
               },
               {
-                "name": "Davante Adams",
-                "pos": "WR",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
+                "name": "Omar Speights",
+                "pos": "LB",
+                "status": "Doubtful",
+                "detail": "Sprain"
+              },
+              {
+                "name": "Josh Wallace",
+                "pos": "CB",
+                "status": "Questionable",
+                "detail": "Hamstring"
               },
               {
                 "name": "Trent McDuffie",
@@ -4954,12 +4974,6 @@
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Chest"
-              },
-              {
-                "name": "Kyren Williams",
-                "pos": "RB",
-                "status": "Questionable",
-                "detail": "Toe"
               }
             ],
             "leaders": [
@@ -5074,11 +5088,11 @@
         "weather": "Indoors",
         "spread": "MIN -4.5",
         "total": 44.5,
-        "mlAway": "+178",
-        "mlHome": "-213"
+        "mlAway": "+179",
+        "mlHome": "-215"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           49.7,
           49.9
@@ -5134,21 +5148,20 @@
                 "status": "Suspension",
                 "detail": "Suspension",
                 "why": "Team leader in tackles"
-              },
-              {
-                "name": "Jahmyr Gibbs",
-                "pos": "RB",
-                "status": "Questionable",
-                "detail": "Sprain",
-                "why": "Team leader in rushing"
               }
             ],
             "injuries": [
               {
-                "name": "Chuck Clark",
+                "name": "Thomas Harper",
                 "pos": "S",
-                "status": "Suspension",
-                "detail": "Suspension"
+                "status": "Injured Reserve",
+                "detail": "Ankle"
+              },
+              {
+                "name": "Giovanni Manu",
+                "pos": "OT",
+                "status": "Out",
+                "detail": "Surgery"
               },
               {
                 "name": "Devin Cochran",
@@ -5157,22 +5170,16 @@
                 "detail": "Knee"
               },
               {
+                "name": "Chuck Clark",
+                "pos": "S",
+                "status": "Suspension",
+                "detail": "Suspension"
+              },
+              {
                 "name": "Sione Vaki",
                 "pos": "RB",
                 "status": "Questionable",
                 "detail": "Concussion"
-              },
-              {
-                "name": "Jahmyr Gibbs",
-                "pos": "RB",
-                "status": "Questionable",
-                "detail": "Sprain"
-              },
-              {
-                "name": "Ennis Rakestraw Jr.",
-                "pos": "CB",
-                "status": "Questionable",
-                "detail": "Shoulder"
               }
             ],
             "leaders": [
@@ -5236,11 +5243,18 @@
             ],
             "news": [
               {
+                "h": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+                "d": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+                "url": "https://www.espn.com/video/clip/_/id/50809814/lions-vikings-contingent-jahmyr-gibbs-availability",
+                "video": true,
+                "at": "2026-12-17T16:13:39Z"
+              },
+              {
                 "h": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
                 "d": "Lions safety Chuck Clark's one-game suspension for unsportsmanlike conduct has been upheld by hearing officer Ron Rivera, the NFL announced Wednesday.",
                 "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld",
                 "video": false,
-                "at": "2026-12-16T18:52:42Z"
+                "at": "2026-12-17T11:47:49Z"
               },
               {
                 "h": "NFL suspends Lions safety Chuck Clark one game without pay",
@@ -5248,13 +5262,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game",
                 "video": false,
                 "at": "2026-12-14T21:32:21Z"
-              },
-              {
-                "h": "Lions right tackle Miller to miss six weeks with knee injury",
-                "d": "Lions rookie right tackle Blake Miller will miss six weeks with a knee injury sustained in Sunday's 31-24 win over Tennessee, coach Dan Campbell said Monday.",
-                "url": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-                "video": false,
-                "at": "2026-12-14T20:29:21Z"
               }
             ]
           },
@@ -5326,16 +5333,16 @@
                 "detail": "Surgery"
               },
               {
-                "name": "T.J. Hockenson",
-                "pos": "TE",
-                "status": "Questionable",
-                "detail": "Illness"
-              },
-              {
                 "name": "Myles Price",
                 "pos": "WR",
                 "status": "Questionable",
                 "detail": "Groin"
+              },
+              {
+                "name": "T.J. Hockenson",
+                "pos": "TE",
+                "status": "Questionable",
+                "detail": "Illness"
               }
             ],
             "leaders": [
@@ -5399,38 +5406,38 @@
             ],
             "news": [
               {
+                "h": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+                "d": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+                "url": "https://www.espn.com/video/clip/_/id/50809814/lions-vikings-contingent-jahmyr-gibbs-availability",
+                "video": true,
+                "at": "2026-12-17T16:13:39Z"
+              },
+              {
+                "h": "The Vikings got Kirk Cousins for games like SNF vs. Lions",
+                "d": "Minnesota hopes he generates more success against good teams than he did in his first stint with the team.",
+                "url": "https://www.espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions",
+                "video": false,
+                "at": "2026-12-17T15:01:26Z"
+              },
+              {
                 "h": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
                 "d": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
                 "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show",
                 "video": false,
                 "at": "2026-12-16T23:52:50Z"
-              },
-              {
-                "h": "Will Blake Cashman be offered a new contract?",
-                "d": "Kevin Seifert reports on the upcoming contract situation with LB Blake Cashman.",
-                "url": "https://www.espn.com/video/clip/_/id/50802439/will-blake-cashman-offered-new-contract",
-                "video": true,
-                "at": "2026-12-16T21:53:12Z"
-              },
-              {
-                "h": "Vikings LB Blake Cashman acknowledges frustration with contract situation",
-                "d": "Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is \"frustrated\" that he hasn't received one yet, with his deal set to expire after this season.",
-                "url": "https://www.espn.com/nfl/story/_/id/50783904/minnesota-vikings-blake-cashman-frustrated-contract-situation",
-                "video": false,
-                "at": "2026-12-15T03:40:33Z"
               }
             ]
           }
         }
       },
       "pick": "MIN",
-      "prob": 65,
+      "prob": 66,
       "source": "DraftKings",
       "kalshi": [
         35,
-        66
+        67
       ],
-      "note": "Lions 10-3, Vikings 10-3. Last week: Lions beat the Titans 31-24; Vikings beat the Patriots 10-9. Kalshi has the Vikings at 66%."
+      "note": "Lions 10-3, Vikings 10-3. Last week: Lions beat the Titans 31-24; Vikings beat the Patriots 10-9. Kalshi has the Vikings at 67%."
     },
     {
       "id": "w15-ne-kc",
@@ -5447,14 +5454,14 @@
       "info": {
         "venue": "Arrowhead Stadium",
         "city": "Kansas City",
-        "weather": "53° Intermittent clouds",
+        "weather": "54° Intermittent clouds",
         "spread": "KC -10.5",
         "total": 37.5,
-        "mlAway": "+460",
-        "mlHome": "-630"
+        "mlAway": "+425",
+        "mlHome": "-566"
       },
       "report": {
-        "updated": "2026-12-17T00:54:25.608Z",
+        "updated": "2026-12-17T18:38:00.251Z",
         "fpi": [
           14,
           85.9
@@ -5605,6 +5612,13 @@
             ],
             "news": [
               {
+                "h": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+                "d": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+                "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+                "video": false,
+                "at": "2026-12-17T04:55:42Z"
+              },
+              {
                 "h": "Why the Pats chose Henderson over Brown for final roster spot",
                 "d": "Mike Reiss details why the Patriots chose RB TreVeyon Henderson over WR A.J. Brown for their final return-from-IR roster spot.",
                 "url": "https://www.espn.com/video/clip/_/id/50803975/why-pats-chose-henderson-brown-final-roster-spot",
@@ -5617,13 +5631,6 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
                 "video": false,
                 "at": "2026-12-16T21:44:48Z"
-              },
-              {
-                "h": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
-                "d": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
-                "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
-                "video": false,
-                "at": "2026-12-15T21:45:45Z"
               }
             ]
           },
@@ -5695,16 +5702,16 @@
                 "detail": "Surgery"
               },
               {
-                "name": "Omarr Norman-Lott",
-                "pos": "DT",
-                "status": "Questionable",
-                "detail": "Knee"
-              },
-              {
                 "name": "Patrick Mahomes",
                 "pos": "QB",
                 "status": "Questionable",
                 "detail": "Strain"
+              },
+              {
+                "name": "Omarr Norman-Lott",
+                "pos": "DT",
+                "status": "Questionable",
+                "detail": "Knee"
               }
             ],
             "leaders": [
@@ -5768,6 +5775,13 @@
             ],
             "news": [
               {
+                "h": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
+                "d": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
+                "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes",
+                "video": true,
+                "at": "2026-12-17T15:03:04Z"
+              },
+              {
                 "h": "Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals",
                 "d": "Patrick Mahomes said the Chiefs must show they can be more disciplined, especially if they are in another tight road game.",
                 "url": "https://www.espn.com/nfl/story/_/id/50782656/chiefs-penalties-bengals-loss-andy-reid",
@@ -5780,20 +5794,13 @@
                 "url": "https://www.espn.com/video/clip/_/id/50780874/afc-fear-chiefs-in-years-past",
                 "video": true,
                 "at": "2026-12-14T16:05:23Z"
-              },
-              {
-                "h": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
-                "d": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
-                "url": "https://www.espn.com/video/clip/_/id/50779921/domonique-foxworth-upset-officiating-bengals-chiefs",
-                "video": true,
-                "at": "2026-12-14T14:12:24Z"
               }
             ]
           }
         }
       },
       "pick": "KC",
-      "prob": 83,
+      "prob": 82,
       "source": "DraftKings",
       "kalshi": [
         17,
@@ -5862,7 +5869,7 @@
           "BAL"
         ]
       ],
-      "note": "The two likeliest underdogs: Titans 49%, Ravens 44%. Small stake only."
+      "note": "The two likeliest underdogs: Titans 49%, Ravens 45%. Small stake only."
     }
   ],
   "tickets": [],
@@ -5877,23 +5884,23 @@
       "legs": [
         {
           "game": "w15-sf-lac",
-          "team": "LAC",
-          "player": "Ladd McConkey",
-          "bet": "40+ receiving yards",
-          "prob": 76,
-          "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-40",
+          "team": "SF",
+          "player": "George Kittle",
+          "bet": "30+ receiving yards",
+          "prob": 79,
+          "ticker": "KXNFLRECYDS-26DEC17SFLAC-SFGKITTLE85-30",
           "result": null,
-          "why": "Team leader in receiving: 36 REC, 533 YDS, 4 TD."
+          "why": "Team leader in receiving: 55 REC, 724 YDS, 10 TD."
         },
         {
           "game": "w15-sf-lac",
-          "team": "SF",
-          "player": "George Kittle",
-          "bet": "3+ receptions",
-          "prob": 79,
-          "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
+          "team": "LAC",
+          "player": "Ladd McConkey",
+          "bet": "40+ receiving yards",
+          "prob": 77,
+          "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-40",
           "result": null,
-          "why": "Team leader in receiving: 55 REC, 724 YDS, 10 TD."
+          "why": "Team leader in receiving: 36 REC, 533 YDS, 4 TD."
         },
         {
           "game": "w15-sf-lac",
@@ -5911,23 +5918,33 @@
       "auto": true,
       "key": "mix-safe",
       "games": [
+        "w15-chi-buf",
         "w15-sea-phi",
-        "w15-atl-was",
-        "w15-den-lv"
+        "w15-atl-was"
       ],
       "name": "Saturday safe bet",
       "tag": "Safe",
       "note": "Three Kalshi player props near 80% each, each from a different game.",
       "legs": [
         {
-          "game": "w15-sea-phi",
-          "team": "SEA",
-          "player": "Jaxon Smith-Njigba",
-          "bet": "60+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-60",
+          "game": "w15-chi-buf",
+          "team": "BUF",
+          "player": "Khalil Shakir",
+          "bet": "30+ receiving yards",
+          "prob": 79,
+          "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30",
           "result": null,
-          "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD."
+          "why": "Team leader in receiving: 55 REC, 730 YDS, 3 TD."
+        },
+        {
+          "game": "w15-sea-phi",
+          "team": "PHI",
+          "player": "DeVonta Smith",
+          "bet": "30+ receiving yards",
+          "prob": 81,
+          "ticker": "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-30",
+          "result": null,
+          "why": "Team leader in receiving: 46 REC, 611 YDS, 5 TD."
         },
         {
           "game": "w15-atl-was",
@@ -5938,16 +5955,6 @@
           "ticker": "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-50",
           "result": null,
           "why": "Team leader in receiving: 72 REC, 1,123 YDS, 3 TD."
-        },
-        {
-          "game": "w15-den-lv",
-          "team": "DEN",
-          "player": "Jaylen Waddle",
-          "bet": "20+ receiving yards",
-          "prob": 81,
-          "ticker": "KXNFLRECYDS-26DEC20DENLV-DENJWADDLE17-20",
-          "result": null,
-          "why": "Team leader in receiving: 47 REC, 552 YDS, 2 TD."
         }
       ]
     },
@@ -5955,54 +5962,54 @@
       "auto": true,
       "key": "mix-medium",
       "games": [
+        "w15-atl-was",
         "w15-chi-buf",
-        "w15-cin-car",
-        "w15-sea-phi",
-        "w15-atl-was"
+        "w15-bal-pit",
+        "w15-dal-la"
       ],
-      "name": "Saturday medium bet",
+      "name": "Sunday medium bet",
       "tag": "Medium",
       "note": "Four Kalshi player props near 70% each, each from a different game.",
       "legs": [
-        {
-          "game": "w15-chi-buf",
-          "team": "CHI",
-          "player": "D'Andre Swift",
-          "bet": "10+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIDSWIFT4-10",
-          "result": null,
-          "why": "Team leader in rushing: 189 CAR, 727 YDS, 11 TD."
-        },
-        {
-          "game": "w15-cin-car",
-          "team": "CIN",
-          "player": "Ja'Marr Chase",
-          "bet": "70+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC20CINCAR-CINJCHASE1-70",
-          "result": null,
-          "why": "Team leader in receiving: 89 REC, 1,176 YDS, 7 TD."
-        },
-        {
-          "game": "w15-sea-phi",
-          "team": "PHI",
-          "player": "DeVonta Smith",
-          "bet": "40+ receiving yards",
-          "prob": 71,
-          "ticker": "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-40",
-          "result": null,
-          "why": "Team leader in receiving: 46 REC, 611 YDS, 5 TD."
-        },
         {
           "game": "w15-atl-was",
           "team": "ATL",
           "player": "Drake London",
           "bet": "60+ receiving yards",
-          "prob": 69,
+          "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60",
           "result": null,
           "why": "Team leader in receiving: 72 REC, 1,123 YDS, 3 TD."
+        },
+        {
+          "game": "w15-chi-buf",
+          "team": "CHI",
+          "player": "D'Andre Swift",
+          "bet": "10+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIDSWIFT4-10",
+          "result": null,
+          "why": "Team leader in rushing: 189 CAR, 727 YDS, 11 TD."
+        },
+        {
+          "game": "w15-bal-pit",
+          "team": "PIT",
+          "player": "Jaylen Warren",
+          "bet": "10+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC20BALPIT-PITJWARREN30-10",
+          "result": null,
+          "why": "Team leader in rushing: 186 CAR, 898 YDS, 2 TD."
+        },
+        {
+          "game": "w15-dal-la",
+          "team": "DAL",
+          "player": "CeeDee Lamb",
+          "bet": "70+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC20DALLAR-DALCLAMB88-70",
+          "result": null,
+          "why": "Team leader in receiving: 100 REC, 1,341 YDS, 10 TD."
         }
       ]
     },
@@ -6011,7 +6018,7 @@
       "key": "mix-payout",
       "games": [
         "w15-sea-phi",
-        "w15-jac-hou"
+        "w15-cle-nyg"
       ],
       "name": "Saturday high payout",
       "tag": "High payout",
@@ -6028,14 +6035,54 @@
           "why": "Team leader in receiving: 46 REC, 611 YDS, 5 TD."
         },
         {
-          "game": "w15-jac-hou",
-          "team": "HOU",
-          "player": "Woody Marks",
-          "bet": "20+ receiving yards",
+          "game": "w15-cle-nyg",
+          "team": "NYG",
+          "player": "Cam Skattebo",
+          "bet": "10+ receiving yards",
           "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC20JACHOU-HOUWMARKS4-20",
+          "ticker": "KXNFLRECYDS-26DEC20CLENYG-NYGCSKATTEBO44-10",
           "result": null,
-          "why": "Team leader in rushing: 137 CAR, 489 YDS, 2 TD."
+          "why": "Team leader in rushing: 154 CAR, 628 YDS, 4 TD."
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "w15-ne-kc",
+      "game": "w15-ne-kc",
+      "name": "Patriots at Chiefs",
+      "tag": "Mon · Safe",
+      "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
+      "legs": [
+        {
+          "game": "w15-ne-kc",
+          "team": "NE",
+          "player": "DeMario Douglas",
+          "bet": "10+ receiving yards",
+          "prob": 73,
+          "ticker": "KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10",
+          "result": null,
+          "why": "Team leader in receiving: 42 REC, 583 YDS, 4 TD."
+        },
+        {
+          "game": "w15-ne-kc",
+          "team": "KC",
+          "player": "Kenneth Walker III",
+          "bet": "60+ rushing yards",
+          "prob": 78,
+          "ticker": "KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-60",
+          "result": null,
+          "why": "Team leader in rushing: 198 CAR, 991 YDS, 8 TD."
+        },
+        {
+          "game": "w15-ne-kc",
+          "team": "KC",
+          "player": "Rashee Rice",
+          "bet": "20+ receiving yards",
+          "prob": 73,
+          "ticker": "KXNFLRECYDS-26DEC21NEKC-KCRRICE4-20",
+          "result": null,
+          "why": ""
         }
       ]
     }
@@ -6062,11 +6109,11 @@
       "prob": 79,
       "result": null
     },
-    "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-30": {
+    "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-60": {
       "game": "w15-sea-phi",
-      "player": "DeVonta Smith",
-      "bet": "30+ receiving yards",
-      "prob": 81,
+      "player": "Jaxon Smith-Njigba",
+      "bet": "60+ receiving yards",
+      "prob": 80,
       "result": null
     },
     "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-50": {
@@ -6076,24 +6123,17 @@
       "prob": 79,
       "result": null
     },
-    "KXNFLRECYDS-26DEC20INDTEN-TENCTATE14-50": {
-      "game": "w15-ind-ten",
-      "player": "Carnell Tate",
-      "bet": "50+ receiving yards",
-      "prob": 79,
+    "KXNFLRECYDS-26DEC20DENLV-DENJWADDLE17-20": {
+      "game": "w15-den-lv",
+      "player": "Jaylen Waddle",
+      "bet": "20+ receiving yards",
+      "prob": 81,
       "result": null
     },
     "KXNFLRECYDS-26DEC19CHIBUF-CHIDSWIFT4-10": {
       "game": "w15-chi-buf",
       "player": "D'Andre Swift",
       "bet": "10+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60": {
-      "game": "w15-atl-was",
-      "player": "Drake London",
-      "bet": "60+ receiving yards",
       "prob": 70,
       "result": null
     },
@@ -6104,10 +6144,17 @@
       "prob": 70,
       "result": null
     },
-    "KXNFLRECYDS-26DEC20BALPIT-PITJWARREN30-10": {
-      "game": "w15-bal-pit",
-      "player": "Jaylen Warren",
-      "bet": "10+ receiving yards",
+    "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-40": {
+      "game": "w15-sea-phi",
+      "player": "DeVonta Smith",
+      "bet": "40+ receiving yards",
+      "prob": 71,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60": {
+      "game": "w15-atl-was",
+      "player": "Drake London",
+      "bet": "60+ receiving yards",
       "prob": 69,
       "result": null
     },
@@ -6118,39 +6165,74 @@
       "prob": 40,
       "result": null
     },
-    "KXNFLRECYDS-26DEC20DENLV-LVBBOWERS89-70": {
-      "game": "w15-den-lv",
-      "player": "Brock Bowers",
-      "bet": "70+ receiving yards",
-      "prob": 40,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-60": {
-      "game": "w15-sea-phi",
-      "player": "Jaxon Smith-Njigba",
-      "bet": "60+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC20DENLV-DENJWADDLE17-20": {
-      "game": "w15-den-lv",
-      "player": "Jaylen Waddle",
-      "bet": "20+ receiving yards",
-      "prob": 81,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-40": {
-      "game": "w15-sea-phi",
-      "player": "DeVonta Smith",
-      "bet": "40+ receiving yards",
-      "prob": 71,
-      "result": null
-    },
     "KXNFLRECYDS-26DEC20JACHOU-HOUWMARKS4-20": {
       "game": "w15-jac-hou",
       "player": "Woody Marks",
       "bet": "20+ receiving yards",
       "prob": 40,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC17SFLAC-SFGKITTLE85-30": {
+      "game": "w15-sf-lac",
+      "player": "George Kittle",
+      "bet": "30+ receiving yards",
+      "prob": 79,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30": {
+      "game": "w15-chi-buf",
+      "player": "Khalil Shakir",
+      "bet": "30+ receiving yards",
+      "prob": 79,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC19SEAPHI-PHIDSMITH6-30": {
+      "game": "w15-sea-phi",
+      "player": "DeVonta Smith",
+      "bet": "30+ receiving yards",
+      "prob": 81,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20BALPIT-PITJWARREN30-10": {
+      "game": "w15-bal-pit",
+      "player": "Jaylen Warren",
+      "bet": "10+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20DALLAR-DALCLAMB88-70": {
+      "game": "w15-dal-la",
+      "player": "CeeDee Lamb",
+      "bet": "70+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20CLENYG-NYGCSKATTEBO44-10": {
+      "game": "w15-cle-nyg",
+      "player": "Cam Skattebo",
+      "bet": "10+ receiving yards",
+      "prob": 40,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10": {
+      "game": "w15-ne-kc",
+      "player": "DeMario Douglas",
+      "bet": "10+ receiving yards",
+      "prob": 73,
+      "result": null
+    },
+    "KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-60": {
+      "game": "w15-ne-kc",
+      "player": "Kenneth Walker III",
+      "bet": "60+ rushing yards",
+      "prob": 78,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC21NEKC-KCRRICE4-20": {
+      "game": "w15-ne-kc",
+      "player": "Rashee Rice",
+      "bet": "20+ receiving yards",
+      "prob": 73,
       "result": null
     }
   }
