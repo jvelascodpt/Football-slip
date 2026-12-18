@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Thu Dec 17, 2:45 PM PT",
-  "refreshed": "Thu Dec 17, 2:45 PM PT",
+  "refreshed": "Thu Dec 17, 10:49 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -11,7 +11,7 @@
       "home": "LAC",
       "start": "2026-12-18T01:15:00.000Z",
       "kick": "Thu 5:15 PM",
-      "status": "upcoming",
+      "status": "final",
       "record": [
         "12-1",
         "2-11"
@@ -355,7 +355,11 @@
         82,
         19
       ],
-      "note": "49ers 12-1, Chargers 2-11. Last week: 49ers beat the Rams 27-12; Chargers beat the Raiders 41-18. Kalshi has the 49ers at 82%."
+      "note": "49ers 12-1, Chargers 2-11. Last week: 49ers beat the Rams 27-12; Chargers beat the Raiders 41-18. Kalshi has the 49ers at 82%.",
+      "score": [
+        31,
+        21
+      ]
     },
     {
       "id": "w15-sea-phi",
@@ -5860,8 +5864,9 @@
           "bet": "15+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-15",
-          "result": null,
-          "why": "Team leader in rushing: 171 CAR, 787 YDS, 11 TD."
+          "result": "hit",
+          "why": "Team leader in rushing: 171 CAR, 787 YDS, 11 TD.",
+          "actual": 113
         },
         {
           "game": "w15-sf-lac",
@@ -5870,8 +5875,9 @@
           "bet": "30+ receiving yards",
           "prob": 83,
           "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30",
-          "result": null,
-          "why": "Team leader in receiving: 36 REC, 533 YDS, 4 TD."
+          "result": "hit",
+          "why": "Team leader in receiving: 36 REC, 533 YDS, 4 TD.",
+          "actual": 33
         },
         {
           "game": "w15-sf-lac",
@@ -5880,8 +5886,9 @@
           "bet": "3+ receptions",
           "prob": 78,
           "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 724 YDS, 10 TD."
+          "result": "hit",
+          "why": "Team leader in receiving: 55 REC, 724 YDS, 10 TD.",
+          "actual": 4
         }
       ]
     },
@@ -6064,21 +6071,27 @@
       "player": "George Kittle",
       "bet": "30+ receiving yards",
       "prob": 79,
-      "result": null
+      "result": "hit",
+      "actual": 38,
+      "played": true
     },
     "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-40": {
       "game": "w15-sf-lac",
       "player": "Ladd McConkey",
       "bet": "40+ receiving yards",
       "prob": 77,
-      "result": null
+      "result": "miss",
+      "actual": 33,
+      "played": true
     },
     "KXNFLRSHYDS-26DEC17SFLAC-SFCMCCAFFREY23-40": {
       "game": "w15-sf-lac",
       "player": "Christian McCaffrey",
       "bet": "40+ rushing yards",
       "prob": 79,
-      "result": null
+      "result": "miss",
+      "actual": 39,
+      "played": true
     },
     "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30": {
       "game": "w15-chi-buf",
@@ -6169,21 +6182,27 @@
       "player": "Christian McCaffrey",
       "bet": "15+ receiving yards",
       "prob": 80,
-      "result": null
+      "result": "hit",
+      "actual": 113,
+      "played": true
     },
     "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30": {
       "game": "w15-sf-lac",
       "player": "Ladd McConkey",
       "bet": "30+ receiving yards",
       "prob": 83,
-      "result": null
+      "result": "hit",
+      "actual": 33,
+      "played": true
     },
     "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3": {
       "game": "w15-sf-lac",
       "player": "George Kittle",
       "bet": "3+ receptions",
       "prob": 78,
-      "result": null
+      "result": "hit",
+      "actual": 4,
+      "played": true
     },
     "KXNFLRECYDS-26DEC20INDTEN-TENCTATE14-50": {
       "game": "w15-ind-ten",
