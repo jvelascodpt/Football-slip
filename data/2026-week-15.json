@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Sat Dec 19, 2:03 PM PT",
-  "refreshed": "Sat Dec 19, 2:03 PM PT",
+  "refreshed": "Sat Dec 19, 3:11 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -714,10 +714,10 @@
       "kick": "Sat 2:00 PM",
       "status": "live",
       "score": [
-        0,
-        0
+        6,
+        10
       ],
-      "live": "1st qtr 15:00"
+      "live": "2nd qtr 0:11"
     },
     {
       "id": "w15-chi-buf",
@@ -6010,7 +6010,7 @@
           "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-80",
           "result": null,
           "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD.",
-          "live": 70
+          "live": 54
         },
         {
           "game": "w15-atl-was",
@@ -6054,7 +6054,7 @@
           "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120",
           "result": null,
           "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD.",
-          "live": 43
+          "live": 20
         },
         {
           "game": "w15-cle-nyg",
@@ -6104,8 +6104,8 @@
       "bet": "80+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 70,
-      "liveAt": "2026-12-19T22:03:33.533Z"
+      "live": 54,
+      "liveAt": "2026-12-19T23:11:19.710Z"
     },
     "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60": {
       "game": "w15-atl-was",
@@ -6127,8 +6127,8 @@
       "bet": "120+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 43,
-      "liveAt": "2026-12-19T22:03:33.533Z"
+      "live": 20,
+      "liveAt": "2026-12-19T23:11:19.710Z"
     },
     "KXNFLRECYDS-26DEC20CLENYG-CLEHFANNIN44-60": {
       "game": "w15-cle-nyg",
