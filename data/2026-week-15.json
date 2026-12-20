@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Sat Dec 19, 2:03 PM PT",
-  "refreshed": "Sat Dec 19, 3:11 PM PT",
+  "refreshed": "Sat Dec 19, 5:59 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -712,12 +712,11 @@
       "note": "Seahawks 8-5, Eagles 4-9. Last week: Seahawks beat the Giants 38-10; Eagles lost to the Colts 27-0. Kalshi has the Seahawks at 85%.",
       "start": "2026-12-19T22:00:00.000Z",
       "kick": "Sat 2:00 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        6,
-        10
-      ],
-      "live": "2nd qtr 0:11"
+        25,
+        17
+      ]
     },
     {
       "id": "w15-chi-buf",
@@ -726,7 +725,7 @@
       "home": "BUF",
       "start": "2026-12-20T01:20:00.000Z",
       "kick": "Sat 5:20 PM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "11-2",
         "11-2"
@@ -1078,7 +1077,12 @@
         38,
         63
       ],
-      "note": "Bears 11-2, Bills 11-2. Last week: Bears beat the Dolphins 29-23; Bills beat the Packers 40-37. Kalshi has the Bills at 63%."
+      "note": "Bears 11-2, Bills 11-2. Last week: Bears beat the Dolphins 29-23; Bills beat the Packers 40-37. Kalshi has the Bills at 63%.",
+      "score": [
+        14,
+        6
+      ],
+      "live": "1st qtr 1:56"
     },
     {
       "id": "w15-mia-gb",
@@ -5853,47 +5857,93 @@
   "props": [
     {
       "auto": true,
-      "key": "mix-safe",
+      "key": "mix-medium~2",
       "games": [
-        "w15-jac-hou",
-        "w15-chi-buf",
-        "w15-atl-was"
+        "w15-atl-was",
+        "w15-mia-gb",
+        "w15-no-tb",
+        "w15-bal-pit"
       ],
-      "name": "Sunday safe bet",
-      "tag": "Safe",
-      "note": "Three Kalshi player props near 80% each, each from a different game.",
+      "name": "Sunday medium bet",
+      "tag": "Medium · take 2",
+      "note": "Four Kalshi player props near 70% each, each from a different game. Take 2: take 1 busted.",
       "legs": [
         {
-          "game": "w15-jac-hou",
-          "team": "JAC",
-          "player": "Parker Washington",
-          "bet": "25+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC20JACHOU-JACPWASHINGTON11-25",
-          "result": null,
-          "why": "Team leader in receiving: 44 REC, 748 YDS, 6 TD."
-        },
-        {
-          "game": "w15-chi-buf",
-          "team": "BUF",
-          "player": "Khalil Shakir",
-          "bet": "30+ receiving yards",
-          "prob": 79,
-          "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30",
-          "result": null,
-          "why": "Team leader in receiving: 55 REC, 730 YDS, 3 TD."
-        },
-        {
           "game": "w15-atl-was",
-          "team": "WAS",
-          "player": "Stefon Diggs",
-          "bet": "25+ receiving yards",
-          "prob": 79,
-          "ticker": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-25",
+          "team": "ATL",
+          "player": "Drake London",
+          "bet": "60+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60",
           "result": null,
-          "why": "Team leader in receiving: 54 REC, 575 YDS, 6 TD."
+          "why": "Team leader in receiving: 72 REC, 1,123 YDS, 3 TD."
+        },
+        {
+          "game": "w15-mia-gb",
+          "team": "MIA",
+          "player": "Caleb Douglas",
+          "bet": "30+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC20MIAGB-MIACDOUGLAS7-30",
+          "result": null,
+          "why": "Team leader in receiving: 34 REC, 550 YDS, 3 TD."
+        },
+        {
+          "game": "w15-no-tb",
+          "team": "TB",
+          "player": "Emeka Egbuka",
+          "bet": "30+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC20NOTB-TBEEGBUKA2-30",
+          "result": null,
+          "why": "Team leader in receiving: 50 REC, 466 YDS, 3 TD."
+        },
+        {
+          "game": "w15-bal-pit",
+          "team": "PIT",
+          "player": "DK Metcalf",
+          "bet": "30+ receiving yards",
+          "prob": 71,
+          "ticker": "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-30",
+          "result": null,
+          "why": "Team leader in receiving: 46 REC, 620 YDS, 3 TD."
         }
-      ]
+      ],
+      "round": 2
+    },
+    {
+      "auto": true,
+      "key": "mix-payout~2",
+      "games": [
+        "w15-cin-car",
+        "w15-dal-la"
+      ],
+      "name": "Sunday high payout",
+      "tag": "High payout · take 2",
+      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only. Take 2: take 1 busted.",
+      "legs": [
+        {
+          "game": "w15-cin-car",
+          "team": "CIN",
+          "player": "Ja'Marr Chase",
+          "bet": "110+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC20CINCAR-CINJCHASE1-110",
+          "result": null,
+          "why": "Team leader in receiving: 89 REC, 1,176 YDS, 7 TD."
+        },
+        {
+          "game": "w15-dal-la",
+          "team": "DAL",
+          "player": "Javonte Williams",
+          "bet": "15+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC20DALLAR-DALJWILLIAMS33-15",
+          "result": null,
+          "why": "Team leader in rushing: 231 CAR, 892 YDS, 12 TD."
+        }
+      ],
+      "round": 2
     },
     {
       "auto": true,
@@ -5980,6 +6030,51 @@
     },
     {
       "auto": true,
+      "key": "mix-safe",
+      "games": [
+        "w15-jac-hou",
+        "w15-chi-buf",
+        "w15-atl-was"
+      ],
+      "name": "Sunday safe bet",
+      "tag": "Safe",
+      "note": "Three Kalshi player props near 80% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w15-jac-hou",
+          "team": "JAC",
+          "player": "Parker Washington",
+          "bet": "25+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC20JACHOU-JACPWASHINGTON11-25",
+          "result": null,
+          "why": "Team leader in receiving: 44 REC, 748 YDS, 6 TD."
+        },
+        {
+          "game": "w15-chi-buf",
+          "team": "BUF",
+          "player": "Khalil Shakir",
+          "bet": "30+ receiving yards",
+          "prob": 79,
+          "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30",
+          "result": null,
+          "why": "Team leader in receiving: 55 REC, 730 YDS, 3 TD.",
+          "live": 79
+        },
+        {
+          "game": "w15-atl-was",
+          "team": "WAS",
+          "player": "Stefon Diggs",
+          "bet": "25+ receiving yards",
+          "prob": 79,
+          "ticker": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-25",
+          "result": null,
+          "why": "Team leader in receiving: 54 REC, 575 YDS, 6 TD."
+        }
+      ]
+    },
+    {
+      "auto": true,
       "key": "mix-medium",
       "games": [
         "w15-chi-buf",
@@ -5999,7 +6094,8 @@
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIDSWIFT4-10",
           "result": null,
-          "why": "Team leader in rushing: 189 CAR, 727 YDS, 11 TD."
+          "why": "Team leader in rushing: 189 CAR, 727 YDS, 11 TD.",
+          "live": 100
         },
         {
           "game": "w15-sea-phi",
@@ -6008,9 +6104,9 @@
           "bet": "80+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-80",
-          "result": null,
+          "result": "miss",
           "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD.",
-          "live": 54
+          "actual": 65
         },
         {
           "game": "w15-atl-was",
@@ -6052,9 +6148,9 @@
           "bet": "120+ receiving yards",
           "prob": 40,
           "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120",
-          "result": null,
+          "result": "miss",
           "why": "Team leader in receiving: 95 REC, 1,548 YDS, 14 TD.",
-          "live": 20
+          "actual": 65
         },
         {
           "game": "w15-cle-nyg",
@@ -6096,16 +6192,19 @@
       "player": "D'Andre Swift",
       "bet": "10+ receiving yards",
       "prob": 70,
-      "result": null
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-20T01:59:28.871Z"
     },
     "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-80": {
       "game": "w15-sea-phi",
       "player": "Jaxon Smith-Njigba",
       "bet": "80+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 54,
-      "liveAt": "2026-12-19T23:11:19.710Z"
+      "result": "miss",
+      "liveAt": "2026-12-19T23:11:19.710Z",
+      "actual": 65,
+      "played": true
     },
     "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60": {
       "game": "w15-atl-was",
@@ -6126,9 +6225,10 @@
       "player": "Jaxon Smith-Njigba",
       "bet": "120+ receiving yards",
       "prob": 40,
-      "result": null,
-      "live": 20,
-      "liveAt": "2026-12-19T23:11:19.710Z"
+      "result": "miss",
+      "liveAt": "2026-12-19T23:11:19.710Z",
+      "actual": 65,
+      "played": true
     },
     "KXNFLRECYDS-26DEC20CLENYG-CLEHFANNIN44-60": {
       "game": "w15-cle-nyg",
@@ -6190,7 +6290,9 @@
       "player": "Khalil Shakir",
       "bet": "30+ receiving yards",
       "prob": 79,
-      "result": null
+      "result": null,
+      "live": 79,
+      "liveAt": "2026-12-20T01:59:28.871Z"
     },
     "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-25": {
       "game": "w15-atl-was",
@@ -6204,6 +6306,41 @@
       "player": "Rhamondre Stevenson",
       "bet": "25+ rushing yards",
       "prob": 82,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20MIAGB-MIACDOUGLAS7-30": {
+      "game": "w15-mia-gb",
+      "player": "Caleb Douglas",
+      "bet": "30+ receiving yards",
+      "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20NOTB-TBEEGBUKA2-30": {
+      "game": "w15-no-tb",
+      "player": "Emeka Egbuka",
+      "bet": "30+ receiving yards",
+      "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-30": {
+      "game": "w15-bal-pit",
+      "player": "DK Metcalf",
+      "bet": "30+ receiving yards",
+      "prob": 71,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20CINCAR-CINJCHASE1-110": {
+      "game": "w15-cin-car",
+      "player": "Ja'Marr Chase",
+      "bet": "110+ receiving yards",
+      "prob": 40,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC20DALLAR-DALJWILLIAMS33-15": {
+      "game": "w15-dal-la",
+      "player": "Javonte Williams",
+      "bet": "15+ receiving yards",
+      "prob": 40,
       "result": null
     }
   }
