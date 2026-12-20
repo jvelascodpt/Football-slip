@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Sat Dec 19, 2:03 PM PT",
-  "refreshed": "Sat Dec 19, 5:59 PM PT",
+  "refreshed": "Sat Dec 19, 9:14 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -725,7 +725,7 @@
       "home": "BUF",
       "start": "2026-12-20T01:20:00.000Z",
       "kick": "Sat 5:20 PM",
-      "status": "live",
+      "status": "final",
       "record": [
         "11-2",
         "11-2"
@@ -1079,10 +1079,9 @@
       ],
       "note": "Bears 11-2, Bills 11-2. Last week: Bears beat the Dolphins 29-23; Bills beat the Packers 40-37. Kalshi has the Bills at 63%.",
       "score": [
-        14,
-        6
-      ],
-      "live": "1st qtr 1:56"
+        28,
+        34
+      ]
     },
     {
       "id": "w15-mia-gb",
@@ -6057,9 +6056,9 @@
           "bet": "30+ receiving yards",
           "prob": 79,
           "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 55 REC, 730 YDS, 3 TD.",
-          "live": 79
+          "actual": 130
         },
         {
           "game": "w15-atl-was",
@@ -6093,9 +6092,9 @@
           "bet": "10+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIDSWIFT4-10",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 189 CAR, 727 YDS, 11 TD.",
-          "live": 100
+          "actual": 40
         },
         {
           "game": "w15-sea-phi",
@@ -6192,9 +6191,10 @@
       "player": "D'Andre Swift",
       "bet": "10+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-20T01:59:28.871Z"
+      "result": "hit",
+      "liveAt": "2026-12-20T01:59:28.871Z",
+      "actual": 40,
+      "played": true
     },
     "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-80": {
       "game": "w15-sea-phi",
@@ -6290,9 +6290,10 @@
       "player": "Khalil Shakir",
       "bet": "30+ receiving yards",
       "prob": 79,
-      "result": null,
-      "live": 79,
-      "liveAt": "2026-12-20T01:59:28.871Z"
+      "result": "hit",
+      "liveAt": "2026-12-20T01:59:28.871Z",
+      "actual": 130,
+      "played": true
     },
     "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-25": {
       "game": "w15-atl-was",
