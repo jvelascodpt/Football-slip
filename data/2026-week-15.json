@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Sun Dec 20, 2:18 PM PT",
-  "refreshed": "Sun Dec 20, 3:43 PM PT",
+  "refreshed": "Sun Dec 20, 3:58 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -4408,9 +4408,9 @@
       "status": "live",
       "score": [
         35,
-        7
+        14
       ],
-      "live": "4th qtr 10:17"
+      "live": "4th qtr 4:22"
     },
     {
       "id": "w15-den-lv",
@@ -4774,9 +4774,9 @@
       "status": "live",
       "score": [
         24,
-        27
+        30
       ],
-      "live": "3rd qtr 0:26"
+      "live": "4th qtr 9:50"
     },
     {
       "id": "w15-dal-la",
@@ -5139,10 +5139,10 @@
       "kick": "Sun 1:25 PM",
       "status": "live",
       "score": [
-        13,
-        23
+        20,
+        30
       ],
-      "live": "4th qtr 14:26"
+      "live": "4th qtr 5:13"
     },
     {
       "id": "w15-det-min",
@@ -6413,7 +6413,7 @@
       "prob": 71,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-20T23:43:35.202Z"
+      "liveAt": "2026-12-20T23:58:06.057Z"
     },
     "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120": {
       "game": "w15-sea-phi",
