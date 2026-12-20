@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Sun Dec 20, 9:55 AM PT",
-  "refreshed": "Sun Dec 20, 9:55 AM PT",
+  "refreshed": "Sun Dec 20, 10:17 AM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -1090,7 +1090,7 @@
       "home": "GB",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "1-12",
         "7-6"
@@ -1449,7 +1449,12 @@
         12,
         88
       ],
-      "note": "Dolphins 1-12, Packers 7-6. Last week: Dolphins lost to the Bears 29-23; Packers lost to the Bills 40-37. Kalshi has the Packers at 88%."
+      "note": "Dolphins 1-12, Packers 7-6. Last week: Dolphins lost to the Bears 29-23; Packers lost to the Bills 40-37. Kalshi has the Packers at 88%.",
+      "score": [
+        0,
+        0
+      ],
+      "live": "1st qtr 7:12"
     },
     {
       "id": "w15-ind-ten",
@@ -1458,7 +1463,7 @@
       "home": "TEN",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "4-9",
         "2-11"
@@ -1810,7 +1815,12 @@
         46,
         55
       ],
-      "note": "Colts 4-9, Titans 2-11. Last week: Colts beat the Eagles 27-0; Titans lost to the Lions 31-24. Close to a coin flip. Kalshi has the Titans at 55%."
+      "note": "Colts 4-9, Titans 2-11. Last week: Colts beat the Eagles 27-0; Titans lost to the Lions 31-24. Close to a coin flip. Kalshi has the Titans at 55%.",
+      "score": [
+        0,
+        7
+      ],
+      "live": "1st qtr 9:04"
     },
     {
       "id": "w15-cle-nyg",
@@ -1819,7 +1829,7 @@
       "home": "NYG",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "8-5",
         "7-5-1"
@@ -2178,7 +2188,12 @@
         44,
         57
       ],
-      "note": "Browns 8-5, Giants 7-5-1. Last week: Browns beat the Falcons 27-13; Giants lost to the Seahawks 38-10. Kalshi has the Giants at 57%."
+      "note": "Browns 8-5, Giants 7-5-1. Last week: Browns beat the Falcons 27-13; Giants lost to the Seahawks 38-10. Kalshi has the Giants at 57%.",
+      "score": [
+        3,
+        0
+      ],
+      "live": "1st qtr 9:22"
     },
     {
       "id": "w15-bal-pit",
@@ -2187,7 +2202,7 @@
       "home": "PIT",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "4-9",
         "8-5"
@@ -2539,7 +2554,12 @@
         44,
         58
       ],
-      "note": "Ravens 4-9, Steelers 8-5. Last week: Ravens lost to the Buccaneers 33-32; Steelers lost to the Jaguars 27-9. Kalshi has the Steelers at 58%."
+      "note": "Ravens 4-9, Steelers 8-5. Last week: Ravens lost to the Buccaneers 33-32; Steelers lost to the Jaguars 27-9. Kalshi has the Steelers at 58%.",
+      "score": [
+        0,
+        0
+      ],
+      "live": "1st qtr 11:32"
     },
     {
       "id": "w15-no-tb",
@@ -2548,7 +2568,7 @@
       "home": "TB",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "3-10",
         "5-8"
@@ -2922,7 +2942,12 @@
         28,
         73
       ],
-      "note": "Saints 3-10, Buccaneers 5-8. Last week: Saints lost to the Panthers 52-35; Buccaneers beat the Ravens 33-32. Kalshi has the Buccaneers at 73%."
+      "note": "Saints 3-10, Buccaneers 5-8. Last week: Saints lost to the Panthers 52-35; Buccaneers beat the Ravens 33-32. Kalshi has the Buccaneers at 73%.",
+      "score": [
+        0,
+        0
+      ],
+      "live": "1st qtr 9:57"
     },
     {
       "id": "w15-atl-was",
@@ -2931,7 +2956,7 @@
       "home": "WAS",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "3-10",
         "6-6-1"
@@ -3291,7 +3316,12 @@
         30,
         71
       ],
-      "note": "Falcons 3-10, Commanders 6-6-1. Last week: Falcons lost to the Browns 27-13; Commanders beat the Texans 22-19. Kalshi has the Commanders at 71%."
+      "note": "Falcons 3-10, Commanders 6-6-1. Last week: Falcons lost to the Browns 27-13; Commanders beat the Texans 22-19. Kalshi has the Commanders at 71%.",
+      "score": [
+        0,
+        0
+      ],
+      "live": "1st qtr 8:50"
     },
     {
       "id": "w15-cin-car",
@@ -3300,7 +3330,7 @@
       "home": "CAR",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "9-4",
         "7-6"
@@ -3659,7 +3689,12 @@
         66,
         35
       ],
-      "note": "Bengals 9-4, Panthers 7-6. Last week: Bengals beat the Chiefs 30-20; Panthers beat the Saints 52-35. Kalshi has the Bengals at 66%."
+      "note": "Bengals 9-4, Panthers 7-6. Last week: Bengals beat the Chiefs 30-20; Panthers beat the Saints 52-35. Kalshi has the Bengals at 66%.",
+      "score": [
+        0,
+        7
+      ],
+      "live": "1st qtr 10:32"
     },
     {
       "id": "w15-jac-hou",
@@ -3668,7 +3703,7 @@
       "home": "HOU",
       "start": "2026-12-20T18:00:00.000Z",
       "kick": "Sun 10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "record": [
         "9-4",
         "5-8"
@@ -4012,7 +4047,12 @@
         36,
         65
       ],
-      "note": "Jaguars 9-4, Texans 5-8. Last week: Jaguars beat the Steelers 27-9; Texans lost to the Commanders 22-19. Kalshi has the Texans at 65%."
+      "note": "Jaguars 9-4, Texans 5-8. Last week: Jaguars beat the Steelers 27-9; Texans lost to the Commanders 22-19. Kalshi has the Texans at 65%.",
+      "score": [
+        0,
+        0
+      ],
+      "live": "1st qtr 8:54"
     },
     {
       "id": "w15-nyj-ari",
@@ -5897,7 +5937,8 @@
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC20NOTB-TBEEGBUKA2-30",
           "result": null,
-          "why": "Team leader in receiving: 50 REC, 466 YDS, 3 TD."
+          "why": "Team leader in receiving: 50 REC, 466 YDS, 3 TD.",
+          "live": 67
         },
         {
           "game": "w15-ind-ten",
@@ -5907,7 +5948,8 @@
           "prob": 71,
           "ticker": "KXNFLRECYDS-26DEC20INDTEN-INDTWARREN84-25",
           "result": null,
-          "why": "Team leader in receiving: 50 REC, 395 YDS, 2 TD."
+          "why": "Team leader in receiving: 50 REC, 395 YDS, 2 TD.",
+          "live": 84
         },
         {
           "game": "w15-mia-gb",
@@ -5917,7 +5959,8 @@
           "prob": 71,
           "ticker": "KXNFLRECYDS-26DEC20MIAGB-MIACDOUGLAS7-30",
           "result": null,
-          "why": "Team leader in receiving: 34 REC, 550 YDS, 3 TD."
+          "why": "Team leader in receiving: 34 REC, 550 YDS, 3 TD.",
+          "live": 72
         },
         {
           "game": "w15-nyj-ari",
@@ -5951,7 +5994,8 @@
           "prob": 40,
           "ticker": "KXNFLRECYDS-26DEC20BALPIT-BALZFLOWERS4-90",
           "result": null,
-          "why": "Team leader in receiving: 66 REC, 999 YDS, 5 TD."
+          "why": "Team leader in receiving: 66 REC, 999 YDS, 5 TD.",
+          "live": 37
         },
         {
           "game": "w15-cin-car",
@@ -5961,7 +6005,8 @@
           "prob": 40,
           "ticker": "KXNFLRECYDS-26DEC20CINCAR-CINJCHASE1-110",
           "result": null,
-          "why": "Team leader in receiving: 89 REC, 1,176 YDS, 7 TD."
+          "why": "Team leader in receiving: 89 REC, 1,176 YDS, 7 TD.",
+          "live": 46
         }
       ],
       "round": 2
@@ -6069,7 +6114,8 @@
           "prob": 80,
           "ticker": "KXNFLRECYDS-26DEC20JACHOU-JACPWASHINGTON11-25",
           "result": null,
-          "why": "Team leader in receiving: 44 REC, 748 YDS, 6 TD."
+          "why": "Team leader in receiving: 44 REC, 748 YDS, 6 TD.",
+          "live": 68
         },
         {
           "game": "w15-chi-buf",
@@ -6090,7 +6136,8 @@
           "prob": 79,
           "ticker": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-25",
           "result": null,
-          "why": "Team leader in receiving: 54 REC, 575 YDS, 6 TD."
+          "why": "Team leader in receiving: 54 REC, 575 YDS, 6 TD.",
+          "live": 75
         }
       ]
     },
@@ -6137,7 +6184,8 @@
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-60",
           "result": null,
-          "why": "Team leader in receiving: 72 REC, 1,123 YDS, 3 TD."
+          "why": "Team leader in receiving: 72 REC, 1,123 YDS, 3 TD.",
+          "live": 63
         },
         {
           "game": "w15-bal-pit",
@@ -6147,7 +6195,8 @@
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC20BALPIT-BALZFLOWERS4-60",
           "result": null,
-          "why": "Team leader in receiving: 66 REC, 999 YDS, 5 TD."
+          "why": "Team leader in receiving: 66 REC, 999 YDS, 5 TD.",
+          "live": 65
         }
       ]
     },
@@ -6181,7 +6230,8 @@
           "prob": 40,
           "ticker": "KXNFLRECYDS-26DEC20CLENYG-CLEHFANNIN44-60",
           "result": null,
-          "why": "Team leader in receiving: 61 REC, 702 YDS, 5 TD."
+          "why": "Team leader in receiving: 61 REC, 702 YDS, 5 TD.",
+          "live": 96
         }
       ]
     }
@@ -6192,35 +6242,45 @@
       "player": "Drake London",
       "bet": "60+ receiving yards",
       "prob": 70,
-      "result": null
+      "result": null,
+      "live": 63,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20MIAGB-MIACDOUGLAS7-30": {
       "game": "w15-mia-gb",
       "player": "Caleb Douglas",
       "bet": "30+ receiving yards",
       "prob": 70,
-      "result": null
+      "result": null,
+      "live": 72,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20NOTB-TBEEGBUKA2-30": {
       "game": "w15-no-tb",
       "player": "Emeka Egbuka",
       "bet": "30+ receiving yards",
       "prob": 70,
-      "result": null
+      "result": null,
+      "live": 67,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-30": {
       "game": "w15-bal-pit",
       "player": "DK Metcalf",
       "bet": "30+ receiving yards",
       "prob": 71,
-      "result": null
+      "result": null,
+      "live": 69,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20CINCAR-CINJCHASE1-110": {
       "game": "w15-cin-car",
       "player": "Ja'Marr Chase",
       "bet": "110+ receiving yards",
       "prob": 40,
-      "result": null
+      "result": null,
+      "live": 46,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20DALLAR-DALJWILLIAMS33-15": {
       "game": "w15-dal-la",
@@ -6282,7 +6342,9 @@
       "player": "Parker Washington",
       "bet": "25+ receiving yards",
       "prob": 80,
-      "result": null
+      "result": null,
+      "live": 68,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-30": {
       "game": "w15-chi-buf",
@@ -6298,7 +6360,9 @@
       "player": "Stefon Diggs",
       "bet": "25+ receiving yards",
       "prob": 79,
-      "result": null
+      "result": null,
+      "live": 75,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC19CHIBUF-CHIDSWIFT4-10": {
       "game": "w15-chi-buf",
@@ -6323,7 +6387,9 @@
       "player": "Zay Flowers",
       "bet": "60+ receiving yards",
       "prob": 70,
-      "result": null
+      "result": null,
+      "live": 65,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120": {
       "game": "w15-sea-phi",
@@ -6339,14 +6405,18 @@
       "player": "Harold Fannin Jr.",
       "bet": "60+ receiving yards",
       "prob": 40,
-      "result": null
+      "result": null,
+      "live": 96,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20INDTEN-INDTWARREN84-25": {
       "game": "w15-ind-ten",
       "player": "Tyler Warren",
       "bet": "25+ receiving yards",
       "prob": 71,
-      "result": null
+      "result": null,
+      "live": 84,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-40": {
       "game": "w15-nyj-ari",
@@ -6360,7 +6430,9 @@
       "player": "Zay Flowers",
       "bet": "90+ receiving yards",
       "prob": 40,
-      "result": null
+      "result": null,
+      "live": 37,
+      "liveAt": "2026-12-20T18:17:26.221Z"
     },
     "KXNFLREC-26DEC21NEKC-NERSTEVENSON38-2": {
       "game": "w15-ne-kc",
