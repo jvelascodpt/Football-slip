@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:15:28.775Z",
+  "updated": "2026-12-20T22:18:57.862Z",
   "weeks": [
     10,
     11,
@@ -13,32 +13,32 @@
   "maxAdj": 6,
   "ml": {
     "50-59": {
-      "n": 17,
-      "hits": 9,
-      "expected": 9.51,
-      "gap": -3,
-      "adj": -0.8
+      "n": 19,
+      "hits": 11,
+      "expected": 10.61,
+      "gap": 2.1,
+      "adj": 0.6
     },
     "60-71": {
-      "n": 27,
+      "n": 30,
       "hits": 16,
-      "expected": 17.68,
-      "gap": -6.2,
-      "adj": -2.2
+      "expected": 19.68,
+      "gap": -12.3,
+      "adj": -4.6
     },
     "85+": {
-      "n": 8,
-      "hits": 8,
-      "expected": 7.03,
+      "n": 9,
+      "hits": 9,
+      "expected": 7.91,
       "gap": 12.1,
-      "adj": 1.7
+      "adj": 1.8
     },
     "72-84": {
-      "n": 22,
+      "n": 23,
       "hits": 18,
-      "expected": 16.95,
-      "gap": 4.8,
-      "adj": 1.5
+      "expected": 17.67,
+      "gap": 1.4,
+      "adj": 0.5
     }
   },
   "props": {
@@ -64,11 +64,11 @@
       "adj": -3.5
     },
     "receiving yards": {
-      "n": 50,
-      "hits": 43,
-      "expected": 35.64,
-      "gap": 14.7,
-      "adj": 6
+      "n": 60,
+      "hits": 48,
+      "expected": 41.95,
+      "gap": 10.1,
+      "adj": 5.5
     },
     "passing touchdowns": {
       "n": 2,
@@ -80,19 +80,19 @@
   },
   "parlays": {
     "Safe three": {
-      "w": 4,
+      "w": 5,
       "l": 2,
-      "expected": 3.48
+      "expected": 4.09
     },
     "Five favorites": {
       "w": 4,
-      "l": 2,
-      "expected": 1.91
+      "l": 3,
+      "expected": 2.27
     },
     "Underdog swing": {
       "w": 1,
-      "l": 8,
-      "expected": 1.52
+      "l": 9,
+      "expected": 1.72
     },
     "Thu night safe bet": {
       "w": 3,
@@ -100,19 +100,19 @@
       "expected": 3.63
     },
     "Weekend safe bet": {
-      "w": 3,
+      "w": 4,
       "l": 1,
-      "expected": 2.04
+      "expected": 2.54
     },
     "Weekend medium bet": {
       "w": 2,
-      "l": 3,
-      "expected": 1.2
+      "l": 4,
+      "expected": 1.45
     },
     "Weekend high payout": {
       "w": 3,
-      "l": 2,
-      "expected": 0.8
+      "l": 3,
+      "expected": 0.96
     },
     "Mon night safe bet": {
       "w": 2,
