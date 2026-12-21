@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Sun Dec 20, 2:18 PM PT",
-  "refreshed": "Sun Dec 20, 3:58 PM PT",
+  "refreshed": "Sun Dec 20, 9:56 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -4405,12 +4405,11 @@
       "note": "Jets 4-9, Cardinals 4-9. Last week: Jets lost to the Broncos 24-22. Kalshi has the Jets at 67%.",
       "start": "2026-12-20T21:05:00.000Z",
       "kick": "Sun 1:05 PM",
-      "status": "live",
+      "status": "final",
       "score": [
         35,
         14
-      ],
-      "live": "4th qtr 4:22"
+      ]
     },
     {
       "id": "w15-den-lv",
@@ -4771,12 +4770,11 @@
       "note": "Broncos 10-3, Raiders 5-8. Last week: Broncos beat the Jets 24-22; Raiders lost to the Chargers 41-18. Kalshi has the Broncos at 74%.",
       "start": "2026-12-20T21:25:00.000Z",
       "kick": "Sun 1:25 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        24,
+        31,
         30
-      ],
-      "live": "4th qtr 9:50"
+      ]
     },
     {
       "id": "w15-dal-la",
@@ -5137,12 +5135,11 @@
       "note": "Cowboys 5-8, Rams 7-6. Last week: Rams lost to the 49ers 27-12. Kalshi has the Rams at 66%.",
       "start": "2026-12-20T21:25:00.000Z",
       "kick": "Sun 1:25 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        20,
+        23,
         30
-      ],
-      "live": "4th qtr 5:13"
+      ]
     },
     {
       "id": "w15-det-min",
@@ -5151,7 +5148,7 @@
       "home": "MIN",
       "start": "2026-12-21T01:20:00.000Z",
       "kick": "Sun 5:20 PM",
-      "status": "upcoming",
+      "status": "final",
       "record": [
         "10-3",
         "10-3"
@@ -5510,7 +5507,11 @@
         37,
         65
       ],
-      "note": "Lions 10-3, Vikings 10-3. Last week: Lions beat the Titans 31-24; Vikings beat the Patriots 10-9. Kalshi has the Vikings at 65%."
+      "note": "Lions 10-3, Vikings 10-3. Last week: Lions beat the Titans 31-24; Vikings beat the Patriots 10-9. Kalshi has the Vikings at 65%.",
+      "score": [
+        27,
+        24
+      ]
     },
     {
       "id": "w15-ne-kc",
@@ -6188,9 +6189,9 @@
           "bet": "40+ receiving yards",
           "prob": 71,
           "ticker": "KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-40",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 62 REC, 812 YDS, 3 TD.",
-          "live": 100
+          "actual": 77
         }
       ],
       "round": 2
@@ -6411,9 +6412,10 @@
       "player": "Garrett Wilson",
       "bet": "40+ receiving yards",
       "prob": 71,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-20T23:58:06.057Z"
+      "result": "hit",
+      "liveAt": "2026-12-20T23:58:06.057Z",
+      "actual": 77,
+      "played": true
     },
     "KXNFLRECYDS-26DEC19SEAPHI-SEAJSMITHNJIGBA11-120": {
       "game": "w15-sea-phi",
