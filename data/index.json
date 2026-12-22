@@ -29,6 +29,11 @@
       "season": 2026,
       "week": 15,
       "file": "2026-week-15.json"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "file": "2026-week-16.json"
     }
   ],
   "schedule": "schedule-2026.json",
