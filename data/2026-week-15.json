@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "updated": "Mon Dec 21, 5:21 PM PT",
-  "refreshed": "Mon Dec 21, 5:21 PM PT",
+  "refreshed": "Mon Dec 21, 11:38 PM PT",
   "games": [
     {
       "id": "w15-sf-lac",
@@ -5879,12 +5879,11 @@
       "note": "Patriots 7-6, Chiefs 9-4. Last week: Patriots lost to the Vikings 10-9; Chiefs lost to the Bengals 30-20. Kalshi has the Chiefs at 84%.",
       "start": "2026-12-22T01:15:00.000Z",
       "kick": "Mon 5:15 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        0,
-        0
-      ],
-      "live": "1st qtr 12:28"
+        23,
+        20
+      ]
     }
   ],
   "parlays": [
@@ -6057,9 +6056,9 @@
           "bet": "20+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-20",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in receiving: 55 REC, 771 YDS, 5 TD.",
-          "live": 84
+          "actual": 62
         },
         {
           "game": "w15-ne-kc",
@@ -6068,9 +6067,9 @@
           "bet": "60+ rushing yards",
           "prob": 79,
           "ticker": "KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-60",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 198 CAR, 991 YDS, 8 TD.",
-          "live": 71
+          "actual": 113
         },
         {
           "game": "w15-ne-kc",
@@ -6079,9 +6078,9 @@
           "bet": "30+ rushing yards",
           "prob": 81,
           "ticker": "KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-30",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 156 CAR, 638 YDS, 5 TD.",
-          "live": 81
+          "actual": 81
         }
       ]
     },
@@ -6282,27 +6281,30 @@
       "player": "Travis Kelce",
       "bet": "20+ receiving yards",
       "prob": 80,
-      "result": null,
-      "live": 84,
-      "liveAt": "2026-12-22T01:21:12.878Z"
+      "result": "hit",
+      "liveAt": "2026-12-22T01:21:12.878Z",
+      "actual": 62,
+      "played": true
     },
     "KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-60": {
       "game": "w15-ne-kc",
       "player": "Kenneth Walker III",
       "bet": "60+ rushing yards",
       "prob": 79,
-      "result": null,
-      "live": 71,
-      "liveAt": "2026-12-22T01:21:12.878Z"
+      "result": "hit",
+      "liveAt": "2026-12-22T01:21:12.878Z",
+      "actual": 113,
+      "played": true
     },
     "KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-30": {
       "game": "w15-ne-kc",
       "player": "Rhamondre Stevenson",
       "bet": "30+ rushing yards",
       "prob": 81,
-      "result": null,
-      "live": 81,
-      "liveAt": "2026-12-22T01:21:12.878Z"
+      "result": "hit",
+      "liveAt": "2026-12-22T01:21:12.878Z",
+      "actual": 81,
+      "played": true
     },
     "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-15": {
       "game": "w15-sf-lac",
