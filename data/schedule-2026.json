@@ -13,32 +13,18 @@
           "city": "Cincinnati"
         },
         {
-          "away": "DEN",
-          "home": "NE",
-          "start": "2027-01-03T05:00:00.000Z",
-          "venue": "Gillette Stadium",
-          "city": "Foxborough"
+          "away": "WAS",
+          "home": "JAC",
+          "start": "2027-01-02T21:30:00.000Z",
+          "venue": "EverBank Stadium",
+          "city": "Jacksonville"
         },
         {
           "away": "KC",
           "home": "LAC",
-          "start": "2027-01-03T05:00:00.000Z",
+          "start": "2027-01-03T01:00:00.000Z",
           "venue": "SoFi Stadium",
           "city": "Inglewood"
-        },
-        {
-          "away": "LA",
-          "home": "TB",
-          "start": "2027-01-03T05:00:00.000Z",
-          "venue": "Raymond James Stadium",
-          "city": "Tampa"
-        },
-        {
-          "away": "WAS",
-          "home": "JAC",
-          "start": "2027-01-03T05:00:00.000Z",
-          "venue": "EverBank Stadium",
-          "city": "Jacksonville"
         },
         {
           "away": "NO",
@@ -83,6 +69,13 @@
           "city": "East Rutherford"
         },
         {
+          "away": "LA",
+          "home": "TB",
+          "start": "2027-01-03T18:00:00.000Z",
+          "venue": "Raymond James Stadium",
+          "city": "Tampa"
+        },
+        {
           "away": "SEA",
           "home": "CAR",
           "start": "2027-01-03T18:00:00.000Z",
@@ -106,9 +99,16 @@
         {
           "away": "PHI",
           "home": "SF",
-          "start": "2027-01-04T01:20:00.000Z",
+          "start": "2027-01-03T21:25:00.000Z",
           "venue": "Levi's Stadium",
           "city": "Santa Clara"
+        },
+        {
+          "away": "DEN",
+          "home": "NE",
+          "start": "2027-01-04T01:20:00.000Z",
+          "venue": "Gillette Stadium",
+          "city": "Foxborough"
         },
         {
           "away": "HOU",
