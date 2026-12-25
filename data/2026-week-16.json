@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Fri Dec 25, 11:27 AM PT",
-  "refreshed": "Fri Dec 25, 11:27 AM PT",
+  "refreshed": "Fri Dec 25, 11:45 AM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -725,7 +725,7 @@
         10,
         7
       ],
-      "live": "Halftime"
+      "live": "3rd qtr 12:10"
     },
     {
       "id": "w16-buf-den",
@@ -6150,7 +6150,7 @@
           "ticker": "KXNFLRECYDS-26DEC25GBCHI-CHIRODUNZE15-30",
           "result": null,
           "why": "Team leader in receiving: 56 REC, 954 YDS, 5 TD.",
-          "live": 46
+          "live": 42
         },
         {
           "game": "w16-gb-chi",
@@ -6161,7 +6161,7 @@
           "ticker": "KXNFLREC-26DEC25GBCHI-GBJJACOBS8-2",
           "result": null,
           "why": "Team leader in rushing: 95 CAR, 307 YDS, 3 TD.",
-          "live": 34
+          "live": 31
         }
       ]
     },
@@ -6244,7 +6244,7 @@
       "prob": 81,
       "result": null,
       "live": 90,
-      "liveAt": "2026-12-25T19:27:48.389Z"
+      "liveAt": "2026-12-25T19:45:44.989Z"
     },
     "KXNFLRECYDS-26DEC25GBCHI-CHIRODUNZE15-30": {
       "game": "w16-gb-chi",
@@ -6252,8 +6252,8 @@
       "bet": "30+ receiving yards",
       "prob": 78,
       "result": null,
-      "live": 46,
-      "liveAt": "2026-12-25T19:27:48.389Z"
+      "live": 42,
+      "liveAt": "2026-12-25T19:45:44.989Z"
     },
     "KXNFLREC-26DEC25GBCHI-GBJJACOBS8-2": {
       "game": "w16-gb-chi",
@@ -6261,8 +6261,8 @@
       "bet": "2+ receptions",
       "prob": 79,
       "result": null,
-      "live": 34,
-      "liveAt": "2026-12-25T19:27:48.389Z"
+      "live": 31,
+      "liveAt": "2026-12-25T19:45:44.989Z"
     },
     "KXNFLRECYDS-26DEC25BUFDEN-BUFKSHAKIR10-25": {
       "game": "w16-buf-den",
