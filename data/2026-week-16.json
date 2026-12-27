@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Sat Dec 26, 2:44 PM PT",
-  "refreshed": "Sat Dec 26, 2:44 PM PT",
+  "refreshed": "Sat Dec 26, 4:56 PM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -1823,12 +1823,11 @@
       "note": "Bengals 9-5, Colts 4-10. Last week: Bengals lost to the Panthers 45-20; Colts lost to the Titans 20-14. Kalshi has the Bengals at 80%.",
       "start": "2026-12-26T21:30:00.000Z",
       "kick": "Sat 1:30 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        17,
-        13
-      ],
-      "live": "2nd qtr 1:00"
+        41,
+        23
+      ]
     },
     {
       "id": "w16-was-min",
@@ -5908,12 +5907,157 @@
   "props": [
     {
       "auto": true,
+      "key": "mix-safe~2",
+      "games": [
+        "w16-lac-mia",
+        "w16-sf-kc",
+        "w16-was-min"
+      ],
+      "name": "Sunday safe bet",
+      "tag": "Safe · take 2",
+      "note": "Three Kalshi player props near 80% each, each from a different game. Take 2: take 1 busted.",
+      "legs": [
+        {
+          "game": "w16-lac-mia",
+          "team": "MIA",
+          "player": "Caleb Douglas",
+          "bet": "20+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20",
+          "result": null,
+          "why": "Team leader in receiving: 35 REC, 576 YDS, 3 TD."
+        },
+        {
+          "game": "w16-sf-kc",
+          "team": "SF",
+          "player": "Christian McCaffrey",
+          "bet": "20+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-20",
+          "result": null,
+          "why": "Team leader in rushing: 186 CAR, 826 YDS, 11 TD."
+        },
+        {
+          "game": "w16-was-min",
+          "team": "WAS",
+          "player": "Stefon Diggs",
+          "bet": "20+ receiving yards",
+          "prob": 81,
+          "ticker": "KXNFLRECYDS-26DEC26WASMIN-WASSDIGGS3-20",
+          "result": null,
+          "why": "Team leader in receiving: 59 REC, 649 YDS, 6 TD."
+        }
+      ],
+      "round": 2
+    },
+    {
+      "auto": true,
+      "key": "mix-medium~2",
+      "games": [
+        "w16-car-pit",
+        "w16-sf-kc",
+        "w16-ari-no",
+        "w16-cle-bal"
+      ],
+      "name": "Sunday medium bet",
+      "tag": "Medium · take 2",
+      "note": "Four Kalshi player props near 70% each, each from a different game. Take 2: take 1 busted.",
+      "legs": [
+        {
+          "game": "w16-car-pit",
+          "team": "CAR",
+          "player": "Tetairoa McMillan",
+          "bet": "50+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
+          "result": null,
+          "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD."
+        },
+        {
+          "game": "w16-sf-kc",
+          "team": "KC",
+          "player": "Kenneth Walker III",
+          "bet": "10+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
+          "result": null,
+          "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD."
+        },
+        {
+          "game": "w16-ari-no",
+          "team": "NO",
+          "player": "Chris Olave",
+          "bet": "50+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50",
+          "result": null,
+          "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD."
+        },
+        {
+          "game": "w16-cle-bal",
+          "team": "BAL",
+          "player": "Zay Flowers",
+          "bet": "50+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-50",
+          "result": null,
+          "why": "Team leader in receiving: 72 REC, 1,043 YDS, 5 TD."
+        }
+      ],
+      "round": 2
+    },
+    {
+      "auto": true,
+      "key": "mix-payout~2",
+      "games": [
+        "w16-car-pit",
+        "w16-sf-kc"
+      ],
+      "name": "Sunday high payout",
+      "tag": "High payout · take 2",
+      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only. Take 2: take 1 busted.",
+      "legs": [
+        {
+          "game": "w16-car-pit",
+          "team": "CAR",
+          "player": "Tetairoa McMillan",
+          "bet": "80+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80",
+          "result": null,
+          "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD."
+        },
+        {
+          "game": "w16-sf-kc",
+          "team": "SF",
+          "player": "Christian McCaffrey",
+          "bet": "50+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-50",
+          "result": null,
+          "why": "Team leader in rushing: 186 CAR, 826 YDS, 11 TD."
+        }
+      ],
+      "round": 2
+    },
+    {
+      "auto": true,
       "key": "w16-nyg-det",
       "game": "w16-nyg-det",
       "name": "Giants at Lions",
       "tag": "Mon · Safe",
       "note": "Safe bet: three Kalshi player props near 80% each, from three different players in this game. Same-game legs are related, so treat the combined chance as rough.",
       "legs": [
+        {
+          "game": "w16-nyg-det",
+          "team": "NYG",
+          "player": "Malik Nabers",
+          "bet": "40+ receiving yards",
+          "prob": 78,
+          "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40",
+          "result": null,
+          "why": "Team leader in receiving: 84 REC, 1,011 YDS, 4 TD."
+        },
         {
           "game": "w16-nyg-det",
           "team": "DET",
@@ -5923,16 +6067,6 @@
           "ticker": "KXNFLREC-26DEC28NYGDET-DETJGIBBS0-3",
           "result": null,
           "why": "Team leader in rushing: 286 CAR, 1,470 YDS, 19 TD."
-        },
-        {
-          "game": "w16-nyg-det",
-          "team": "NYG",
-          "player": "Malik Nabers",
-          "bet": "4+ receptions",
-          "prob": 81,
-          "ticker": "KXNFLREC-26DEC28NYGDET-NYGMNABERS1-4",
-          "result": null,
-          "why": "Team leader in receiving: 84 REC, 1,011 YDS, 4 TD."
         },
         {
           "game": "w16-nyg-det",
@@ -5986,141 +6120,6 @@
           "result": "hit",
           "why": "Team leader in rushing: 192 CAR, 1,080 YDS, 7 TD.",
           "actual": 56
-        }
-      ]
-    },
-    {
-      "auto": true,
-      "key": "mix-safe",
-      "games": [
-        "w16-car-pit",
-        "w16-cin-ind",
-        "w16-was-min"
-      ],
-      "name": "Sunday safe bet",
-      "tag": "Safe",
-      "note": "Three Kalshi player props near 80% each, each from a different game.",
-      "legs": [
-        {
-          "game": "w16-car-pit",
-          "team": "PIT",
-          "player": "DK Metcalf",
-          "bet": "20+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-20",
-          "result": null,
-          "why": "Team leader in receiving: 52 REC, 687 YDS, 3 TD."
-        },
-        {
-          "game": "w16-cin-ind",
-          "team": "CIN",
-          "player": "Ja'Marr Chase",
-          "bet": "60+ receiving yards",
-          "prob": 81,
-          "ticker": "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-60",
-          "result": null,
-          "why": "Team leader in receiving: 98 REC, 1,297 YDS, 8 TD.",
-          "live": 57
-        },
-        {
-          "game": "w16-was-min",
-          "team": "MIN",
-          "player": "Justin Jefferson",
-          "bet": "50+ receiving yards",
-          "prob": 79,
-          "ticker": "KXNFLRECYDS-26DEC26WASMIN-MINJJEFFERSON18-50",
-          "result": null,
-          "why": "Team leader in receiving: 83 REC, 983 YDS, 6 TD."
-        }
-      ]
-    },
-    {
-      "auto": true,
-      "key": "mix-medium",
-      "games": [
-        "w16-car-pit",
-        "w16-sf-kc",
-        "w16-ten-lv",
-        "w16-cin-ind"
-      ],
-      "name": "Sunday medium bet",
-      "tag": "Medium",
-      "note": "Four Kalshi player props near 70% each, each from a different game.",
-      "legs": [
-        {
-          "game": "w16-car-pit",
-          "team": "CAR",
-          "player": "Tetairoa McMillan",
-          "bet": "50+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
-          "result": null,
-          "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD."
-        },
-        {
-          "game": "w16-sf-kc",
-          "team": "KC",
-          "player": "Kenneth Walker III",
-          "bet": "10+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
-          "result": null,
-          "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD."
-        },
-        {
-          "game": "w16-ten-lv",
-          "team": "LV",
-          "player": "Ashton Jeanty",
-          "bet": "25+ receiving yards",
-          "prob": 70,
-          "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25",
-          "result": null,
-          "why": "Team leader in rushing: 179 CAR, 594 YDS, 1 TD."
-        },
-        {
-          "game": "w16-cin-ind",
-          "team": "IND",
-          "player": "Jonathan Taylor",
-          "bet": "15+ receiving yards",
-          "prob": 69,
-          "ticker": "KXNFLRECYDS-26DEC26CININD-INDJTAYLOR28-15",
-          "result": null,
-          "why": "Team leader in rushing: 251 CAR, 1,016 YDS, 10 TD.",
-          "live": 51
-        }
-      ]
-    },
-    {
-      "auto": true,
-      "key": "mix-payout",
-      "games": [
-        "w16-cin-ind",
-        "w16-car-pit"
-      ],
-      "name": "Saturday high payout",
-      "tag": "High payout",
-      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
-      "legs": [
-        {
-          "game": "w16-cin-ind",
-          "team": "CIN",
-          "player": "Ja'Marr Chase",
-          "bet": "110+ receiving yards",
-          "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-110",
-          "result": null,
-          "why": "Team leader in receiving: 98 REC, 1,297 YDS, 8 TD.",
-          "live": 11
-        },
-        {
-          "game": "w16-car-pit",
-          "team": "CAR",
-          "player": "Chuba Hubbard",
-          "bet": "25+ receiving yards",
-          "prob": 40,
-          "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARCHUBBARD30-25",
-          "result": null,
-          "why": "Team leader in rushing: 274 CAR, 1,354 YDS, 17 TD."
         }
       ]
     },
@@ -6252,6 +6251,141 @@
           "actual": 56
         }
       ]
+    },
+    {
+      "auto": true,
+      "key": "mix-safe",
+      "games": [
+        "w16-car-pit",
+        "w16-cin-ind",
+        "w16-was-min"
+      ],
+      "name": "Sunday safe bet",
+      "tag": "Safe",
+      "note": "Three Kalshi player props near 80% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w16-car-pit",
+          "team": "PIT",
+          "player": "DK Metcalf",
+          "bet": "20+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-20",
+          "result": null,
+          "why": "Team leader in receiving: 52 REC, 687 YDS, 3 TD."
+        },
+        {
+          "game": "w16-cin-ind",
+          "team": "CIN",
+          "player": "Ja'Marr Chase",
+          "bet": "60+ receiving yards",
+          "prob": 81,
+          "ticker": "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-60",
+          "result": "miss",
+          "why": "Team leader in receiving: 98 REC, 1,297 YDS, 8 TD.",
+          "actual": 30
+        },
+        {
+          "game": "w16-was-min",
+          "team": "MIN",
+          "player": "Justin Jefferson",
+          "bet": "50+ receiving yards",
+          "prob": 79,
+          "ticker": "KXNFLRECYDS-26DEC26WASMIN-MINJJEFFERSON18-50",
+          "result": null,
+          "why": "Team leader in receiving: 83 REC, 983 YDS, 6 TD."
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-medium",
+      "games": [
+        "w16-car-pit",
+        "w16-sf-kc",
+        "w16-ten-lv",
+        "w16-cin-ind"
+      ],
+      "name": "Sunday medium bet",
+      "tag": "Medium",
+      "note": "Four Kalshi player props near 70% each, each from a different game.",
+      "legs": [
+        {
+          "game": "w16-car-pit",
+          "team": "CAR",
+          "player": "Tetairoa McMillan",
+          "bet": "50+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
+          "result": null,
+          "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD."
+        },
+        {
+          "game": "w16-sf-kc",
+          "team": "KC",
+          "player": "Kenneth Walker III",
+          "bet": "10+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
+          "result": null,
+          "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD."
+        },
+        {
+          "game": "w16-ten-lv",
+          "team": "LV",
+          "player": "Ashton Jeanty",
+          "bet": "25+ receiving yards",
+          "prob": 70,
+          "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25",
+          "result": null,
+          "why": "Team leader in rushing: 179 CAR, 594 YDS, 1 TD."
+        },
+        {
+          "game": "w16-cin-ind",
+          "team": "IND",
+          "player": "Jonathan Taylor",
+          "bet": "15+ receiving yards",
+          "prob": 69,
+          "ticker": "KXNFLRECYDS-26DEC26CININD-INDJTAYLOR28-15",
+          "result": "miss",
+          "why": "Team leader in rushing: 251 CAR, 1,016 YDS, 10 TD.",
+          "actual": 3
+        }
+      ]
+    },
+    {
+      "auto": true,
+      "key": "mix-payout",
+      "games": [
+        "w16-cin-ind",
+        "w16-car-pit"
+      ],
+      "name": "Saturday high payout",
+      "tag": "High payout",
+      "note": "Two longer-shot Kalshi player props near 40% each, from different games. Fewer legs, bigger return. Small stake only.",
+      "legs": [
+        {
+          "game": "w16-cin-ind",
+          "team": "CIN",
+          "player": "Ja'Marr Chase",
+          "bet": "110+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-110",
+          "result": "miss",
+          "why": "Team leader in receiving: 98 REC, 1,297 YDS, 8 TD.",
+          "actual": 30
+        },
+        {
+          "game": "w16-car-pit",
+          "team": "CAR",
+          "player": "Chuba Hubbard",
+          "bet": "25+ receiving yards",
+          "prob": 40,
+          "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARCHUBBARD30-25",
+          "result": null,
+          "why": "Team leader in rushing: 274 CAR, 1,354 YDS, 17 TD."
+        }
+      ]
     }
   ],
   "markets": {
@@ -6267,9 +6401,10 @@
       "player": "Ja'Marr Chase",
       "bet": "60+ receiving yards",
       "prob": 81,
-      "result": null,
-      "live": 57,
-      "liveAt": "2026-12-26T22:45:00.794Z"
+      "result": "miss",
+      "liveAt": "2026-12-26T22:45:00.794Z",
+      "actual": 30,
+      "played": true
     },
     "KXNFLRECYDS-26DEC26WASMIN-MINJJEFFERSON18-50": {
       "game": "w16-was-min",
@@ -6304,18 +6439,20 @@
       "player": "Jonathan Taylor",
       "bet": "15+ receiving yards",
       "prob": 69,
-      "result": null,
-      "live": 51,
-      "liveAt": "2026-12-26T22:45:00.794Z"
+      "result": "miss",
+      "liveAt": "2026-12-26T22:45:00.794Z",
+      "actual": 3,
+      "played": true
     },
     "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-110": {
       "game": "w16-cin-ind",
       "player": "Ja'Marr Chase",
       "bet": "110+ receiving yards",
       "prob": 40,
-      "result": null,
-      "live": 11,
-      "liveAt": "2026-12-26T22:45:00.794Z"
+      "result": "miss",
+      "liveAt": "2026-12-26T22:45:00.794Z",
+      "actual": 30,
+      "played": true
     },
     "KXNFLRECYDS-26DEC27CARPIT-CARCHUBBARD30-25": {
       "game": "w16-car-pit",
@@ -6452,6 +6589,62 @@
       "result": "miss",
       "actual": 56,
       "played": true
+    },
+    "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20": {
+      "game": "w16-lac-mia",
+      "player": "Caleb Douglas",
+      "bet": "20+ receiving yards",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-20": {
+      "game": "w16-sf-kc",
+      "player": "Christian McCaffrey",
+      "bet": "20+ receiving yards",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC26WASMIN-WASSDIGGS3-20": {
+      "game": "w16-was-min",
+      "player": "Stefon Diggs",
+      "bet": "20+ receiving yards",
+      "prob": 81,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50": {
+      "game": "w16-ari-no",
+      "player": "Chris Olave",
+      "bet": "50+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-50": {
+      "game": "w16-cle-bal",
+      "player": "Zay Flowers",
+      "bet": "50+ receiving yards",
+      "prob": 69,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80": {
+      "game": "w16-car-pit",
+      "player": "Tetairoa McMillan",
+      "bet": "80+ receiving yards",
+      "prob": 40,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-50": {
+      "game": "w16-sf-kc",
+      "player": "Christian McCaffrey",
+      "bet": "50+ receiving yards",
+      "prob": 40,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40": {
+      "game": "w16-nyg-det",
+      "player": "Malik Nabers",
+      "bet": "40+ receiving yards",
+      "prob": 78,
+      "result": null
     }
   }
 }
