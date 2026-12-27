@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Sun Dec 27, 10:35 AM PT",
-  "refreshed": "Sun Dec 27, 10:50 AM PT",
+  "refreshed": "Sun Dec 27, 11:54 AM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -2577,10 +2577,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        10,
-        3
+        20,
+        6
       ],
-      "live": "2nd qtr 9:28"
+      "live": "3rd qtr 8:46"
     },
     {
       "id": "w16-lac-mia",
@@ -2914,10 +2914,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        6,
-        6
+        12,
+        7
       ],
-      "live": "2nd qtr 10:27"
+      "live": "3rd qtr 10:03"
     },
     {
       "id": "w16-ari-no",
@@ -3288,10 +3288,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        3,
-        14
+        16,
+        21
       ],
-      "live": "2nd qtr 14:11"
+      "live": "3rd qtr 13:09"
     },
     {
       "id": "w16-ne-nyj",
@@ -3670,9 +3670,9 @@
       "status": "live",
       "score": [
         0,
-        7
+        24
       ],
-      "live": "2nd qtr 8:53"
+      "live": "3rd qtr 11:46"
     },
     {
       "id": "w16-car-pit",
@@ -4027,10 +4027,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        0,
+        7,
         0
       ],
-      "live": "2nd qtr 11:16"
+      "live": "3rd qtr 10:40"
     },
     {
       "id": "w16-cle-bal",
@@ -4409,9 +4409,9 @@
       "status": "live",
       "score": [
         6,
-        10
+        13
       ],
-      "live": "2nd qtr 11:08"
+      "live": "3rd qtr 9:39"
     },
     {
       "id": "w16-ten-lv",
@@ -6091,7 +6091,7 @@
           "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-40",
           "result": null,
           "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD.",
-          "live": 53
+          "live": 45
         },
         {
           "game": "w16-jac-dal",
@@ -6112,7 +6112,7 @@
           "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20",
           "result": null,
           "why": "Team leader in receiving: 35 REC, 576 YDS, 3 TD.",
-          "live": 69
+          "live": 100
         }
       ],
       "round": 3
@@ -6139,7 +6139,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
           "result": null,
           "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD.",
-          "live": 67
+          "live": 75
         },
         {
           "game": "w16-sf-kc",
@@ -6170,7 +6170,7 @@
           "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50",
           "result": null,
           "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD.",
-          "live": 41
+          "live": 31
         }
       ],
       "round": 2
@@ -6195,7 +6195,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80",
           "result": null,
           "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD.",
-          "live": 33
+          "live": 27
         },
         {
           "game": "w16-cle-bal",
@@ -6206,7 +6206,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-80",
           "result": null,
           "why": "Team leader in receiving: 72 REC, 1,043 YDS, 5 TD.",
-          "live": 26
+          "live": 11
         }
       ],
       "round": 2
@@ -6361,7 +6361,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-20",
           "result": null,
           "why": "Team leader in receiving: 52 REC, 687 YDS, 3 TD.",
-          "live": 65
+          "live": 100
         },
         {
           "game": "w16-cin-ind",
@@ -6408,7 +6408,7 @@
           "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20",
           "result": null,
           "why": "Team leader in receiving: 35 REC, 576 YDS, 3 TD.",
-          "live": 69
+          "live": 100
         },
         {
           "game": "w16-sf-kc",
@@ -6456,7 +6456,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
           "result": null,
           "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD.",
-          "live": 67
+          "live": 75
         },
         {
           "game": "w16-sf-kc",
@@ -6522,7 +6522,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARCHUBBARD30-25",
           "result": null,
           "why": "Team leader in rushing: 274 CAR, 1,354 YDS, 17 TD.",
-          "live": 26
+          "live": 10
         }
       ]
     }
@@ -6534,8 +6534,8 @@
       "bet": "40+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 53,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 45,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40": {
       "game": "w16-jac-dal",
@@ -6550,8 +6550,8 @@
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 69,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 100,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50": {
       "game": "w16-car-pit",
@@ -6559,8 +6559,8 @@
       "bet": "50+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 67,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 75,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10": {
       "game": "w16-sf-kc",
@@ -6582,8 +6582,8 @@
       "bet": "50+ receiving yards",
       "prob": 69,
       "result": null,
-      "live": 41,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 31,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80": {
       "game": "w16-car-pit",
@@ -6591,8 +6591,8 @@
       "bet": "80+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 33,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 27,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-80": {
       "game": "w16-cle-bal",
@@ -6600,8 +6600,8 @@
       "bet": "80+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 26,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 11,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40": {
       "game": "w16-nyg-det",
@@ -6738,8 +6738,8 @@
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 65,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 100,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-60": {
       "game": "w16-cin-ind",
@@ -6799,8 +6799,8 @@
       "bet": "25+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 26,
-      "liveAt": "2026-12-27T18:50:20.961Z"
+      "live": 10,
+      "liveAt": "2026-12-27T19:54:05.457Z"
     },
     "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70": {
       "game": "w16-nyg-det",
