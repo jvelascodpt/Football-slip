@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 16,
-  "updated": "Sun Dec 27, 10:35 AM PT",
-  "refreshed": "Sun Dec 27, 11:54 AM PT",
+  "updated": "Sun Dec 27, 12:54 PM PT",
+  "refreshed": "Sun Dec 27, 12:54 PM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -2577,10 +2577,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        20,
-        6
+        26,
+        9
       ],
-      "live": "3rd qtr 8:46"
+      "live": "4th qtr 3:19"
     },
     {
       "id": "w16-lac-mia",
@@ -2914,10 +2914,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        12,
-        7
+        19,
+        20
       ],
-      "live": "3rd qtr 10:03"
+      "live": "4th qtr 1:51"
     },
     {
       "id": "w16-ari-no",
@@ -3289,9 +3289,9 @@
       "status": "live",
       "score": [
         16,
-        21
+        38
       ],
-      "live": "3rd qtr 13:09"
+      "live": "4th qtr 7:52"
     },
     {
       "id": "w16-ne-nyj",
@@ -3670,9 +3670,9 @@
       "status": "live",
       "score": [
         0,
-        24
+        34
       ],
-      "live": "3rd qtr 11:46"
+      "live": "4th qtr 2:00"
     },
     {
       "id": "w16-car-pit",
@@ -4027,10 +4027,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        7,
-        0
+        16,
+        6
       ],
-      "live": "3rd qtr 10:40"
+      "live": "4th qtr 5:03"
     },
     {
       "id": "w16-cle-bal",
@@ -4408,10 +4408,10 @@
       "kick": "Sun 10:00 AM",
       "status": "live",
       "score": [
-        6,
-        13
+        13,
+        20
       ],
-      "live": "3rd qtr 9:39"
+      "live": "4th qtr 1:54"
     },
     {
       "id": "w16-ten-lv",
@@ -4429,13 +4429,13 @@
         "venue": "Allegiant Stadium",
         "city": "Las Vegas",
         "weather": "Indoors",
-        "spread": "LV -3",
+        "spread": "LV -2.5",
         "total": 52.5,
-        "mlAway": "+134",
-        "mlHome": "-159"
+        "mlAway": "+120",
+        "mlHome": "-141"
       },
       "report": {
-        "updated": "2026-12-27T18:35:27.232Z",
+        "updated": "2026-12-27T20:54:51.492Z",
         "fpi": [
           53.3,
           46.4
@@ -4495,16 +4495,22 @@
             ],
             "injuries": [
               {
-                "name": "James Williams Sr.",
-                "pos": "LB",
-                "status": "Injured Reserve",
-                "detail": "Hamstring"
+                "name": "Chandler Zavala",
+                "pos": "G",
+                "status": "Out",
+                "detail": "Coach's Decision"
               },
               {
-                "name": "Tommy Townsend",
-                "pos": "P",
-                "status": "Injured Reserve",
-                "detail": "Achilles"
+                "name": "Carnell Tate",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Sprain"
+              },
+              {
+                "name": "Corey Thornton",
+                "pos": "CB",
+                "status": "Out",
+                "detail": "Coach's Decision"
               },
               {
                 "name": "Truman Jones",
@@ -4513,16 +4519,10 @@
                 "detail": "Hamstring"
               },
               {
-                "name": "John Franklin-Myers",
-                "pos": "DE",
-                "status": "Out",
+                "name": "Alontae Taylor",
+                "pos": "CB",
+                "status": "Questionable",
                 "detail": "Concussion"
-              },
-              {
-                "name": "Carnell Tate",
-                "pos": "WR",
-                "status": "Out",
-                "detail": "Sprain"
               }
             ],
             "leaders": [
@@ -4651,41 +4651,41 @@
               {
                 "name": "Maxx Crosby",
                 "pos": "DE",
-                "status": "Questionable",
+                "status": "Out",
                 "detail": "Shoulder",
                 "why": "Team leader in sacks"
               }
             ],
             "injuries": [
               {
-                "name": "Jeremy Chinn",
-                "pos": "S",
+                "name": "Maxx Crosby",
+                "pos": "DE",
                 "status": "Out",
-                "detail": "Back"
+                "detail": "Shoulder"
+              },
+              {
+                "name": "Dont'e Thornton Jr.",
+                "pos": "WR",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "JJ Pegues",
+                "pos": "DT",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Darrell Luter Jr.",
+                "pos": "CB",
+                "status": "Out",
+                "detail": "Coach's Decision"
               },
               {
                 "name": "Michael Mayer",
                 "pos": "TE",
                 "status": "Out",
                 "detail": "Knee"
-              },
-              {
-                "name": "Jackson Powers-Johnson",
-                "pos": "G",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
-                "name": "Tim Keenan III",
-                "pos": "DT",
-                "status": "Injured Reserve",
-                "detail": "Knee"
-              },
-              {
-                "name": "Maxx Crosby",
-                "pos": "DE",
-                "status": "Questionable",
-                "detail": "Shoulder"
               }
             ],
             "leaders": [
@@ -4774,13 +4774,13 @@
         }
       },
       "pick": "LV",
-      "prob": 59,
+      "prob": 56,
       "source": "DraftKings",
       "kalshi": [
-        41,
-        60
+        43,
+        58
       ],
-      "note": "Titans 3-11, Raiders 5-9. Last week: Titans beat the Colts 20-14; Raiders lost to the Broncos 31-30. Kalshi has the Raiders at 60%."
+      "note": "Titans 3-11, Raiders 5-9. Last week: Titans beat the Colts 20-14; Raiders lost to the Broncos 31-30. Kalshi has the Raiders at 58%."
     },
     {
       "id": "w16-sf-kc",
@@ -4798,13 +4798,13 @@
         "venue": "Arrowhead Stadium",
         "city": "Kansas City",
         "weather": "48° Partly sunny",
-        "spread": "SF -2.5",
+        "spread": "SF -1.5",
         "total": 47.5,
-        "mlAway": "-143",
-        "mlHome": "+121"
+        "mlAway": "-127",
+        "mlHome": "+108"
       },
       "report": {
-        "updated": "2026-12-27T18:35:27.232Z",
+        "updated": "2026-12-27T20:54:51.492Z",
         "fpi": [
           60.5,
           39.2
@@ -4853,14 +4853,16 @@
                 2
               ]
             },
-            "key": [],
-            "injuries": [
+            "key": [
               {
-                "name": "Isaac Guerendo",
-                "pos": "RB",
+                "name": "Kurtis Rourke",
+                "pos": "QB",
                 "status": "Out",
-                "detail": "Surgery"
-              },
+                "detail": "Coach's Decision",
+                "why": "Quarterback"
+              }
+            ],
+            "injuries": [
               {
                 "name": "Dominick Puni",
                 "pos": "G",
@@ -4868,10 +4870,10 @@
                 "detail": "Knee"
               },
               {
-                "name": "Deommodore Lenoir",
-                "pos": "CB",
+                "name": "Kurtis Rourke",
+                "pos": "QB",
                 "status": "Out",
-                "detail": "Sprain"
+                "detail": "Coach's Decision"
               },
               {
                 "name": "Deebo Samuel Sr.",
@@ -4880,10 +4882,16 @@
                 "detail": "Shoulder"
               },
               {
-                "name": "Dre Greenlaw",
-                "pos": "LB",
-                "status": "Questionable",
-                "detail": "Neck"
+                "name": "Khalid Kareem",
+                "pos": "DE",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Deommodore Lenoir",
+                "pos": "CB",
+                "status": "Out",
+                "detail": "Sprain"
               }
             ],
             "leaders": [
@@ -5008,8 +5016,34 @@
                 9
               ]
             },
-            "key": [],
+            "key": [
+              {
+                "name": "Garrett Nussmeier",
+                "pos": "QB",
+                "status": "Out",
+                "detail": "Coach's Decision",
+                "why": "Quarterback"
+              }
+            ],
             "injuries": [
+              {
+                "name": "Garrett Nussmeier",
+                "pos": "QB",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Harrison Butker",
+                "pos": "PK",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
+              {
+                "name": "Diego Pounds",
+                "pos": "OT",
+                "status": "Out",
+                "detail": "Coach's Decision"
+              },
               {
                 "name": "Omarr Norman-Lott",
                 "pos": "DT",
@@ -5017,28 +5051,10 @@
                 "detail": "Knee"
               },
               {
-                "name": "Felix Anudike-Uzomah",
-                "pos": "DE",
+                "name": "Marcus Harris",
+                "pos": "DT",
                 "status": "Out",
-                "detail": "Dislocated"
-              },
-              {
-                "name": "Melvin Smith Jr.",
-                "pos": "CB",
-                "status": "Injured Reserve",
-                "detail": "Hand"
-              },
-              {
-                "name": "Tyquan Thornton",
-                "pos": "WR",
-                "status": "Injured Reserve",
-                "detail": "Surgery"
-              },
-              {
-                "name": "Creed Humphrey",
-                "pos": "C",
-                "status": "Questionable",
-                "detail": "Bruise"
+                "detail": "Coach's Decision"
               }
             ],
             "leaders": [
@@ -5127,13 +5143,13 @@
         }
       },
       "pick": "SF",
-      "prob": 57,
+      "prob": 54,
       "source": "DraftKings",
       "kalshi": [
-        58,
-        43
+        54,
+        47
       ],
-      "note": "49ers 13-1, Chiefs 9-5. Last week: 49ers beat the Chargers 31-21; Chiefs lost to the Patriots 23-20. Kalshi has the 49ers at 58%."
+      "note": "49ers 13-1, Chiefs 9-5. Last week: 49ers beat the Chargers 31-21; Chiefs lost to the Patriots 23-20. Close to a coin flip. Kalshi has the 49ers at 54%."
     },
     {
       "id": "w16-jac-dal",
@@ -5153,11 +5169,11 @@
         "weather": "Indoors",
         "spread": "JAX -3",
         "total": 56.5,
-        "mlAway": "-180",
-        "mlHome": "+151"
+        "mlAway": "-174",
+        "mlHome": "+146"
       },
       "report": {
-        "updated": "2026-12-27T18:35:27.232Z",
+        "updated": "2026-12-27T20:54:51.492Z",
         "fpi": [
           62.8,
           36.9
@@ -5480,7 +5496,7 @@
         }
       },
       "pick": "JAC",
-      "prob": 62,
+      "prob": 61,
       "source": "DraftKings",
       "kalshi": [
         63,
@@ -5510,7 +5526,7 @@
         "mlHome": "-289"
       },
       "report": {
-        "updated": "2026-12-27T18:35:27.232Z",
+        "updated": "2026-12-27T20:54:51.492Z",
         "fpi": [
           26.6,
           73.2
@@ -5661,6 +5677,13 @@
             ],
             "news": [
               {
+                "h": "Giants encouraged by J.J. McCarthy's growth on and off the field",
+                "d": "Jordan Raanan reports on how McCarthy has impressed the Giants with his maturity and efforts to build relationships in the locker room.",
+                "url": "https://www.espn.com/video/clip/_/id/50893016/giants-encouraged-jj-mccarthy-growth-the-field",
+                "video": true,
+                "at": "2026-12-27T19:15:48Z"
+              },
+              {
                 "h": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
                 "d": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries.",
                 "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
@@ -5673,13 +5696,6 @@
                 "url": "http://www.espn.com/nfl/preview?gameId=401873155",
                 "video": false,
                 "at": "2026-12-25T22:53:41Z"
-              },
-              {
-                "h": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
-                "d": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
-                "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
-                "video": false,
-                "at": "2026-12-24T15:06:29Z"
               }
             ]
           },
@@ -5853,9 +5869,9 @@
       "source": "DraftKings",
       "kalshi": [
         29,
-        72
+        73
       ],
-      "note": "Giants 8-5-1, Lions 11-3. Last week: Giants beat the Browns 21-13; Lions beat the Vikings 27-24. Kalshi has the Lions at 72%."
+      "note": "Giants 8-5-1, Lions 11-3. Last week: Giants beat the Browns 21-13; Lions beat the Vikings 27-24. Kalshi has the Lions at 73%."
     }
   ],
   "parlays": [
@@ -6008,22 +6024,22 @@
         {
           "game": "w16-nyg-det",
           "team": "DET",
+          "player": "Jared Goff",
+          "bet": "200+ passing yards",
+          "prob": 80,
+          "ticker": "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200",
+          "result": null,
+          "why": "Team leader in passing: 312/456, 3,740 YDS, 24 TD, 5 INT."
+        },
+        {
+          "game": "w16-nyg-det",
+          "team": "DET",
           "player": "Jahmyr Gibbs",
           "bet": "70+ rushing yards",
           "prob": 81,
           "ticker": "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70",
           "result": null,
           "why": "Team leader in rushing: 286 CAR, 1,470 YDS, 19 TD."
-        },
-        {
-          "game": "w16-nyg-det",
-          "team": "DET",
-          "player": "Jared Goff",
-          "bet": "200+ passing yards",
-          "prob": 81,
-          "ticker": "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200",
-          "result": null,
-          "why": "Team leader in passing: 312/456, 3,740 YDS, 24 TD, 5 INT."
         }
       ]
     },
@@ -6091,7 +6107,7 @@
           "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-40",
           "result": null,
           "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD.",
-          "live": 45
+          "live": 100
         },
         {
           "game": "w16-jac-dal",
@@ -6139,7 +6155,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
           "result": null,
           "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD.",
-          "live": 75
+          "live": 100
         },
         {
           "game": "w16-sf-kc",
@@ -6170,7 +6186,7 @@
           "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50",
           "result": null,
           "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD.",
-          "live": 31
+          "live": 100
         }
       ],
       "round": 2
@@ -6195,7 +6211,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80",
           "result": null,
           "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD.",
-          "live": 27
+          "live": 100
         },
         {
           "game": "w16-cle-bal",
@@ -6456,7 +6472,7 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50",
           "result": null,
           "why": "Team leader in receiving: 76 REC, 1,144 YDS, 8 TD.",
-          "live": 75
+          "live": 100
         },
         {
           "game": "w16-sf-kc",
@@ -6522,106 +6538,31 @@
           "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARCHUBBARD30-25",
           "result": null,
           "why": "Team leader in rushing: 274 CAR, 1,354 YDS, 17 TD.",
-          "live": 10
+          "live": 2
         }
       ]
     }
   ],
   "markets": {
-    "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-40": {
-      "game": "w16-ari-no",
-      "player": "Chris Olave",
-      "bet": "40+ receiving yards",
-      "prob": 80,
-      "result": null,
-      "live": 45,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
-    "KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40": {
-      "game": "w16-jac-dal",
-      "player": "Parker Washington",
-      "bet": "40+ receiving yards",
-      "prob": 80,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20": {
-      "game": "w16-lac-mia",
-      "player": "Caleb Douglas",
-      "bet": "20+ receiving yards",
-      "prob": 80,
-      "result": null,
-      "live": 100,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
-    "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50": {
-      "game": "w16-car-pit",
-      "player": "Tetairoa McMillan",
-      "bet": "50+ receiving yards",
-      "prob": 70,
-      "result": null,
-      "live": 75,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
-    "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10": {
-      "game": "w16-sf-kc",
-      "player": "Kenneth Walker III",
-      "bet": "10+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25": {
-      "game": "w16-ten-lv",
-      "player": "Ashton Jeanty",
-      "bet": "25+ receiving yards",
-      "prob": 70,
-      "result": null
-    },
-    "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50": {
-      "game": "w16-ari-no",
-      "player": "Chris Olave",
-      "bet": "50+ receiving yards",
-      "prob": 69,
-      "result": null,
-      "live": 31,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
-    "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80": {
-      "game": "w16-car-pit",
-      "player": "Tetairoa McMillan",
-      "bet": "80+ receiving yards",
-      "prob": 40,
-      "result": null,
-      "live": 27,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
-    "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-80": {
-      "game": "w16-cle-bal",
-      "player": "Zay Flowers",
-      "bet": "80+ receiving yards",
-      "prob": 40,
-      "result": null,
-      "live": 11,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
     "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40": {
       "game": "w16-nyg-det",
       "player": "Malik Nabers",
       "bet": "40+ receiving yards",
-      "prob": 79,
+      "prob": 80,
       "result": null
     },
-    "KXNFLREC-26DEC28NYGDET-DETJGIBBS0-3": {
+    "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70": {
       "game": "w16-nyg-det",
       "player": "Jahmyr Gibbs",
-      "bet": "3+ receptions",
-      "prob": 79,
+      "bet": "70+ rushing yards",
+      "prob": 81,
       "result": null
     },
-    "KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-30": {
+    "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200": {
       "game": "w16-nyg-det",
-      "player": "Cam Skattebo",
-      "bet": "30+ rushing yards",
-      "prob": 79,
+      "player": "Jared Goff",
+      "bet": "200+ passing yards",
+      "prob": 81,
       "result": null
     },
     "KXNFLREC-26DEC25LARSEA-SEAJSMITHNJIGBA11-5": {
@@ -6650,6 +6591,81 @@
       "result": "hit",
       "actual": 56,
       "played": true
+    },
+    "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-40": {
+      "game": "w16-ari-no",
+      "player": "Chris Olave",
+      "bet": "40+ receiving yards",
+      "prob": 80,
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-27T20:54:59.309Z"
+    },
+    "KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40": {
+      "game": "w16-jac-dal",
+      "player": "Parker Washington",
+      "bet": "40+ receiving yards",
+      "prob": 80,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20": {
+      "game": "w16-lac-mia",
+      "player": "Caleb Douglas",
+      "bet": "20+ receiving yards",
+      "prob": 80,
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-27T20:54:59.309Z"
+    },
+    "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-50": {
+      "game": "w16-car-pit",
+      "player": "Tetairoa McMillan",
+      "bet": "50+ receiving yards",
+      "prob": 70,
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-27T20:54:59.309Z"
+    },
+    "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10": {
+      "game": "w16-sf-kc",
+      "player": "Kenneth Walker III",
+      "bet": "10+ receiving yards",
+      "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25": {
+      "game": "w16-ten-lv",
+      "player": "Ashton Jeanty",
+      "bet": "25+ receiving yards",
+      "prob": 70,
+      "result": null
+    },
+    "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50": {
+      "game": "w16-ari-no",
+      "player": "Chris Olave",
+      "bet": "50+ receiving yards",
+      "prob": 69,
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-27T20:54:59.309Z"
+    },
+    "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-80": {
+      "game": "w16-car-pit",
+      "player": "Tetairoa McMillan",
+      "bet": "80+ receiving yards",
+      "prob": 40,
+      "result": null,
+      "live": 100,
+      "liveAt": "2026-12-27T20:54:59.309Z"
+    },
+    "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-80": {
+      "game": "w16-cle-bal",
+      "player": "Zay Flowers",
+      "bet": "80+ receiving yards",
+      "prob": 40,
+      "result": null,
+      "live": 11,
+      "liveAt": "2026-12-27T20:54:59.309Z"
     },
     "KXNFLRECYDS-26DEC24HOUPHI-HOUNCOLLINS12-25": {
       "game": "w16-hou-phi",
@@ -6739,7 +6755,7 @@
       "prob": 80,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-27T19:54:05.457Z"
+      "liveAt": "2026-12-27T20:54:59.309Z"
     },
     "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-60": {
       "game": "w16-cin-ind",
@@ -6799,22 +6815,8 @@
       "bet": "25+ receiving yards",
       "prob": 40,
       "result": null,
-      "live": 10,
-      "liveAt": "2026-12-27T19:54:05.457Z"
-    },
-    "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70": {
-      "game": "w16-nyg-det",
-      "player": "Jahmyr Gibbs",
-      "bet": "70+ rushing yards",
-      "prob": 81,
-      "result": null
-    },
-    "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200": {
-      "game": "w16-nyg-det",
-      "player": "Jared Goff",
-      "bet": "200+ passing yards",
-      "prob": 81,
-      "result": null
+      "live": 2,
+      "liveAt": "2026-12-27T20:54:59.309Z"
     }
   }
 }
