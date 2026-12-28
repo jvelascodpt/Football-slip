@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Sun Dec 27, 2:51 PM PT",
-  "refreshed": "Sun Dec 27, 4:04 PM PT",
+  "refreshed": "Sun Dec 27, 4:20 PM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -5147,12 +5147,11 @@
       "note": "49ers 13-1, Chiefs 9-5. Last week: 49ers beat the Chargers 31-21; Chiefs lost to the Patriots 23-20. Close to a coin flip. Kalshi has the 49ers at 54%.",
       "start": "2026-12-27T21:25:00.000Z",
       "kick": "Sun 1:25 PM",
-      "status": "live",
+      "status": "final",
       "score": [
         9,
         20
-      ],
-      "live": "4th qtr 3:32"
+      ]
     },
     {
       "id": "w16-jac-dal",
@@ -6043,22 +6042,22 @@
         {
           "game": "w16-nyg-det",
           "team": "DET",
-          "player": "Jared Goff",
-          "bet": "200+ passing yards",
-          "prob": 80,
-          "ticker": "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200",
-          "result": null,
-          "why": "Team leader in passing: 312/456, 3,740 YDS, 24 TD, 5 INT."
-        },
-        {
-          "game": "w16-nyg-det",
-          "team": "DET",
           "player": "Jahmyr Gibbs",
           "bet": "70+ rushing yards",
           "prob": 81,
           "ticker": "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70",
           "result": null,
           "why": "Team leader in rushing: 286 CAR, 1,470 YDS, 19 TD."
+        },
+        {
+          "game": "w16-nyg-det",
+          "team": "DET",
+          "player": "Jared Goff",
+          "bet": "200+ passing yards",
+          "prob": 79,
+          "ticker": "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200",
+          "result": null,
+          "why": "Team leader in passing: 312/456, 3,740 YDS, 24 TD, 5 INT."
         }
       ]
     },
@@ -6185,7 +6184,8 @@
           "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
           "result": null,
           "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD.",
-          "live": 100
+          "live": 100,
+          "actual": 16
         },
         {
           "game": "w16-ten-lv",
@@ -6194,9 +6194,8 @@
           "bet": "25+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 179 CAR, 594 YDS, 1 TD.",
-          "live": 100,
           "actual": 56
         },
         {
@@ -6421,7 +6420,8 @@
           "ticker": "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-20",
           "result": null,
           "why": "Team leader in rushing: 186 CAR, 826 YDS, 11 TD.",
-          "live": 27
+          "live": 100,
+          "actual": 27
         },
         {
           "game": "w16-was-min",
@@ -6470,7 +6470,8 @@
           "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
           "result": null,
           "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD.",
-          "live": 100
+          "live": 100,
+          "actual": 16
         },
         {
           "game": "w16-ten-lv",
@@ -6479,9 +6480,8 @@
           "bet": "25+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 179 CAR, 594 YDS, 1 TD.",
-          "live": 100,
           "actual": 56
         },
         {
@@ -6659,15 +6659,16 @@
       "prob": 70,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-28T00:04:02.140Z"
+      "liveAt": "2026-12-28T00:20:45.518Z",
+      "actual": 16,
+      "played": true
     },
     "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25": {
       "game": "w16-ten-lv",
       "player": "Ashton Jeanty",
       "bet": "25+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 100,
+      "result": "hit",
       "liveAt": "2026-12-28T00:04:02.140Z",
       "actual": 56,
       "played": true
@@ -6795,8 +6796,10 @@
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 27,
-      "liveAt": "2026-12-28T00:04:02.140Z"
+      "live": 100,
+      "liveAt": "2026-12-28T00:20:45.518Z",
+      "actual": 27,
+      "played": true
     },
     "KXNFLRECYDS-26DEC26WASMIN-WASSDIGGS3-20": {
       "game": "w16-was-min",
