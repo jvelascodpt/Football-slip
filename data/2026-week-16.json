@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Sun Dec 27, 2:51 PM PT",
-  "refreshed": "Sun Dec 27, 2:51 PM PT",
+  "refreshed": "Sun Dec 27, 4:04 PM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -4774,12 +4774,11 @@
       "note": "Titans 3-11, Raiders 5-9. Last week: Titans beat the Colts 20-14; Raiders lost to the Broncos 31-30. Kalshi has the Raiders at 58%.",
       "start": "2026-12-27T21:05:00.000Z",
       "kick": "Sun 1:05 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        0,
-        13
-      ],
-      "live": "3rd qtr 10:09"
+        10,
+        16
+      ]
     },
     {
       "id": "w16-sf-kc",
@@ -5150,10 +5149,10 @@
       "kick": "Sun 1:25 PM",
       "status": "live",
       "score": [
-        6,
-        6
+        9,
+        20
       ],
-      "live": "Halftime"
+      "live": "4th qtr 3:32"
     },
     {
       "id": "w16-jac-dal",
@@ -6186,7 +6185,7 @@
           "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
           "result": null,
           "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD.",
-          "live": 42
+          "live": 100
         },
         {
           "game": "w16-ten-lv",
@@ -6197,7 +6196,8 @@
           "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25",
           "result": null,
           "why": "Team leader in rushing: 179 CAR, 594 YDS, 1 TD.",
-          "live": 100
+          "live": 100,
+          "actual": 56
         },
         {
           "game": "w16-ari-no",
@@ -6421,7 +6421,7 @@
           "ticker": "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-20",
           "result": null,
           "why": "Team leader in rushing: 186 CAR, 826 YDS, 11 TD.",
-          "live": 66
+          "live": 27
         },
         {
           "game": "w16-was-min",
@@ -6470,7 +6470,7 @@
           "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
           "result": null,
           "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD.",
-          "live": 42
+          "live": 100
         },
         {
           "game": "w16-ten-lv",
@@ -6481,7 +6481,8 @@
           "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25",
           "result": null,
           "why": "Team leader in rushing: 179 CAR, 594 YDS, 1 TD.",
-          "live": 100
+          "live": 100,
+          "actual": 56
         },
         {
           "game": "w16-cin-ind",
@@ -6657,8 +6658,8 @@
       "bet": "10+ receiving yards",
       "prob": 70,
       "result": null,
-      "live": 42,
-      "liveAt": "2026-12-27T22:51:13.338Z"
+      "live": 100,
+      "liveAt": "2026-12-28T00:04:02.140Z"
     },
     "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-25": {
       "game": "w16-ten-lv",
@@ -6667,7 +6668,9 @@
       "prob": 70,
       "result": null,
       "live": 100,
-      "liveAt": "2026-12-27T22:51:13.338Z"
+      "liveAt": "2026-12-28T00:04:02.140Z",
+      "actual": 56,
+      "played": true
     },
     "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-50": {
       "game": "w16-ari-no",
@@ -6792,8 +6795,8 @@
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": null,
-      "live": 66,
-      "liveAt": "2026-12-27T22:51:13.338Z"
+      "live": 27,
+      "liveAt": "2026-12-28T00:04:02.140Z"
     },
     "KXNFLRECYDS-26DEC26WASMIN-WASSDIGGS3-20": {
       "game": "w16-was-min",
