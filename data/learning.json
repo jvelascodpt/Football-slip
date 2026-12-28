@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:57:29.412Z",
+  "updated": "2026-12-28T23:30:30.071Z",
   "weeks": [
     10,
     11,
@@ -88,7 +88,7 @@
     "Five favorites": {
       "w": 4,
       "l": 4,
-      "expected": 2.49
+      "expected": 2.5
     },
     "Underdog swing": {
       "w": 1,

@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 16,
-  "updated": "Sun Dec 27, 2:51 PM PT",
-  "refreshed": "Sun Dec 27, 11:01 PM PT",
+  "updated": "Mon Dec 28, 3:30 PM PT",
+  "refreshed": "Mon Dec 28, 3:30 PM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -5158,9 +5158,6 @@
       "espnId": "401873154",
       "away": "JAC",
       "home": "DAL",
-      "start": "2026-12-28T01:20:00.000Z",
-      "kick": "Sun 5:20 PM",
-      "status": "final",
       "record": [
         "10-4",
         "5-9"
@@ -5505,6 +5502,9 @@
         38
       ],
       "note": "Jaguars 10-4, Cowboys 5-9. Last week: Jaguars beat the Texans 16-10; Cowboys lost to the Rams 30-23. Kalshi has the Jaguars at 63%.",
+      "start": "2026-12-28T01:20:00.000Z",
+      "kick": "Sun 5:20 PM",
+      "status": "final",
       "score": [
         30,
         24
@@ -5526,16 +5526,16 @@
         "venue": "Ford Field",
         "city": "Detroit",
         "weather": "Indoors",
-        "spread": "DET -6",
+        "spread": "DET -7",
         "total": 50.5,
-        "mlAway": "+236",
-        "mlHome": "-289"
+        "mlAway": "+262",
+        "mlHome": "-324"
       },
       "report": {
-        "updated": "2026-12-27T22:51:08.475Z",
+        "updated": "2026-12-28T23:30:22.168Z",
         "fpi": [
-          26.6,
-          73.2
+          25,
+          74.8
         ],
         "edges": [
           "Giants offense (18th in scoring) vs Lions defense (19th in points allowed): even matchup.",
@@ -5578,7 +5578,7 @@
               ],
               "to": [
                 -1,
-                19
+                18
               ]
             },
             "key": [
@@ -5683,25 +5683,25 @@
             ],
             "news": [
               {
-                "h": "Giants encouraged by J.J. McCarthy's growth on and off the field",
-                "d": "Jordan Raanan reports on how McCarthy has impressed the Giants with his maturity and efforts to build relationships in the locker room.",
-                "url": "https://www.espn.com/video/clip/_/id/50893016/giants-encouraged-jj-mccarthy-growth-the-field",
-                "video": true,
-                "at": "2026-12-27T19:15:48Z"
+                "h": "Best bets and top prop plays for Monday night's Giants-Lions game",
+                "d": "Odds, analysis and recommended plays to help you bet Monday night's Giants-Lions game.",
+                "url": "https://www.espn.com/espn/betting/story/_/id/50676191/nfl-week-16-odds-giants-lions-betting-preview-props",
+                "video": false,
+                "at": "2026-12-28T15:54:45Z"
               },
               {
-                "h": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
-                "d": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries.",
-                "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+                "h": "How Minnesota pressure led to J.J. McCarthy's New York shine",
+                "d": "All that happened in Minnesota left McCarthy calloused and hardened, and perhaps ready for the challenges ahead in New York.",
+                "url": "https://www.espn.com/nfl/story/_/id/50891970/giants-jj-mccarthy-takes-new-york-vikings-mnf",
                 "video": false,
-                "at": "2026-12-27T01:06:40Z"
+                "at": "2026-12-28T15:50:08Z"
               },
               {
-                "h": "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title",
-                "d": "— The Detroit Lions have put themselves in position to potentially win the NFC North for the third time in four years despite losing some of their best players to injuries, with All-Pro receiver ",
-                "url": "http://www.espn.com/nfl/preview?gameId=401873155",
+                "h": "New York Giants' Nigerian lineman Okoye credits John Harbaugh for his NFL growth",
+                "d": "CJ Okoye has credited John Harbaugh's New York Giants coaching staff for helping him learn from his mistakes and become the first homegrown African NFL IPP graduate to get a sack in a regular season game.",
+                "url": "https://www.espn.com/espn/story/_/id/50898916/new-york-giantsnigerian-lineman-cj-okoye-john-harbaugh-nfl",
                 "video": false,
-                "at": "2026-12-25T22:53:41Z"
+                "at": "2026-12-28T09:00:58Z"
               }
             ]
           },
@@ -5717,11 +5717,11 @@
               ],
               "pass": [
                 256.4,
-                5
+                4
               ],
               "rush": [
                 135.3,
-                5
+                4
               ],
               "oppg": [
                 22.8,
@@ -5741,7 +5741,7 @@
               ],
               "to": [
                 6,
-                5
+                7
               ]
             },
             "key": [
@@ -5846,6 +5846,13 @@
             ],
             "news": [
               {
+                "h": "Best bets and top prop plays for Monday night's Giants-Lions game",
+                "d": "Odds, analysis and recommended plays to help you bet Monday night's Giants-Lions game.",
+                "url": "https://www.espn.com/espn/betting/story/_/id/50676191/nfl-week-16-odds-giants-lions-betting-preview-props",
+                "video": false,
+                "at": "2026-12-28T15:54:45Z"
+              },
+              {
                 "h": "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season",
                 "d": "Penei Sewell's knee injury will require surgery, but the Lions star LT is insisting on returning to the field this season, sources told NFL Network.",
                 "url": "https://www.espn.com/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery",
@@ -5858,26 +5865,19 @@
                 "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
                 "video": false,
                 "at": "2026-12-27T01:06:40Z"
-              },
-              {
-                "h": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
-                "d": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
-                "url": "https://www.espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas",
-                "video": true,
-                "at": "2026-12-26T16:04:49Z"
               }
             ]
           }
         }
       },
       "pick": "DET",
-      "prob": 71,
+      "prob": 73,
       "source": "DraftKings",
       "kalshi": [
-        28,
-        73
+        27,
+        74
       ],
-      "note": "Giants 8-5-1, Lions 11-3. Last week: Giants beat the Browns 21-13; Lions beat the Vikings 27-24. Kalshi has the Lions at 73%."
+      "note": "Giants 8-5-1, Lions 11-3. Last week: Giants beat the Browns 21-13; Lions beat the Vikings 27-24. Kalshi has the Lions at 74%."
     }
   ],
   "parlays": [
@@ -6038,7 +6038,7 @@
           "team": "NYG",
           "player": "Malik Nabers",
           "bet": "40+ receiving yards",
-          "prob": 80,
+          "prob": 83,
           "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40",
           "result": null,
           "why": "Team leader in receiving: 84 REC, 1,011 YDS, 4 TD."
@@ -6055,13 +6055,13 @@
         },
         {
           "game": "w16-nyg-det",
-          "team": "DET",
-          "player": "Jared Goff",
-          "bet": "200+ passing yards",
-          "prob": 79,
-          "ticker": "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200",
+          "team": "NYG",
+          "player": "Cam Skattebo",
+          "bet": "25+ rushing yards",
+          "prob": 81,
+          "ticker": "KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-25",
           "result": null,
-          "why": "Team leader in passing: 312/456, 3,740 YDS, 24 TD, 5 INT."
+          "why": "Team leader in rushing: 172 CAR, 745 YDS, 5 TD."
         }
       ]
     },
@@ -6107,54 +6107,6 @@
           "actual": 56
         }
       ]
-    },
-    {
-      "auto": true,
-      "key": "mix-safe~3",
-      "games": [
-        "w16-ari-no",
-        "w16-jac-dal",
-        "w16-lac-mia"
-      ],
-      "name": "Sunday safe bet",
-      "tag": "Safe · take 3",
-      "note": "Three Kalshi player props near 80% each, each from a different game. Take 3: take 2 busted.",
-      "legs": [
-        {
-          "game": "w16-ari-no",
-          "team": "NO",
-          "player": "Chris Olave",
-          "bet": "40+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-40",
-          "result": "hit",
-          "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD.",
-          "actual": 79
-        },
-        {
-          "game": "w16-jac-dal",
-          "team": "JAC",
-          "player": "Parker Washington",
-          "bet": "40+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40",
-          "result": "miss",
-          "why": "Team leader in receiving: 49 REC, 781 YDS, 6 TD.",
-          "actual": 4
-        },
-        {
-          "game": "w16-lac-mia",
-          "team": "MIA",
-          "player": "Caleb Douglas",
-          "bet": "20+ receiving yards",
-          "prob": 80,
-          "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20",
-          "result": "hit",
-          "why": "Team leader in receiving: 35 REC, 576 YDS, 3 TD.",
-          "actual": 180
-        }
-      ],
-      "round": 3
     },
     {
       "auto": true,
@@ -6442,6 +6394,54 @@
     },
     {
       "auto": true,
+      "key": "mix-safe~3",
+      "games": [
+        "w16-ari-no",
+        "w16-jac-dal",
+        "w16-lac-mia"
+      ],
+      "name": "Sunday safe bet",
+      "tag": "Safe · take 3",
+      "note": "Three Kalshi player props near 80% each, each from a different game. Take 3: take 2 busted.",
+      "legs": [
+        {
+          "game": "w16-ari-no",
+          "team": "NO",
+          "player": "Chris Olave",
+          "bet": "40+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-40",
+          "result": "hit",
+          "why": "Team leader in receiving: 86 REC, 1,254 YDS, 4 TD.",
+          "actual": 79
+        },
+        {
+          "game": "w16-jac-dal",
+          "team": "JAC",
+          "player": "Parker Washington",
+          "bet": "40+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40",
+          "result": "miss",
+          "why": "Team leader in receiving: 49 REC, 781 YDS, 6 TD.",
+          "actual": 4
+        },
+        {
+          "game": "w16-lac-mia",
+          "team": "MIA",
+          "player": "Caleb Douglas",
+          "bet": "20+ receiving yards",
+          "prob": 80,
+          "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20",
+          "result": "hit",
+          "why": "Team leader in receiving: 35 REC, 576 YDS, 3 TD.",
+          "actual": 180
+        }
+      ],
+      "round": 3
+    },
+    {
+      "auto": true,
       "key": "mix-medium",
       "games": [
         "w16-car-pit",
@@ -6579,18 +6579,18 @@
       "prob": 80,
       "result": null
     },
-    "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200": {
-      "game": "w16-nyg-det",
-      "player": "Jared Goff",
-      "bet": "200+ passing yards",
-      "prob": 80,
-      "result": null
-    },
     "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70": {
       "game": "w16-nyg-det",
       "player": "Jahmyr Gibbs",
       "bet": "70+ rushing yards",
       "prob": 81,
+      "result": null
+    },
+    "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200": {
+      "game": "w16-nyg-det",
+      "player": "Jared Goff",
+      "bet": "200+ passing yards",
+      "prob": 79,
       "result": null
     },
     "KXNFLREC-26DEC25LARSEA-SEAJSMITHNJIGBA11-5": {
@@ -6662,7 +6662,6 @@
       "bet": "10+ receiving yards",
       "prob": 70,
       "result": "hit",
-      "liveAt": "2026-12-28T00:20:45.518Z",
       "actual": 16,
       "played": true
     },
@@ -6672,7 +6671,6 @@
       "bet": "25+ receiving yards",
       "prob": 70,
       "result": "hit",
-      "liveAt": "2026-12-28T00:04:02.140Z",
       "actual": 56,
       "played": true
     },
@@ -6799,7 +6797,6 @@
       "bet": "20+ receiving yards",
       "prob": 80,
       "result": "hit",
-      "liveAt": "2026-12-28T00:20:45.518Z",
       "actual": 27,
       "played": true
     },
@@ -6856,6 +6853,13 @@
       "result": "miss",
       "actual": 59,
       "played": true
+    },
+    "KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-25": {
+      "game": "w16-nyg-det",
+      "player": "Cam Skattebo",
+      "bet": "25+ rushing yards",
+      "prob": 81,
+      "result": null
     }
   }
 }
