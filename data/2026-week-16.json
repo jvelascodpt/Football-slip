@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Sun Dec 27, 2:51 PM PT",
-  "refreshed": "Sun Dec 27, 4:20 PM PT",
+  "refreshed": "Sun Dec 27, 11:01 PM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -5160,7 +5160,7 @@
       "home": "DAL",
       "start": "2026-12-28T01:20:00.000Z",
       "kick": "Sun 5:20 PM",
-      "status": "upcoming",
+      "status": "final",
       "record": [
         "10-4",
         "5-9"
@@ -5504,7 +5504,11 @@
         63,
         38
       ],
-      "note": "Jaguars 10-4, Cowboys 5-9. Last week: Jaguars beat the Texans 16-10; Cowboys lost to the Rams 30-23. Kalshi has the Jaguars at 63%."
+      "note": "Jaguars 10-4, Cowboys 5-9. Last week: Jaguars beat the Texans 16-10; Cowboys lost to the Rams 30-23. Kalshi has the Jaguars at 63%.",
+      "score": [
+        30,
+        24
+      ]
     },
     {
       "id": "w16-nyg-det",
@@ -6134,8 +6138,9 @@
           "bet": "40+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40",
-          "result": null,
-          "why": "Team leader in receiving: 49 REC, 781 YDS, 6 TD."
+          "result": "miss",
+          "why": "Team leader in receiving: 49 REC, 781 YDS, 6 TD.",
+          "actual": 4
         },
         {
           "game": "w16-lac-mia",
@@ -6182,9 +6187,8 @@
           "bet": "10+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD.",
-          "live": 100,
           "actual": 16
         },
         {
@@ -6418,9 +6422,8 @@
           "bet": "20+ receiving yards",
           "prob": 80,
           "ticker": "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-20",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 186 CAR, 826 YDS, 11 TD.",
-          "live": 100,
           "actual": 27
         },
         {
@@ -6468,9 +6471,8 @@
           "bet": "10+ receiving yards",
           "prob": 70,
           "ticker": "KXNFLRECYDS-26DEC27SFKC-KCKWALKER9-10",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 223 CAR, 1,104 YDS, 10 TD.",
-          "live": 100,
           "actual": 16
         },
         {
@@ -6632,7 +6634,9 @@
       "player": "Parker Washington",
       "bet": "40+ receiving yards",
       "prob": 80,
-      "result": null
+      "result": "miss",
+      "actual": 4,
+      "played": true
     },
     "KXNFLRECYDS-26DEC27LACMIA-MIACDOUGLAS7-20": {
       "game": "w16-lac-mia",
@@ -6657,8 +6661,7 @@
       "player": "Kenneth Walker III",
       "bet": "10+ receiving yards",
       "prob": 70,
-      "result": null,
-      "live": 100,
+      "result": "hit",
       "liveAt": "2026-12-28T00:20:45.518Z",
       "actual": 16,
       "played": true
@@ -6795,8 +6798,7 @@
       "player": "Christian McCaffrey",
       "bet": "20+ receiving yards",
       "prob": 80,
-      "result": null,
-      "live": 100,
+      "result": "hit",
       "liveAt": "2026-12-28T00:20:45.518Z",
       "actual": 27,
       "played": true
