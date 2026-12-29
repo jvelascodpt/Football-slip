@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "updated": "Mon Dec 28, 6:20 PM PT",
-  "refreshed": "Mon Dec 28, 6:20 PM PT",
+  "refreshed": "Tue Dec 29, 12:27 AM PT",
   "games": [
     {
       "id": "w16-hou-phi",
@@ -5877,12 +5877,11 @@
       "note": "Giants 8-5-1, Lions 11-3. Last week: Giants beat the Browns 21-13; Lions beat the Vikings 27-24. Kalshi has the Lions at 74%.",
       "start": "2026-12-29T01:15:00.000Z",
       "kick": "Mon 5:15 PM",
-      "status": "live",
+      "status": "final",
       "score": [
-        0,
-        7
-      ],
-      "live": "2nd qtr 6:18"
+        10,
+        17
+      ]
     }
   ],
   "parlays": [
@@ -6148,9 +6147,9 @@
           "bet": "40+ receiving yards",
           "prob": 83,
           "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40",
-          "result": null,
+          "result": "miss",
           "why": "Team leader in receiving: 84 REC, 1,011 YDS, 4 TD.",
-          "live": 67
+          "actual": 34
         },
         {
           "game": "w16-nyg-det",
@@ -6159,9 +6158,9 @@
           "bet": "70+ rushing yards",
           "prob": 81,
           "ticker": "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70",
-          "result": null,
+          "result": "hit",
           "why": "Team leader in rushing: 286 CAR, 1,470 YDS, 19 TD.",
-          "live": 75
+          "actual": 94
         },
         {
           "game": "w16-nyg-det",
@@ -6170,9 +6169,9 @@
           "bet": "25+ rushing yards",
           "prob": 81,
           "ticker": "KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-25",
-          "result": null,
+          "result": "miss",
           "why": "Team leader in rushing: 172 CAR, 745 YDS, 5 TD.",
-          "live": 70
+          "actual": 16
         }
       ]
     },
@@ -6585,27 +6584,30 @@
       "player": "Malik Nabers",
       "bet": "40+ receiving yards",
       "prob": 83,
-      "result": null,
-      "live": 67,
-      "liveAt": "2026-12-29T02:20:50.464Z"
+      "result": "miss",
+      "liveAt": "2026-12-29T02:20:50.464Z",
+      "actual": 34,
+      "played": true
     },
     "KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70": {
       "game": "w16-nyg-det",
       "player": "Jahmyr Gibbs",
       "bet": "70+ rushing yards",
       "prob": 81,
-      "result": null,
-      "live": 75,
-      "liveAt": "2026-12-29T02:20:50.464Z"
+      "result": "hit",
+      "liveAt": "2026-12-29T02:20:50.464Z",
+      "actual": 94,
+      "played": true
     },
     "KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-25": {
       "game": "w16-nyg-det",
       "player": "Cam Skattebo",
       "bet": "25+ rushing yards",
       "prob": 81,
-      "result": null,
-      "live": 70,
-      "liveAt": "2026-12-29T02:20:50.464Z"
+      "result": "miss",
+      "liveAt": "2026-12-29T02:20:50.464Z",
+      "actual": 16,
+      "played": true
     },
     "KXNFLREC-26DEC25LARSEA-SEAJSMITHNJIGBA11-5": {
       "game": "w16-la-sea",
