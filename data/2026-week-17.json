@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "updated": "Thu Dec 31, 4:23 PM PT",
-  "refreshed": "Thu Dec 31, 4:23 PM PT",
+  "refreshed": "Fri Jan 1, 12:35 AM PT",
   "games": [
     {
       "id": "w17-bal-cin",
@@ -11,7 +11,7 @@
       "home": "CIN",
       "start": "2027-01-01T01:15:00.000Z",
       "kick": "Thu 5:15 PM",
-      "status": "upcoming",
+      "status": "final",
       "record": [
         "5-9-1",
         "10-5"
@@ -355,7 +355,11 @@
         17,
         84
       ],
-      "note": "Ravens 5-9-1, Bengals 10-5. Last week: Ravens beat the Browns 23-20; Bengals beat the Colts 41-23. Kalshi has the Bengals at 84%."
+      "note": "Ravens 5-9-1, Bengals 10-5. Last week: Ravens beat the Browns 23-20; Bengals beat the Colts 41-23. Kalshi has the Bengals at 84%.",
+      "score": [
+        30,
+        37
+      ]
     },
     {
       "id": "w17-was-jac",
@@ -5885,8 +5889,9 @@
           "bet": "40+ receiving yards",
           "prob": 81,
           "ticker": "KXNFLRECYDS-26DEC31BALCIN-BALZFLOWERS4-40",
-          "result": null,
-          "why": "Team leader in receiving: 77 REC, 1,102 YDS, 5 TD."
+          "result": "hit",
+          "why": "Team leader in receiving: 77 REC, 1,102 YDS, 5 TD.",
+          "actual": 120
         },
         {
           "game": "w17-bal-cin",
@@ -5895,8 +5900,9 @@
           "bet": "50+ receiving yards",
           "prob": 82,
           "ticker": "KXNFLRECYDS-26DEC31BALCIN-CINJCHASE1-50",
-          "result": null,
-          "why": "Team leader in receiving: 103 REC, 1,327 YDS, 9 TD."
+          "result": "hit",
+          "why": "Team leader in receiving: 103 REC, 1,327 YDS, 9 TD.",
+          "actual": 185
         },
         {
           "game": "w17-bal-cin",
@@ -5905,8 +5911,9 @@
           "bet": "175+ passing yards",
           "prob": 81,
           "ticker": "KXNFLPASSYDS-26DEC31BALCIN-BALJBRISSETT7-175",
-          "result": null,
-          "why": "Team leader in passing: 134/211, 1,568 YDS, 6 TD, 5 INT."
+          "result": "hit",
+          "why": "Team leader in passing: 134/211, 1,568 YDS, 6 TD, 5 INT.",
+          "actual": 328
         }
       ]
     },
@@ -6049,21 +6056,27 @@
       "player": "Zay Flowers",
       "bet": "40+ receiving yards",
       "prob": 82,
-      "result": null
+      "result": "hit",
+      "actual": 120,
+      "played": true
     },
     "KXNFLRECYDS-26DEC31BALCIN-CINJCHASE1-50": {
       "game": "w17-bal-cin",
       "player": "Ja'Marr Chase",
       "bet": "50+ receiving yards",
       "prob": 83,
-      "result": null
+      "result": "hit",
+      "actual": 185,
+      "played": true
     },
     "KXNFLPASSYDS-26DEC31BALCIN-CINJBURROW9-225": {
       "game": "w17-bal-cin",
       "player": "Joe Burrow",
       "bet": "225+ passing yards",
       "prob": 80,
-      "result": null
+      "result": "hit",
+      "actual": 410,
+      "played": true
     },
     "KXNFLRECYDS-27JAN03PITTEN-PITDMETCALF4-25": {
       "game": "w17-pit-ten",
@@ -6133,7 +6146,9 @@
       "player": "Jacoby Brissett",
       "bet": "175+ passing yards",
       "prob": 81,
-      "result": null
+      "result": "hit",
+      "actual": 328,
+      "played": true
     },
     "KXNFLREC-27JAN03PITTEN-PITJWARREN30-2": {
       "game": "w17-pit-ten",

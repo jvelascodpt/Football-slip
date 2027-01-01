@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:24:02.401Z",
+  "updated": "2027-01-01T08:35:37.900Z",
   "weeks": [
     10,
     11,
@@ -36,11 +36,11 @@
       "adj": 1.8
     },
     "72-84": {
-      "n": 28,
-      "hits": 21,
-      "expected": 21.48,
-      "gap": -1.7,
-      "adj": -0.6
+      "n": 29,
+      "hits": 22,
+      "expected": 22.3,
+      "gap": -1,
+      "adj": -0.4
     }
   },
   "props": {
@@ -59,18 +59,18 @@
       "adj": -3.9
     },
     "passing yards": {
-      "n": 9,
-      "hits": 5,
-      "expected": 7.06,
-      "gap": -22.9,
-      "adj": -3.5
+      "n": 11,
+      "hits": 7,
+      "expected": 8.67,
+      "gap": -15.2,
+      "adj": -2.7
     },
     "receiving yards": {
-      "n": 86,
-      "hits": 64,
-      "expected": 60.54,
-      "gap": 4,
-      "adj": 2.5
+      "n": 88,
+      "hits": 66,
+      "expected": 62.19,
+      "gap": 4.3,
+      "adj": 2.8
     },
     "passing touchdowns": {
       "n": 4,
@@ -97,9 +97,9 @@
       "expected": 2.16
     },
     "Thu night safe bet": {
-      "w": 3,
+      "w": 4,
       "l": 5,
-      "expected": 4.13
+      "expected": 4.67
     },
     "Weekend safe bet": {
       "w": 4,
