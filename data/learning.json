@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:37:28.657Z",
+  "updated": "2027-01-01T21:00:03.257Z",
   "weeks": [
     10,
     11,
@@ -59,17 +59,17 @@
       "adj": -3.9
     },
     "passing yards": {
-      "n": 11,
-      "hits": 7,
-      "expected": 8.67,
-      "gap": -15.2,
-      "adj": -2.7
+      "n": 10,
+      "hits": 6,
+      "expected": 7.87,
+      "gap": -18.7,
+      "adj": -3.1
     },
     "receiving yards": {
       "n": 88,
       "hits": 66,
-      "expected": 62.19,
-      "gap": 4.3,
+      "expected": 62.17,
+      "gap": 4.4,
       "adj": 2.8
     },
     "passing touchdowns": {
